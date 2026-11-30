@@ -16,7 +16,8 @@ GROWL Task Force.
 .pre-commit-config.yml        git pre-commit hooks, optimized for prek.
 GROWL_TF_individual_data_projects/
   README.md                   how to contribute: start here
-  instructions_task_force/    instruction notebooks (one per step) and templates
+  tasks/                      the tasks for contributors, one file each
+  template_dataset_folder/    templates for every file a dataset folder holds
   individual_project_folders/
     <dataset>/                one folder per dataset, e.g. vanson-2022-nopeaks
       README.md               notes and results for this dataset

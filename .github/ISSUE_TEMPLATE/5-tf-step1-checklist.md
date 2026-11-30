@@ -8,7 +8,7 @@ labels: ["task force", "step 1"]
 **Dataset:** <dataset name>
 **Folder:** `GROWL_TF_individual_data_projects/individual_project_folders/<dataset name>/`
 **Team:** <@github-name-1>, <@github-name-2>
-**Instructions:** `GROWL_TF_individual_data_projects/instructions_task_force/step1_download_and_investigate_data.ipynb`
+**Instructions:** `GROWL_TF_individual_data_projects/tasks/` (one file per task; templates in `GROWL_TF_individual_data_projects/template_dataset_folder/`)
 
 Tick a box when it's done (no pull request needed for ticking). Put the GitHub name of whoever
 owns an item after it, e.g. `(@joseph)`, so it's clear who does what. Questions and cool updates go

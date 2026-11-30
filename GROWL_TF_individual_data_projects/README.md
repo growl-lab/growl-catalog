@@ -33,15 +33,20 @@ Please don't use GitHub issues for questions.
 GROWL_TF_individual_data_projects/
 ├── README.md                          <- this file
 ├── DATASETS.md                        <- who works on which dataset, and the checks so far
-├── instructions_task_force/           <- instruction notebooks, one per step (read only, don't edit)
-│   └── step1_download_and_investigate_data.ipynb
+├── tasks/                             <- the tasks, one file each (read only, don't edit)
+│   ├── task_1_dataset_details.md
+│   ├── task_2_download_data.md
+│   ├── task_3_submodels.md
+│   └── archive/                       <- the old step 1 notebook, for reference
+├── template_dataset_folder/           <- templates for every file you deliver
 └── individual_project_folders/
     └── <dataset>/                     <- one folder per DATASET, e.g. broekgaarden-2022-dcorates
-        ├── README.md                  <- shared notes: the main file of the project
-        ├── step1_<YourName>.ipynb     <- each person's own copy of the instructions
-        ├── download_instructions.md   <- deliverable of step 1 (Task C)
-        ├── metadata.csv               <- deliverable of step 1 (Task E)
-        └── figures/                   <- optional: small PNGs you refer to in README.md
+        ├── README.md                  <- the critical details of the dataset (Task 1)
+        ├── log_history.md             <- critical updates, oldest first (all tasks)
+        ├── download_instructions.md   <- how to download the data (Task 2)
+        ├── run_details.csv            <- the simulation's parameter settings (Task 2)
+        ├── submodels.md               <- submodels and the fiducial model (Task 3)
+        └── figures/                   <- optional: small PNGs you refer to
 ```
 
 ## Dataset names
@@ -60,20 +65,18 @@ folder names) in your checklist issue, and a mentor **confirms** it before you c
 
 - Each deliverable has **one owner**: the checklist issue for your dataset says who does what.
   Only edit files you own, so you don't overwrite each other's work (or get merge conflicts).
-- Everyone writes in the shared `README.md`. Start your entries with your name and the date, e.g.
-  `### 2026-11-20 (Joseph)`.
-- Everyone keeps their own notebook, `step1_<YourName>.ipynb`.
+- Everyone writes in the shared `log_history.md`, in one list, oldest first. Start each entry
+  with the date and your name, e.g. `### 2026-11-20 (Joseph): uploaded run_details.csv`.
 
 ---
 
 ## The three rules
 
 1. **Only change files inside your dataset's folder.** If you think something outside it should
-   change (an instruction notebook, this README), ask on Discord.
+   change (a task, a template, this README), ask on Discord.
 2. **Never upload data.** No `.h5` / `.hdf5` files, no `.zip` / `.tar.gz` archives, no large
-   tables. The data stays on your own machine (later: the GROWL server); your notebook points at
-   it through the `PATH` dictionary from Task B. An automatic check rejects data files and any file
-   larger than 10 MB.
+   tables. The data stays on your own machine (later: the GROWL server). An automatic check rejects
+   data files and any file larger than 10 MB.
 3. **Every change goes through a pull request.** Nobody pushes directly to `main`. That is not
    because we don't trust you: it gives a mentor a chance to see your work and comment on it.
 
@@ -81,15 +84,22 @@ folder names) in your checklist issue, and a mentor **confirms** it before you c
 
 ## What goes in your folder
 
-| File | What it is | When |
-|---|---|---|
-| `README.md` | **Shared notes.** This is the main file of the project. Write down what you did, what you found, what was unclear, and questions for the team. Keep adding to it, with your name and the date on each entry (`### 2026-11-20 (Joseph)`). | Always |
-| `step1_<YourName>.ipynb` | Your copy of the instruction notebook, with the tasks filled in. | Step 1 |
-| `download_instructions.md` | The exact recipe to download the data (Task C): links, the commands you typed, difficulties. Someone else must be able to follow it literally. Written in Markdown, so commands go in code blocks and the difficulties in a table. | Step 1 |
-| `metadata.csv` | The metadata table (Task E), **checked by a person against the paper**. See below. | Step 1 |
-| `figures/*.png` | Small plots you want to show in your `README.md`. | Optional |
+Every file has a template in [`template_dataset_folder/`](template_dataset_folder/): copy it into
+your folder and fill it in. Use exactly these file names.
 
-More deliverables will be added as the next steps are released.
+| File | What it is | Task |
+|---|---|---|
+| `README.md` | The critical details of the dataset: where the data and paper are, which code and version made it, how to cite it. | 1 |
+| `log_history.md` | The critical updates for the project, oldest first: what you did, found, decided; open questions. Informal discussion stays on Discord. | all |
+| `download_instructions.md` | The exact recipe to download the data: direct links, the commands you typed, notes. Someone else must be able to follow it literally. | 2 |
+| `run_details.csv` | The simulation's parameter settings (COMPAS `Run_Details`, first row), one `option,value` line per setting. | 2 |
+| `submodels.md` | All submodels, the fiducial model, and their GROWL names. | 3 |
+| `data_headers.csv` | Every group and column in the data file. | later |
+| `metadata.csv` | The metadata table, **checked by a person against the paper**. See below. | later |
+| `figures/*.png` | Small plots you refer to. | optional |
+
+More tasks and deliverables will be added; each task file in [`tasks/`](tasks/) lists what to
+deliver.
 
 ### `metadata.csv`
 
@@ -100,7 +110,7 @@ More deliverables will be added as the next steps are released.
 > `metadata.csv` with the values already filled in by an AI model, for you to check.
 
 Until then, start from
-[`instructions_task_force/metadata_template.csv`](instructions_task_force/metadata_template.csv):
+[`template_dataset_folder/metadata.csv`](template_dataset_folder/metadata.csv):
 one row per parameter (and per submodel, if the value differs between submodels). The columns
 that matter most:
 
@@ -110,9 +120,9 @@ that matter most:
 | `status` | `llm` (not checked yet), `verified` (checked, correct) or `corrected` (checked, was wrong) |
 | `verified_by` | Your name |
 
-**Notebooks:** before committing, make sure your notebook isn't huge (a few MB at most). If it has
-many large plots, clear those outputs (*Edit → Clear Outputs of All Cells* in Jupyter, or for one cell)
-and save the plots you want to keep as PNGs in `figures/`.
+**Notebooks:** if you upload a notebook, make sure it isn't huge (a few MB at most). If it has
+many large plots, clear those outputs (*Edit → Clear Outputs of All Cells* in Jupyter) and save the
+plots you want to keep as PNGs in `figures/`.
 
 ---
 
