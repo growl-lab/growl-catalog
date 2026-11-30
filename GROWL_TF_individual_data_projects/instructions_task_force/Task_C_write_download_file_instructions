@@ -1,0 +1,95 @@
+Task C — Download the data, and log exactly how you did it
+The point of this task is the log, not the download. In a year somebody will need to fetch your dataset again — on a different machine, with a bigger disk, after the drive died. They should be able to follow your notes literally, without opening the paper or guessing.
+
+So: while you download, write down every step as you do it. "Go to this link. Click this button. Download this file. Unzip it with this command. Rename the folder to this."
+
+C.1 Practical advice before you start
+These files are gigabytes. Check your free disk space first: df -h . in a terminal.
+
+Unpacking roughly doubles the space used — the .tar.gz and the unpacked .h5 both sit there until you delete the archive.
+
+Browser downloads of multi-GB files fail silently. Prefer the command line, which can resume:
+
+# macOS (curl is pre-installed).  -C -  resumes instead of starting over
+curl -L -O -C - "https://zenodo.org/records/7080725/files/<filename>.tar.gz?download=1"
+
+# or with wget (install with: brew install wget).  -c  resumes
+wget -c "https://zenodo.org/records/7080725/files/<filename>.tar.gz?download=1"
+If your connection drops, run exactly the same command again — it picks up where it stopped.
+
+Unpack:
+
+tar -xvzf <filename>.tar.gz          # .tar.gz
+unzip <filename>.zip                 # .zip
+(Optional) Verify the download. This is not essential, but if a file behaves strangely it is the first thing to check. Zenodo lists an MD5 checksum for every file. Compare it:
+
+md5 <filename>.tar.gz          # macOS
+md5sum <filename>.tar.gz       # Linux
+If it does not match, the file is corrupt — download it again. A truncated HDF5 file can look fine and silently give you wrong answers. (If the file opens and its contents look sensible in Task F, you can skip this.)
+
+Name the folder exactly as agreed in Task B.2 (as close as possible to the download name).
+
+Also save, next to the data: a PDF of the paper and a copy of the archive's README / landing page. Web pages disappear; we want the catalog to be self-contained.
+
+🐢 Running a download that takes hours? Start it in a terminal you can leave open, not in the notebook. On a laptop, disable sleep (macOS: caffeinate -i wget -c ...).
+
+📝 Fill in: my exact download recipe
+👉 Double-click to edit. Write it as numbered steps someone else could follow blindly. Include the real commands you typed, with the real file names.
+
+📄 When you are done, copy this recipe and the difficulties table below into download_instructions.md in your dataset folder (individual_project_folders/<dataset name>/). That file is the deliverable of Task C. This cell is already Markdown, so you can paste it in as it is: the commands stay in code blocks and the table stays a table.
+
+Submodel(s) downloaded: …
+
+*Went to https://…*
+Clicked … / ran in the terminal:
+…
+Unpacked with:
+…
+Moved/renamed the folder to <name_folder>/<submodel folder> :
+…
+(Optional) Checked the checksum: …
+Saved the paper and the README next to the data: …
+Total download time: … Total disk space used: …
+
+⚠️ Fill in: difficulties and gotchas
+Be honest and specific — this is the most useful part for the next person.
+
+What went wrong	How I solved it
+👀 Click here for a worked example
+Submodel downloaded: faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED (Zenodo 7080725)
+
+Went to https://zenodo.org/records/7080725 and found the file faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz (2.2 GB) in the Files list.
+
+Clicked Download. The browser download stopped at ~1.4 GB when the wifi dropped, with no error message — the file just appeared "finished" but was too small.
+
+Restarted it from the terminal instead, in the folder where I wanted the data:
+
+cd /path/to/your/growl-data/vanson-2022-nopeaks/
+wget -c "https://zenodo.org/records/7080725/files/faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz?download=1" \
+     -O faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz
+The connection dropped twice more; each time I re-ran the same command and -c resumed from where it had stopped.
+
+Checked the checksum against the value shown on the Zenodo page (click the ⓘ next to the file):
+
+md5 faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz
+✅ matched.
+
+Unpacked and renamed to the convention of Task B:
+
+tar -xvzf faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz
+mv faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED \
+   faccFIXEDbeta0_5zetaHG4_5RemMassFRYER2012SNDELAYED
+The unpacked folder contained a single file, COMPAS_Output_wWeights.h5 (3.7 GB).
+
+Deleted the .tar.gz after verifying the .h5 opens (h5ls -r lists the groups).
+
+Saved paper.pdf and a PDF print of the Zenodo page in /path/to/your/growl-data/vanson-2022-nopeaks/.
+
+Total download time: ~45 min over three attempts. Disk space: 2.2 GB archive + 3.7 GB file.
+
+What went wrong	How I solved it
+Browser download stopped silently at 1.4 GB on an unstable connection	Used wget -c in the terminal; re-ran the same command after each drop to resume
+The unpacked folder name contains dots (beta0.5zetaHG4.5), which some tools mangle	Renamed dots to underscores, kept everything else identical (Task B.2)
+The folder for this dataset already existed on the GROWL drive with a shorter submodel name	Kept the existing folder, wrote both names in the submodel table, flagged it at the meeting
+Laptop went to sleep mid-download	Re-ran with caffeinate -i wget -c ...
+💾 Fill in: where the files ended up
