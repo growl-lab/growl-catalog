@@ -6,7 +6,7 @@
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2025-notjustwinds` |
 | **Nickname** | TBD |
-| **Student(s) assigned** | Prathmesh Shaswat |
+| **Student(s) assigned** | Prathmesh Shashwat |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 14508864](https://zenodo.org/records/14508864) (`simulations.tar.gz`, 7.5 GB); the paper cites an older version, 13999532 |
