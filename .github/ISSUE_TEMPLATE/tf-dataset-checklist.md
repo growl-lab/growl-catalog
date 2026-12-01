@@ -50,14 +50,15 @@ go to Discord, not to this issue.
 - [ ] `metadata_verification.md`: initial conditions checked against the paper and the data
 - [ ] Entries marked "verify by student" checked, and posted on Discord
 
-### Task 8: Formation efficiencies (instructions to follow)
+### Task 8: Formation efficiencies ([instructions](https://github.com/growl-lab/growl-catalog/blob/main/GROWL_TF_individual_data_projects/tasks/task_8_formation_efficiency.md))
+- [ ] **Checked with Floor** whether the dataset needs special treatment
 - [ ] Sampling setup recorded (mass ranges, mass ratio, binary fraction, IMF, metallicity sampling), from Task 7
 - [ ] Star-forming mass per simulated binary (M_rep) computed
 - [ ] Number of simulated binaries per metallicity bin: expected from the sampling distribution (for weighted data), compared with the actual count
 - [ ] Formation efficiency per metallicity bin, per DCO type (BBH, BHNS, BNS), and a plot of the formation efficiency versus metallicity
 - [ ] Compared with the paper, where the paper gives formation efficiencies
 
-### Task 9: Cosmic integration and merger rates (instructions to follow)
+### Task 9: Cosmic integration and merger rates ([instructions](https://github.com/growl-lab/growl-catalog/blob/main/GROWL_TF_individual_data_projects/tasks/task_9_cosmic_integration.md))
 - [ ] Cosmic integration done (with SSPC), with the star formation history used in the paper where possible
 - [ ] Merger rate density today (z = 0, and at z = 0.2), in Gpc⁻³ yr⁻¹
 - [ ] Plot of the merger rate density as a function of redshift, in Gpc⁻³ yr⁻¹
