@@ -1,0 +1,162 @@
+file,group,column,dtype,shape,unit_in_file,min,max,example,values,standard_group,standard_column,match
+COMPAS_Output.h5,SystemParameters,CE_Alpha,float64,12000000,-,1,1,1,,systems,po_ce_alpha,suggested
+COMPAS_Output.h5,SystemParameters,CH_on_MS_1,bool,12000000,-,False,True,False,False: 11157779; True: 842221,systems,che_on_ms1,suggested
+COMPAS_Output.h5,SystemParameters,CH_on_MS_2,bool,12000000,-,False,True,False,False: 11163623; True: 836377,systems,che_on_ms2,suggested
+COMPAS_Output.h5,SystemParameters,Eccentricity@ZAMS,float64,12000000,-,0,0,0,,systems,eccentricity_zams,alias
+COMPAS_Output.h5,SystemParameters,Equilibrated,bool,12000000,-,False,False,False,False: 12000000,systems,,extra
+COMPAS_Output.h5,SystemParameters,Equilibrated_At_Birth,bool,12000000,-,False,True,False,False: 10723321; True: 1276679,systems,equilibrated_at_birth,alias
+COMPAS_Output.h5,SystemParameters,Error,int64,12000000,-,46,46,46,46: 12000000,systems,error,alias
+COMPAS_Output.h5,SystemParameters,Experienced_RLOF_1,bool,12000000,-,False,True,True,False: 5834535; True: 6165465,systems,,extra
+COMPAS_Output.h5,SystemParameters,Experienced_RLOF_2,bool,12000000,-,False,True,True,False: 8743395; True: 3256605,systems,,extra
+COMPAS_Output.h5,SystemParameters,Experienced_SN_Type_1,int64,12000000,-,0,16,0,0: 6820636; 1: 4371704; 2: 703355; 4: 12013; 8: 82434; 16: 9858,systems,,extra
+COMPAS_Output.h5,SystemParameters,Experienced_SN_Type_2,int64,12000000,-,0,16,0,0: 10906943; 1: 937228; 2: 52099; 4: 2707; 8: 37425; 16: 63598,systems,,extra
+COMPAS_Output.h5,SystemParameters,LBV_Multiplier,float64,12000000,-,1.5,1.5,1.5,,systems,,extra
+COMPAS_Output.h5,SystemParameters,LBV_Phase_Flag_1,bool,12000000,-,False,True,False,False: 11522406; True: 477594,systems,,extra
+COMPAS_Output.h5,SystemParameters,LBV_Phase_Flag_2,bool,12000000,-,False,True,False,False: 11771129; True: 228871,systems,,extra
+COMPAS_Output.h5,SystemParameters,Mass@ZAMS_1,float64,12000000,Msun,4.00171,149.999,5.10386,,systems,mass1_zams,suggested
+COMPAS_Output.h5,SystemParameters,Mass@ZAMS_2,float64,12000000,Msun,3,149.9,3.81641,,systems,mass2_zams,suggested
+COMPAS_Output.h5,SystemParameters,Merger,bool,12000000,-,False,True,False,False: 8551871; True: 3448129,systems,merger,alias
+COMPAS_Output.h5,SystemParameters,Merger_At_Birth,bool,12000000,-,False,True,False,False: 11025296; True: 974704,systems,merger_at_birth,alias
+COMPAS_Output.h5,SystemParameters,Metallicity@ZAMS_1,float64,12000000,-,0.0001,0.0149624,0.000141254,,systems,metallicity_zams,suggested
+COMPAS_Output.h5,SystemParameters,Metallicity@ZAMS_2,float64,12000000,-,0.0001,0.0149624,0.000141254,,systems,metallicity2_zams,suggested
+COMPAS_Output.h5,SystemParameters,Omega@ZAMS_1,float64,12000000,yr^-1,0,0,0,,systems,omega1_zams,suggested
+COMPAS_Output.h5,SystemParameters,Omega@ZAMS_2,float64,12000000,yr^-1,0,0,0,,systems,omega2_zams,suggested
+COMPAS_Output.h5,SystemParameters,SEED,int64,12000000,-,0,11999999,400000,,systems,seed,alias
+COMPAS_Output.h5,SystemParameters,SN_Kick_Magnitude_Random_Number_1,float64,12000000,-,2.60538e-07,1,0.720986,,systems,sn_kick_magnitude_random_number1,suggested
+COMPAS_Output.h5,SystemParameters,SN_Kick_Magnitude_Random_Number_2,float64,12000000,-,3.0268e-08,1,0.884349,,systems,sn_kick_magnitude_random_number2,suggested
+COMPAS_Output.h5,SystemParameters,SN_Kick_Mean_Anomaly_1,float64,12000000,-,5.99796e-08,6.28318,4.28151,,systems,,extra
+COMPAS_Output.h5,SystemParameters,SN_Kick_Mean_Anomaly_2,float64,12000000,-,2.92584e-07,6.28318,0.627867,,systems,,extra
+COMPAS_Output.h5,SystemParameters,SN_Kick_Phi_1,float64,12000000,-,2.73566e-07,6.28318,5.78999,,systems,,extra
+COMPAS_Output.h5,SystemParameters,SN_Kick_Phi_2,float64,12000000,-,2.50159e-07,6.28318,3.50332,,systems,,extra
+COMPAS_Output.h5,SystemParameters,SN_Kick_Theta_1,float64,12000000,-,-1.56989,1.57053,0.503087,,systems,,extra
+COMPAS_Output.h5,SystemParameters,SN_Kick_Theta_2,float64,12000000,-,-1.57029,1.57065,0.29838,,systems,,extra
+COMPAS_Output.h5,SystemParameters,Separation@ZAMS,float64,12000000,AU,0.01,1000,1.24341,,systems,semi_major_axis_zams,suggested
+COMPAS_Output.h5,SystemParameters,Sigma_Kick_CCSN_BH,float64,12000000,km s^-1,265,265,265,,systems,po_sigma_kick_ccsn_bh,suggested
+COMPAS_Output.h5,SystemParameters,Sigma_Kick_CCSN_NS,float64,12000000,km s^-1,265,265,265,,systems,po_sigma_kick_ccsn_ns,suggested
+COMPAS_Output.h5,SystemParameters,Sigma_Kick_ECSN,float64,12000000,km s^-1,30,30,30,,systems,po_sigma_kick_ecsn,suggested
+COMPAS_Output.h5,SystemParameters,Sigma_Kick_USSN,float64,12000000,km s^-1,30,30,30,,systems,po_sigma_kick_ussn,suggested
+COMPAS_Output.h5,SystemParameters,Stellar_Type@ZAMS_1,int64,12000000,-,1,16,1,1: 11149957; 16: 850043,systems,stellar_type1_zams,suggested
+COMPAS_Output.h5,SystemParameters,Stellar_Type@ZAMS_2,int64,12000000,-,1,16,1,1: 11160376; 16: 839624,systems,stellar_type2_zams,suggested
+COMPAS_Output.h5,SystemParameters,Stellar_Type_1,int64,12000000,-,1,16,11,1: 1223350; 2: 84; 4: 27; 7: 1061322; 8: 95170; 9: 55562; 10: 187088; 11: 2024725; 12: 1182090; 13: 3691437; 14: 1466066; 15: 190284; 16: 822795,systems,stellar_type1_final,suggested
+COMPAS_Output.h5,SystemParameters,Stellar_Type_2,int64,12000000,-,1,16,10,1: 6313740; 2: 10435; 3: 666; 4: 330080; 5: 9525; 6: 1246; 7: 460475; 8: 249646; 9: 142735; 10: 290496; 11: 1944564; 12: 353322; 13: 627758; 14: 417342; 15: 24800; 16: 823170,systems,stellar_type2_final,suggested
+COMPAS_Output.h5,SystemParameters,Time,float64,12000000,Myr,0,14200,150.867,,systems,,extra
+COMPAS_Output.h5,SystemParameters,Unbound,bool,12000000,-,False,True,False,False: 7057876; True: 4942124,systems,unbound,alias
+COMPAS_Output.h5,SystemParameters,WR_Multiplier,float64,12000000,-,0,1,0,,systems,,extra
+COMPAS_Output.h5,DoubleCompactObjects,Coalescence_Time,float64,291253,Myr,1.85881e-10,9.65872e+22,919.357,,double_compact_objects,coalescence_time,alias
+COMPAS_Output.h5,DoubleCompactObjects,Eccentricity@DCO,float64,291253,-,0,0.999997,0.867181,,double_compact_objects,eccentricity_dco,alias
+COMPAS_Output.h5,DoubleCompactObjects,MT_Case_1,int64,291253,-,0,2,2,0: 109068; 1: 11536; 2: 170649,double_compact_objects,mass1_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,MT_Case_2,int64,291253,-,0,2,2,0: 136002; 1: 1657; 2: 153594,double_compact_objects,mass2_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Mass_1,float64,291253,Msun,1.26,163.37,19.0582,,double_compact_objects,mass1_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Mass_2,float64,291253,Msun,1.26,129.603,4.80494,,double_compact_objects,mass2_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Merges_Hubble_Time,bool,291253,-,False,True,True,False: 212892; True: 78361,double_compact_objects,merges_hubble_time,alias
+COMPAS_Output.h5,DoubleCompactObjects,Recycled_NS_1,bool,291253,-,False,True,False,False: 281222; True: 10031,double_compact_objects,recycled_ns1,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Recycled_NS_2,bool,291253,-,False,True,False,False: 291245; True: 8,double_compact_objects,recycled_ns2,suggested
+COMPAS_Output.h5,DoubleCompactObjects,SEED,int64,291253,-,24,11999883,400047,,double_compact_objects,seed,alias
+COMPAS_Output.h5,DoubleCompactObjects,Separation@DCO,float64,291253,AU,0.000117036,772495,0.165389,,double_compact_objects,semi_major_axis_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Stellar_Type_1,int64,291253,-,13,14,14,13: 18834; 14: 272419,double_compact_objects,stellar_type1_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Stellar_Type_2,int64,291253,-,13,14,14,13: 23045; 14: 268208,double_compact_objects,stellar_type2_dco,suggested
+COMPAS_Output.h5,DoubleCompactObjects,Time,float64,291253,Myr,3.40051,105.745,9.28646,,double_compact_objects,dco_formation_time,alias
+COMPAS_Output.h5,CommonEnvelopes,BE_Fixed_1,float64,4774671,ergs,0,2.75296e+52,6.05181e+48,,common_envelopes,be_fixed1,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Fixed_2,float64,4774671,ergs,0,9.46361e+51,0,,common_envelopes,be_fixed2,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Kruckow_1,float64,4774671,ergs,0,1.03539e+51,7.41123e+47,,common_envelopes,be_kruckow1,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Kruckow_2,float64,4774671,ergs,0,1.04688e+51,0,,common_envelopes,be_kruckow2,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Loveridge_1,float64,4774671,ergs,0,1.81428e+295,4.21641e+48,,common_envelopes,be_loveridge1,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Loveridge_2,float64,4774671,ergs,0,6.86644e+294,0,,common_envelopes,be_loveridge2,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Loveridge_Winds_1,float64,4774671,ergs,0,1.81428e+295,4.21641e+48,,common_envelopes,be_loveridge_winds1,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Loveridge_Winds_2,float64,4774671,ergs,0,6.86644e+294,0,,common_envelopes,be_loveridge_winds2,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Nanjing_1,float64,4774671,ergs,0,1.79587e+52,1.94321e+48,,common_envelopes,be_nanjing1,suggested
+COMPAS_Output.h5,CommonEnvelopes,BE_Nanjing_2,float64,4774671,ergs,0,7.22863e+51,0,,common_envelopes,be_nanjing2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Binding_Energy<CE_1,float64,4774671,ergs,0,1.79587e+52,1.94321e+48,,common_envelopes,binding_energy1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Binding_Energy<CE_2,float64,4774671,ergs,0,7.22863e+51,0,,common_envelopes,binding_energy2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,CE_Event_Count,int64,4774671,-,1,2,1,1: 4294084; 2: 480587,common_envelopes,ce_event_number,suggested
+COMPAS_Output.h5,CommonEnvelopes,Core_Mass_1,float64,4774671,Msun,0,243.723,1.64643,,common_envelopes,mass1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Core_Mass_2,float64,4774671,Msun,0,157.224,3.81638,,common_envelopes,mass2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Double_Core_CE,bool,4774671,-,False,True,False,False: 4623391; True: 151280,common_envelopes,double_core_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,Eccentricity<CE,float64,4774671,-,0,1,0,,common_envelopes,eccentricity_before_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,Eccentricity>CE,float64,4774671,-,0,0,0,,common_envelopes,eccentricity_after_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,Immediate_RLOF>CE,bool,4774671,-,False,True,False,False: 1783315; True: 2991356,common_envelopes,immediate_rlof_after_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,Kruckow_1,float64,4774671,-,0.0237984,31534.9,0.816572,,common_envelopes,be_kruckow1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Kruckow_2,float64,4774671,-,0.0245286,31405.7,12.0679,,common_envelopes,be_kruckow2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda@CE_1,float64,4774671,-,0.00651293,109.594,0.311434,,common_envelopes,lambda1_at_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda@CE_2,float64,4774671,-,0.05,824.237,1,,common_envelopes,lambda2_at_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda_Fixed_1,float64,4774671,-,0.1,0.1,0.1,,common_envelopes,lambda_fixed1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda_Fixed_2,float64,4774671,-,0.1,0.1,0.1,,common_envelopes,lambda_fixed2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda_Nanjing_1,float64,4774671,-,0.00651293,109.594,0.311434,,common_envelopes,lambda_nanjing1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Lambda_Nanjing_2,float64,4774671,-,0.05,824.237,1,,common_envelopes,lambda_nanjing2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Loveridge_1,float64,4774671,-,0,1.51904e+308,0.14353,,common_envelopes,be_loveridge1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Loveridge_2,float64,4774671,-,0,1.7755e+308,0,,common_envelopes,be_loveridge2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Loveridge_Winds_1,float64,4774671,-,0,1.51904e+308,0.14353,,common_envelopes,be_loveridge_winds1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Loveridge_Winds_2,float64,4774671,-,0,1.7755e+308,0,,common_envelopes,be_loveridge_winds2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Luminosity<CE_1,float64,4774671,Lsun,0,3.47358e+07,4990.46,,common_envelopes,luminosity1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Luminosity<CE_2,float64,4774671,Lsun,0.506756,4.27512e+07,432.817,,common_envelopes,luminosity2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,MT_History,int64,4774671,-,3,7,3,3: 1647152; 4: 1945509; 5: 151280; 6: 50631; 7: 980099,common_envelopes,mt_history,alias
+COMPAS_Output.h5,CommonEnvelopes,Mass_1<CE,float64,4774671,Msun,0.391064,247.852,5.06379,,common_envelopes,mass1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Mass_2<CE,float64,4774671,Msun,0.670488,242.864,3.81638,,common_envelopes,mass2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Mass_Env_1,float64,4774671,Msun,0,128.367,3.41736,,common_envelopes,mass_env1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Mass_Env_2,float64,4774671,Msun,0,139.915,0,,common_envelopes,mass_env2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Merger,bool,4774671,-,False,True,False,False: 2301246; True: 2473425,common_envelopes,merger,alias
+COMPAS_Output.h5,CommonEnvelopes,Optimistic_CE,bool,4774671,-,False,True,False,False: 4307496; True: 467175,common_envelopes,optimistic_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,RLOF_1,bool,4774671,-,False,True,True,False: 2305531; True: 2469140,common_envelopes,rlof1,suggested
+COMPAS_Output.h5,CommonEnvelopes,RLOF_2,bool,4774671,-,False,True,False,False: 2042193; True: 2732478,common_envelopes,rlof2,suggested
+COMPAS_Output.h5,CommonEnvelopes,Radius_1<CE,float64,4774671,Rsun,-0.136984,21790.6,108.417,,common_envelopes,radius1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Radius_1>CE,float64,4774671,Rsun,-0.137183,187.013,0.746346,,common_envelopes,radius1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Radius_2<CE,float64,4774671,Rsun,1.4374e-05,20824.8,1.90827,,common_envelopes,radius2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Radius_2>CE,float64,4774671,Rsun,-0.137173,187.019,1.90827,,common_envelopes,radius2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,RocheLobe_1<CE,float64,4774671,Rsun,0.138344,1.6576e+07,108.406,,common_envelopes,roche_lobe1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,RocheLobe_1>CE,float64,4774671,Rsun,0.00758654,3.23974e+06,1.76976,,common_envelopes,roche_lobe1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,RocheLobe_2<CE,float64,4774671,Rsun,0.140699,3.96482e+07,95.2695,,common_envelopes,roche_lobe2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,RocheLobe_2>CE,float64,4774671,Rsun,0.0107577,1.0686e+07,2.59533,,common_envelopes,roche_lobe2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,SEED,int64,4774671,-,3,11999997,400000,,common_envelopes,seed,alias
+COMPAS_Output.h5,CommonEnvelopes,Separation<CE,float64,4774671,AU,0.462188,7.22468e+07,268.58,,common_envelopes,,extra
+COMPAS_Output.h5,CommonEnvelopes,Separation>CE,float64,4774671,AU,0,1.75746e+07,5.72738,,common_envelopes,,extra
+COMPAS_Output.h5,CommonEnvelopes,Simultaneous_RLOF,bool,4774671,-,False,True,False,False: 4347724; True: 426947,common_envelopes,simultaneous_rlof,alias
+COMPAS_Output.h5,CommonEnvelopes,Stellar_Type_1,int64,4774671,-,1,14,8,1: 696262; 2: 88; 7: 1494463; 8: 442710; 9: 58077; 10: 297220; 11: 1359503; 12: 170815; 13: 159949; 14: 95584,common_envelopes,stellar_type1_after_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Stellar_Type_1<CE,int64,4774671,-,1,14,5,1: 696262; 2: 54554; 3: 222423; 4: 861199; 5: 483711; 6: 128797; 7: 543443; 8: 64014; 9: 898; 10: 110152; 11: 1283417; 12: 70268; 13: 159949; 14: 95584,common_envelopes,stellar_type1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Stellar_Type_2,int64,4774671,-,1,14,1,1: 2626453; 2: 11; 7: 881776; 8: 540181; 9: 160559; 10: 288911; 11: 175987; 12: 100711; 13: 2; 14: 80,common_envelopes,stellar_type2_after_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Stellar_Type_2<CE,int64,4774671,-,1,14,1,1: 2626453; 2: 335914; 3: 199646; 4: 583811; 5: 700731; 6: 276681; 7: 51327; 8: 26; 13: 2; 14: 80,common_envelopes,stellar_type2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Circ,float64,4774671,Myr,0,5.6862e+08,0,,common_envelopes,tau_circ,alias
+COMPAS_Output.h5,CommonEnvelopes,Tau_Dynamical<CE_1,float64,4774671,Myr,0,3.49403e-06,2.43844e-08,,common_envelopes,tau_dynamical1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Dynamical<CE_2,float64,4774671,Myr,0,6.56156e-06,0,,common_envelopes,tau_dynamical2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Nuclear<CE_1,float64,4774671,Myr,0,9.29042e+307,10.4836,,common_envelopes,tau_dynamical1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Nuclear<CE_2,float64,4774671,Myr,0,3.11188e+15,0,,common_envelopes,tau_dynamical2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Radial<CE_1,float64,4774671,Myr,-1,0,-1,,common_envelopes,tau_radial1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Radial<CE_2,float64,4774671,Myr,-1,0,0,,common_envelopes,tau_radial2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Sync,float64,4774671,Myr,0,8.06386e+13,0,,common_envelopes,tau_sync1,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Thermal<CE_1,float64,4774671,Myr,0,0.400132,0.00101026,,common_envelopes,tau_thermal1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Tau_Thermal<CE_2,float64,4774671,Myr,0,0.250723,0,,common_envelopes,tau_thermal2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Teff<CE_1,float64,4774671,Tsol,0.388015,3185.65,0.807209,,common_envelopes,teff1_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Teff<CE_2,float64,4774671,Tsol,0.40318,610.925,3.30184,,common_envelopes,teff2_before_ce,suggested
+COMPAS_Output.h5,CommonEnvelopes,Time,float64,4774671,Myr,4.15562e-05,458.673,94.5284,,common_envelopes,time_ce,alias
+COMPAS_Output.h5,CommonEnvelopes,Zeta_RLOF_Analytic,float64,4774671,-,-1.07144,84.1303,0.319014,,common_envelopes,,extra
+COMPAS_Output.h5,CommonEnvelopes,Zeta_Star_Compare,float64,4774671,-,-0.124618,12.9263,0.180735,,common_envelopes,zeta_star,suggested
+COMPAS_Output.h5,Supernovae,Applied_Kick_Velocity_SN,float64,6213168,km s^-1,0,1461.18,369.348,,supernovae,applied_kick_magnitude_sn,suggested
+COMPAS_Output.h5,Supernovae,Drawn_Kick_Velocity_SN,float64,6213168,km s^-1,0,1594.69,378.247,,supernovae,,extra
+COMPAS_Output.h5,Supernovae,Eccentricity,float64,6213168,-,0,1.25477e+07,803.149,,supernovae,eccentricity_after_sn,alias
+COMPAS_Output.h5,Supernovae,Eccentricity<SN,float64,6213168,-,0,1.79575,0,,supernovae,eccentricity_before_sn,alias
+COMPAS_Output.h5,Supernovae,Experienced_RLOF_SN,bool,6213168,-,False,True,False,False: 3980580; True: 2232588,supernovae,experienced_rlof_sn,suggested
+COMPAS_Output.h5,Supernovae,Fallback_Fraction_SN,float64,6213168,-,0,1,0.0235256,,supernovae,fallback_fraction_sn,suggested
+COMPAS_Output.h5,Supernovae,Hydrogen_Poor_SN,bool,6213168,-,False,True,False,False: 3608841; True: 2604327,supernovae,is_hydrogen_poor_sn,suggested
+COMPAS_Output.h5,Supernovae,Hydrogen_Rich_SN,bool,6213168,-,False,True,True,False: 2604327; True: 3608841,supernovae,is_hydrogen_poor_sn,suggested
+COMPAS_Output.h5,Supernovae,Kick_Velocity(uK),float64,6213168,-,0,92151.5,21.481,,supernovae,systemic_velocity_x,suggested
+COMPAS_Output.h5,Supernovae,Mass_CO_Core@CO_SN,float64,6213168,Msun,1.15295,162.998,2.28722,,supernovae,co_core_mass_at_cc_sn,suggested
+COMPAS_Output.h5,Supernovae,Mass_CP,float64,6213168,Msun,0,256.121,3.02902,,supernovae,mass_cp,suggested
+COMPAS_Output.h5,Supernovae,Mass_Core@CO_SN,float64,6213168,Msun,1.15295,162.998,3.40765,,supernovae,core_mass_at_cc_sn,suggested
+COMPAS_Output.h5,Supernovae,Mass_He_Core@CO_SN,float64,6213168,Msun,1.15295,181.523,3.40765,,supernovae,he_core_mass_at_cc_sn,suggested
+COMPAS_Output.h5,Supernovae,Mass_SN,float64,6213168,Msun,0,163.37,1.27758,,supernovae,mass_sn,suggested
+COMPAS_Output.h5,Supernovae,Mass_Total@CO_SN,float64,6213168,Msun,1.38002,181.523,9.70139,,supernovae,total_mass_at_cc_sn,suggested
+COMPAS_Output.h5,Supernovae,Orb_Velocity<SN,float64,6213168,km s^-1,5.71093,2.54097e+07,17194.2,,supernovae,orb_velocity_before_sn,alias
+COMPAS_Output.h5,Supernovae,Runaway_CP,bool,6213168,-,False,True,True,False: 1851993; True: 4361175,supernovae,,extra
+COMPAS_Output.h5,Supernovae,SEED,int64,6213168,-,0,11999998,400001,,supernovae,seed,alias
+COMPAS_Output.h5,Supernovae,SN_Kick_Phi_SN,float64,6213168,-,4.1108e-07,6.28318,5.25166,,supernovae,sn_kick_phi_sn,suggested
+COMPAS_Output.h5,Supernovae,SN_Kick_Theta_SN,float64,6213168,-,-1.57024,1.57053,0.155703,,supernovae,sn_kick_theta_sn,suggested
+COMPAS_Output.h5,Supernovae,SN_Type_SN,int64,6213168,-,1,16,1,1: 5308886; 2: 755449; 4: 10623; 8: 119852; 16: 18358,supernovae,sn_type_sn,suggested
+COMPAS_Output.h5,Supernovae,Separation,float64,6213168,Rsun,-3.13289e+10,2.38172e+09,-5.74182,,supernovae,,extra
+COMPAS_Output.h5,Supernovae,Separation<SN,float64,6213168,Rsun,-2432.95,2.92043e+08,8207.85,,supernovae,fallback_fraction_sn,suggested
+COMPAS_Output.h5,Supernovae,Stellar_Type_Prev_CP,int64,6213168,-,1,16,1,1: 4715024; 2: 14295; 3: 597; 4: 368467; 5: 9762; 6: 1298; 7: 167745; 8: 21623; 9: 925; 10: 53; 11: 354015; 12: 1006; 13: 48543; 14: 509451; 16: 364,supernovae,stellar_type_prev_sn,suggested
+COMPAS_Output.h5,Supernovae,Stellar_Type_Prev_SN,int64,6213168,-,4,12,5,4: 172; 5: 3396646; 6: 234198; 7: 291757; 8: 2121274; 9: 162008; 12: 7113,supernovae,stellar_type_prev_sn,suggested
+COMPAS_Output.h5,Supernovae,Stellar_Type_SN,int64,6213168,-,13,15,13,13: 4319168; 14: 1883377; 15: 10623,supernovae,stellar_type_sn,suggested
+COMPAS_Output.h5,Supernovae,Supernova_State,int64,6213168,-,1,3,1,1: 5166876; 2: 1043991; 3: 2301,supernovae,supernova_state,alias
+COMPAS_Output.h5,Supernovae,Systemic_Velocity,float64,6213168,km s^-1,0,1110.63,0,,supernovae,systemic_velocity_x,suggested
+COMPAS_Output.h5,Supernovae,Time,float64,6213168,Myr,3.38361,457.046,28.9093,,supernovae,time_sn,alias
+COMPAS_Output.h5,Supernovae,True_Anomaly(psi)_SN,float64,6213168,-,-3.13508,6.28318,3.3466,,supernovae,,extra
+COMPAS_Output.h5,Supernovae,Unbound,bool,6213168,-,False,True,True,False: 1271084; True: 4942084,supernovae,unbound,alias

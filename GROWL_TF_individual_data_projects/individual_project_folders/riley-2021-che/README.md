@@ -2,6 +2,66 @@
 
 **Team:** Hamza
 
+## Dataset at a glance
+
+| Item | Details |
+|---|---|
+| Dataset name | riley-2021-che |
+| Nickname | Riley 2021 CHE |
+| Student(s) assigned | Hamza Ghani (@HammieG) |
+| Discord channel | #individual-hamza-che-riley; shared #individual-projects-growl-taskforce checked on 2026-12-01 |
+| Dataset authors | Jeff Riley, Ilya Mandel, Pablo Marchant, Ellen Butler, Kaila Nathaniel, Coenraad Neijssel, Spencer Shortt, Alejandro Vigna-Gómez (Zenodo creators and paper authors) |
+| Data | [Zenodo record 5595426](https://zenodo.org/records/5595426); version-specific DOI [10.5281/zenodo.5595426](https://doi.org/10.5281/zenodo.5595426), published 2021-07-01; record has no version label. Main COMPAS_Output.zip downloaded; SampledZ not downloaded. |
+| Paper describing data | Riley et al. (2021), *Chemically homogeneous evolution: a rapid population synthesis approach*, MNRAS 505, 663–676. [arXiv PDF](https://arxiv.org/pdf/2010.00002), [published DOI](https://doi.org/10.1093/mnras/stab1291). |
+| Methods paper | Team COMPAS: Riley et al. (2022), *Rapid Stellar and Binary Population Synthesis with COMPAS*, ApJS 258, 34. [arXiv PDF](https://arxiv.org/pdf/2109.10352), [published DOI](https://doi.org/10.3847/1538-4365/ac416c). This later methods paper describes the code, not the exact earlier run. |
+| Simulation code and version | COMPAS v02.11.01a, a special build; functionality integrated into public v02.11.04 (paper Acknowledgements). No embedded Run_Details version. |
+| Public code | [TeamCOMPAS/COMPAS](https://github.com/TeamCOMPAS/COMPAS), linked in paper and Zenodo. Public [v02.11.04](https://github.com/TeamCOMPAS/COMPAS/tree/v02.11.04) provides historical implementation context, not proof of identical special-build settings. An author-provided paper-specific plotting pipeline has not been verified. |
+| Parameter settings file | None in inspected main archive: contains only COMPAS_Output.h5. Four groups, no Run_Details or Details, no root attributes; no run_details.csv can be extracted. SampledZ uninspected. |
+| Submodels | Four WR wind multipliers: 0, 0.2, 0.6, 1.0. Fiducial = 1.0 (Section 3.1.3). Proposed names and SampledZ distinction in [submodels.md](submodels.md); mentor naming approval pending. |
+| Notes | Main file includes 12 million systems and BBH, BHNS and BNS outcomes, although paper focuses on BBHs. Metadata and column interpretations are being reviewed; Tasks 3–9 are not all complete. |
+
+## How to cite this dataset
+
+- Data: Riley, J., Mandel, I., Marchant, P., Butler, E., Nathaniel, K., Neijssel, C., Shortt, S., & Vigna-Gómez, A. (2021). *Chemically Homogeneous Evolution: A rapid population synthesis approach* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5595426
+- Paper: Riley, J. et al. (2021), MNRAS 505(1), 663–676, https://doi.org/10.1093/mnras/stab1291; arXiv:2010.00002.
+- Code: Team COMPAS: Riley, J. et al. (2022), ApJS 258(2), 34, https://doi.org/10.3847/1538-4365/ac416c; arXiv:2109.10352.
+
+```bibtex
+@dataset{Riley2021Data,
+  author = {Riley, Jeff and Mandel, Ilya and Marchant, Pablo and Butler, Ellen and Nathaniel, Kaila and Neijssel, Coenraad and Shortt, Spencer and Vigna-Gomez, Alejandro},
+  title = {Chemically Homogeneous Evolution: A rapid population synthesis approach},
+  year = {2021}, publisher = {Zenodo}, doi = {10.5281/zenodo.5595426}
+}
+@article{Riley2021CHE,
+  author = {Riley, Jeff and Mandel, Ilya and Marchant, Pablo and Butler, Ellen and Nathaniel, Kaila and Neijssel, Coenraad and Shortt, Spencer and Vigna-Gomez, Alejandro},
+  title = {Chemically homogeneous evolution: a rapid population synthesis approach},
+  journal = {Monthly Notices of the Royal Astronomical Society},
+  year = {2021}, volume = {505}, number = {1}, pages = {663--676},
+  doi = {10.1093/mnras/stab1291}, eprint = {2010.00002}, archivePrefix = {arXiv}
+}
+@article{TeamCOMPAS2022,
+  author = {{Team COMPAS} and Riley, Jeff and others},
+  title = {Rapid Stellar and Binary Population Synthesis with COMPAS},
+  journal = {The Astrophysical Journal Supplement Series},
+  year = {2022}, volume = {258}, number = {2}, pages = {34},
+  doi = {10.3847/1538-4365/ac416c}, eprint = {2109.10352}, archivePrefix = {arXiv}
+}
+```
+
+Citation provenance: Zenodo API metadata rechecked 2026-12-01; paper bibliographic fields checked against Crossref DOI metadata. Zenodo BibTeX export timed out and the ADS export page returned no citation text, so the entries above are metadata-based transcriptions rather than claimed direct exports. The requested Zenodo/ADS export check remains pending. Crossref's methods-paper BibTeX omitted the collaboration author; the explicit Team COMPAS credit is retained above.
+
+## Files in this folder
+
+| File | Purpose |
+|---|---|
+| [log_history.md](log_history.md) | Critical updates and pending reviews |
+| [download_instructions.md](download_instructions.md) | Task 2 download recipe and settings check |
+| [submodels.md](submodels.md) | Task 3 wind grid and proposed names |
+| [paper_summary.md](paper_summary.md) | Task 4 summary and provisional figure list |
+| [data_headers.csv](data_headers.csv) | Full development-tool inventory of the main file |
+| [column_mapping.md](column_mapping.md) | Task 5 mapping under review |
+| [metadata_verification.md](metadata_verification.md) | Task 7 provisional comparison |
+
 ## Project log (Floor)
 
 *Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
@@ -17,3 +77,9 @@
 ## Notes
 
 *New entries go below, with your name and the date, e.g. `### 2026-12-01 (Name)`.*
+
+### 2026-12-01 (Hamza Ghani, with AI assistance)
+
+Checked the new task checklist in issue #36 and prepared [download instructions](download_instructions.md). Subsequent critical updates are in [log_history.md](log_history.md). The main HDF5 was reopened: no `Run_Details` or `Details` group exists, so no settings CSV can be extracted from it. The assignment log's version `v02.11.01a` differs from the Discord topic's `v02.11.04`; this remains unverified. The Task 1 overview and citations remain to be completed.
+
+Correction later on 2026-12-01: the paper's Acknowledgements explicitly resolve the version distinction as recorded in the table above. The dataset overview and citation transcriptions have now been added; direct export verification remains pending.
