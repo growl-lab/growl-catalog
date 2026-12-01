@@ -31,7 +31,7 @@ Files checked:
 
 These columns are probably a standard column under a new name. Tick the box if the column is the same quantity, with the same definition, and write its unit. If it is not, leave the box empty and describe the column under "Columns not in the standard list".
 
-- [ ] `SystemParameters/CE_Alpha` (values 1 to 1) is `systems/po_ce_alpha` (Value of program option --common-envelope-alpha; standard unit: none). Unit in the file: 
+- [x] `SystemParameters/CE_Alpha` (values 1 to 1) is `systems/po_ce_alpha` (Value of program option --common-envelope-alpha; standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/CH_on_MS_1` (values False to True) is `systems/che_on_ms1` (Flag to indicate whether the star evolved as a CH star for its entire MS lifetime; standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/CH_on_MS_2` (values False to True) is `systems/che_on_ms2` (Flag to indicate whether the star evolved as a CH star for its entire MS lifetime; standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/Mass@ZAMS_1` (values 4.00171 to 149.999) is `systems/mass1_zams` (Birth (zero-age main sequence, ZAMS) mass of star 1, the initially more massive star; standard unit: Msun). Unit in the file:  Msun
@@ -40,13 +40,13 @@ These columns are probably a standard column under a new name. Tick the box if t
 - [x] `SystemParameters/Metallicity@ZAMS_2` (values 0.0001 to 0.0149624) is `systems/metallicity2_zams` (ZAMS Metallicity; standard unit: none). Unit in the file:  dimensionless
 - [ ] `SystemParameters/Omega@ZAMS_1` (values 0 to 0) is `systems/omega1_zams` (Angular frequency at ZAMS; standard unit: Hz). Unit in the file: 
 - [ ] `SystemParameters/Omega@ZAMS_2` (values 0 to 0) is `systems/omega2_zams` (Angular frequency at ZAMS; standard unit: Hz). Unit in the file: 
-- [ ] `SystemParameters/SN_Kick_Magnitude_Random_Number_1` (values 2.60538e-07 to 1) is `systems/sn_kick_magnitude_random_number1` (Random number for drawing the supernova kick magnitude (if required); standard unit: none). Unit in the file: 
-- [ ] `SystemParameters/SN_Kick_Magnitude_Random_Number_2` (values 3.0268e-08 to 1) is `systems/sn_kick_magnitude_random_number2` (Random number for drawing the supernova kick magnitude (if required); standard unit: none). Unit in the file: 
+- [x] `SystemParameters/SN_Kick_Magnitude_Random_Number_1` (values 2.60538e-07 to 1) is `systems/sn_kick_magnitude_random_number1` (Random number for drawing the supernova kick magnitude (if required); standard unit: none). Unit in the file:  dimensionless
+- [x] `SystemParameters/SN_Kick_Magnitude_Random_Number_2` (values 3.0268e-08 to 1) is `systems/sn_kick_magnitude_random_number2` (Random number for drawing the supernova kick magnitude (if required); standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/Separation@ZAMS` (values 0.01 to 1000) is `systems/semi_major_axis_zams` (Initial semi-major axis of the orbit; standard unit: AU). Unit in the file:  AU
-- [ ] `SystemParameters/Sigma_Kick_CCSN_BH` (values 265 to 265) is `systems/po_sigma_kick_ccsn_bh` (Value of program option --kick-magnitude-sigma-CCSN-BH; standard unit: km s^-1). Unit in the file: 
-- [ ] `SystemParameters/Sigma_Kick_CCSN_NS` (values 265 to 265) is `systems/po_sigma_kick_ccsn_ns` (Value of program option --kick-magnitude-sigma-CCSN-NS; standard unit: km s^-1). Unit in the file: 
-- [ ] `SystemParameters/Sigma_Kick_ECSN` (values 30 to 30) is `systems/po_sigma_kick_ecsn` (Value of program option --kick-magnitude-sigma-ECSN; standard unit: km s^-1). Unit in the file: 
-- [ ] `SystemParameters/Sigma_Kick_USSN` (values 30 to 30) is `systems/po_sigma_kick_ussn` (Value of program option --kick-magnitude-sigma-USSN; standard unit: km s^-1). Unit in the file: 
+- [x] `SystemParameters/Sigma_Kick_CCSN_BH` (values 265 to 265) is `systems/po_sigma_kick_ccsn_bh` (Value of program option --kick-magnitude-sigma-CCSN-BH; standard unit: km s^-1). Unit in the file:  km s^-1
+- [x] `SystemParameters/Sigma_Kick_CCSN_NS` (values 265 to 265) is `systems/po_sigma_kick_ccsn_ns` (Value of program option --kick-magnitude-sigma-CCSN-NS; standard unit: km s^-1). Unit in the file:  km s^-1
+- [x] `SystemParameters/Sigma_Kick_ECSN` (values 30 to 30) is `systems/po_sigma_kick_ecsn` (Value of program option --kick-magnitude-sigma-ECSN; standard unit: km s^-1). Unit in the file:  km s^-1
+- [x] `SystemParameters/Sigma_Kick_USSN` (values 30 to 30) is `systems/po_sigma_kick_ussn` (Value of program option --kick-magnitude-sigma-USSN; standard unit: km s^-1). Unit in the file:  km s^-1
 - [x] `SystemParameters/Stellar_Type@ZAMS_1` (values 1 to 16) is `systems/stellar_type1_zams` (Stellar type of star 1 at birth, as a Hurley et al; standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/Stellar_Type@ZAMS_2` (values 1 to 16) is `systems/stellar_type2_zams` (Stellar type of star 2 at birth (Hurley et al; standard unit: none). Unit in the file:  dimensionless
 - [x] `SystemParameters/Stellar_Type_1` (values 1 to 16) is `systems/stellar_type1_final` (Stellar type (per Hurley2000); standard unit: none). Unit in the file:  dimensionless
@@ -60,84 +60,84 @@ These columns are probably a standard column under a new name. Tick the box if t
 - [x] `DoubleCompactObjects/Separation@DCO` (values 0.000117036 to 772495) is `double_compact_objects/semi_major_axis_dco` (Semi-major axis of the orbit when the double compact object forms; standard unit: AU). Unit in the file:  AU
 - [x] `DoubleCompactObjects/Stellar_Type_1` (values 13 to 14) is `double_compact_objects/stellar_type1_dco` (Final stellar type of star 1 (Hurley et al; standard unit: none). Unit in the file:  dimensionless
 - [x] `DoubleCompactObjects/Stellar_Type_2` (values 13 to 14) is `double_compact_objects/stellar_type2_dco` (Final stellar type of star 2 (13 = neutron star, 14 = black hole); standard unit: none). Unit in the file:  dimensionless
-- [ ] `CommonEnvelopes/BE_Fixed_1` (values 0 to 2.75296e+52) is `common_envelopes/be_fixed1` (Absolute value of the envelope binding energy calculated using a fixed lambda parameter; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Fixed_2` (values 0 to 9.46361e+51) is `common_envelopes/be_fixed2` (Absolute value of the envelope binding energy calculated using a fixed lambda parameter; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Kruckow_1` (values 0 to 1.03539e+51) is `common_envelopes/be_kruckow1` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Kruckow_2` (values 0 to 1.04688e+51) is `common_envelopes/be_kruckow2` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Loveridge_1` (values 0 to 1.81428e+295) is `common_envelopes/be_loveridge1` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Loveridge_2` (values 0 to 6.86644e+294) is `common_envelopes/be_loveridge2` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Loveridge_Winds_1` (values 0 to 1.81428e+295) is `common_envelopes/be_loveridge_winds1` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Loveridge_Winds_2` (values 0 to 6.86644e+294) is `common_envelopes/be_loveridge_winds2` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Nanjing_1` (values 0 to 1.79587e+52) is `common_envelopes/be_nanjing1` (Absolute value of the envelope binding energy calculated as per the COMPAS documentation; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/BE_Nanjing_2` (values 0 to 7.22863e+51) is `common_envelopes/be_nanjing2` (Absolute value of the envelope binding energy calculated as per the COMPAS documentation; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/Binding_Energy<CE_1` (values 0 to 1.79587e+52) is `common_envelopes/binding_energy1_before_ce` (Absolute value of the binding energy at the onset of unstable RLOF leading to the CE; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/Binding_Energy<CE_2` (values 0 to 7.22863e+51) is `common_envelopes/binding_energy2_before_ce` (Absolute value of the binding energy at the onset of unstable RLOF leading to the CE; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/CE_Event_Count` (values 1 to 2) is `common_envelopes/ce_event_number` (The number of common envelope events; standard unit: none). Unit in the file: 
+- [x] `CommonEnvelopes/BE_Fixed_1` (values 0 to 2.75296e+52) is `common_envelopes/be_fixed1` (Absolute value of the envelope binding energy calculated using a fixed lambda parameter; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Fixed_2` (values 0 to 9.46361e+51) is `common_envelopes/be_fixed2` (Absolute value of the envelope binding energy calculated using a fixed lambda parameter; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Kruckow_1` (values 0 to 1.03539e+51) is `common_envelopes/be_kruckow1` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Kruckow_2` (values 0 to 1.04688e+51) is `common_envelopes/be_kruckow2` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Loveridge_1` (values 0 to 1.81428e+295) is `common_envelopes/be_loveridge1` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Loveridge_2` (values 0 to 6.86644e+294) is `common_envelopes/be_loveridge2` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Loveridge_Winds_1` (values 0 to 1.81428e+295) is `common_envelopes/be_loveridge_winds1` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Loveridge_Winds_2` (values 0 to 6.86644e+294) is `common_envelopes/be_loveridge_winds2` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Nanjing_1` (values 0 to 1.79587e+52) is `common_envelopes/be_nanjing1` (Absolute value of the envelope binding energy calculated as per the COMPAS documentation; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/BE_Nanjing_2` (values 0 to 7.22863e+51) is `common_envelopes/be_nanjing2` (Absolute value of the envelope binding energy calculated as per the COMPAS documentation; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/Binding_Energy<CE_1` (values 0 to 1.79587e+52) is `common_envelopes/binding_energy1_before_ce` (Absolute value of the binding energy at the onset of unstable RLOF leading to the CE; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/Binding_Energy<CE_2` (values 0 to 7.22863e+51) is `common_envelopes/binding_energy2_before_ce` (Absolute value of the binding energy at the onset of unstable RLOF leading to the CE; standard unit: erg). Unit in the file:  erg
+- [x] `CommonEnvelopes/CE_Event_Count` (values 1 to 2) is `common_envelopes/ce_event_number` (The number of common envelope events; standard unit: none). Unit in the file:  dimensionless
 - [ ] `CommonEnvelopes/Core_Mass_1` (values 0 to 243.723) is `common_envelopes/mass1_before_ce` (Mass of the primary star immediately prior to common envelope event; standard unit: Msun). Unit in the file: 
 - [ ] `CommonEnvelopes/Core_Mass_2` (values 0 to 157.224) is `common_envelopes/mass2_before_ce` (Mass of the secondary star immediately prior to common envelope event; standard unit: Msun). Unit in the file: 
 - [ ] `CommonEnvelopes/Kruckow_1` (values 0.0237984 to 31534.9) is `common_envelopes/be_kruckow1` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file: 
 - [ ] `CommonEnvelopes/Kruckow_2` (values 0.0245286 to 31405.7) is `common_envelopes/be_kruckow2` (Absolute value of the envelope binding energy calculated using the fit by Vigna-Gomez2018 to Kruckow2016; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda@CE_1` (values 0.00651293 to 109.594) is `common_envelopes/lambda1_at_ce` (Common-envelope lambda parameter calculated at the unstable RLOF leading to the CE; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda@CE_2` (values 0.05 to 824.237) is `common_envelopes/lambda2_at_ce` (Common-envelope lambda parameter calculated at the unstable RLOF leading to the CE; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda_Fixed_1` (values 0.1 to 0.1) is `common_envelopes/lambda_fixed1` (Universal common envelope lambda parameter specified by the user (program option --common-envelope-lambda); standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda_Fixed_2` (values 0.1 to 0.1) is `common_envelopes/lambda_fixed2` (Universal common envelope lambda parameter specified by the user (program option --common-envelope-lambda); standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda_Nanjing_1` (values 0.00651293 to 109.594) is `common_envelopes/lambda_nanjing1` (Envelope binding energy parameter lambda calculated as per the COMPAS documentation; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Lambda_Nanjing_2` (values 0.05 to 824.237) is `common_envelopes/lambda_nanjing2` (Envelope binding energy parameter lambda calculated as per the COMPAS documentation; standard unit: none). Unit in the file: 
+- [x] `CommonEnvelopes/Lambda@CE_1` (values 0.00651293 to 109.594) is `common_envelopes/lambda1_at_ce` (Common-envelope lambda parameter calculated at the unstable RLOF leading to the CE; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Lambda@CE_2` (values 0.05 to 824.237) is `common_envelopes/lambda2_at_ce` (Common-envelope lambda parameter calculated at the unstable RLOF leading to the CE; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Lambda_Fixed_1` (values 0.1 to 0.1) is `common_envelopes/lambda_fixed1` (Universal common envelope lambda parameter specified by the user (program option --common-envelope-lambda); standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Lambda_Fixed_2` (values 0.1 to 0.1) is `common_envelopes/lambda_fixed2` (Universal common envelope lambda parameter specified by the user (program option --common-envelope-lambda); standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Lambda_Nanjing_1` (values 0.00651293 to 109.594) is `common_envelopes/lambda_nanjing1` (Envelope binding energy parameter lambda calculated as per the COMPAS documentation; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Lambda_Nanjing_2` (values 0.05 to 824.237) is `common_envelopes/lambda_nanjing2` (Envelope binding energy parameter lambda calculated as per the COMPAS documentation; standard unit: none). Unit in the file:  dimensionless
 - [ ] `CommonEnvelopes/Loveridge_1` (values 0 to 1.51904e+308) is `common_envelopes/be_loveridge1` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file: 
 - [ ] `CommonEnvelopes/Loveridge_2` (values 0 to 1.7755e+308) is `common_envelopes/be_loveridge2` (Absolute value of the envelope binding energy calculated as per Loveridge2011; standard unit: erg). Unit in the file: 
 - [ ] `CommonEnvelopes/Loveridge_Winds_1` (values 0 to 1.51904e+308) is `common_envelopes/be_loveridge_winds1` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file: 
 - [ ] `CommonEnvelopes/Loveridge_Winds_2` (values 0 to 1.7755e+308) is `common_envelopes/be_loveridge_winds2` (Absolute value of the envelope binding energy calculated as per Webbink1984 & Loveridge2011 including winds; standard unit: erg). Unit in the file: 
-- [ ] `CommonEnvelopes/Luminosity<CE_1` (values 0 to 3.47358e+07) is `common_envelopes/luminosity1_before_ce` (Luminosity at the onset of unstable RLOF leading to the CE; standard unit: Lsun). Unit in the file: 
-- [ ] `CommonEnvelopes/Luminosity<CE_2` (values 0.506756 to 4.27512e+07) is `common_envelopes/luminosity2_before_ce` (Luminosity at the onset of unstable RLOF leading to the CE; standard unit: Lsun). Unit in the file: 
-- [ ] `CommonEnvelopes/Mass_1<CE` (values 0.391064 to 247.852) is `common_envelopes/mass1_before_ce` (Mass of the primary star immediately prior to common envelope event; standard unit: Msun). Unit in the file: 
-- [ ] `CommonEnvelopes/Mass_2<CE` (values 0.670488 to 242.864) is `common_envelopes/mass2_before_ce` (Mass of the secondary star immediately prior to common envelope event; standard unit: Msun). Unit in the file: 
-- [ ] `CommonEnvelopes/Mass_Env_1` (values 0 to 128.367) is `common_envelopes/mass_env1` (Envelope mass calculated using Hurley2000; standard unit: Msun). Unit in the file: 
-- [ ] `CommonEnvelopes/Mass_Env_2` (values 0 to 139.915) is `common_envelopes/mass_env2` (Envelope mass calculated using Hurley2000; standard unit: Msun). Unit in the file: 
-- [ ] `CommonEnvelopes/RLOF_1` (values False to True) is `common_envelopes/rlof1` (Flag to indicate whether the star is currently undergoing Roche Lobe overflow; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/RLOF_2` (values False to True) is `common_envelopes/rlof2` (Flag to indicate whether the star is currently undergoing Roche Lobe overflow; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Radius_1<CE` (values -0.136984 to 21790.6) is `common_envelopes/radius1_before_ce` (Radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
+- [x] `CommonEnvelopes/Luminosity<CE_1` (values 0 to 3.47358e+07) is `common_envelopes/luminosity1_before_ce` (Luminosity at the onset of unstable RLOF leading to the CE; standard unit: Lsun). Unit in the file:  Lsun
+- [x] `CommonEnvelopes/Luminosity<CE_2` (values 0.506756 to 4.27512e+07) is `common_envelopes/luminosity2_before_ce` (Luminosity at the onset of unstable RLOF leading to the CE; standard unit: Lsun). Unit in the file:  Lsun
+- [x] `CommonEnvelopes/Mass_1<CE` (values 0.391064 to 247.852) is `common_envelopes/mass1_before_ce` (Mass of the primary star immediately prior to common envelope event; standard unit: Msun). Unit in the file:  Msun
+- [x] `CommonEnvelopes/Mass_2<CE` (values 0.670488 to 242.864) is `common_envelopes/mass2_before_ce` (Mass of the secondary star immediately prior to common envelope event; standard unit: Msun). Unit in the file:  Msun
+- [x] `CommonEnvelopes/Mass_Env_1` (values 0 to 128.367) is `common_envelopes/mass_env1` (Envelope mass calculated using Hurley2000; standard unit: Msun). Unit in the file:  Msun
+- [x] `CommonEnvelopes/Mass_Env_2` (values 0 to 139.915) is `common_envelopes/mass_env2` (Envelope mass calculated using Hurley2000; standard unit: Msun). Unit in the file:  Msun
+- [x] `CommonEnvelopes/RLOF_1` (values False to True) is `common_envelopes/rlof1` (Flag to indicate whether the star is currently undergoing Roche Lobe overflow; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/RLOF_2` (values False to True) is `common_envelopes/rlof2` (Flag to indicate whether the star is currently undergoing Roche Lobe overflow; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Radius_1<CE` (values -0.136984 to 21790.6) is `common_envelopes/radius1_before_ce` (Radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file:  Rsun
 - [ ] `CommonEnvelopes/Radius_1>CE` (values -0.137183 to 187.013) is `common_envelopes/radius1_before_ce` (Radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
-- [ ] `CommonEnvelopes/Radius_2<CE` (values 1.4374e-05 to 20824.8) is `common_envelopes/radius2_before_ce` (Radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
+- [x] `CommonEnvelopes/Radius_2<CE` (values 1.4374e-05 to 20824.8) is `common_envelopes/radius2_before_ce` (Radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file:  Rsun
 - [ ] `CommonEnvelopes/Radius_2>CE` (values -0.137173 to 187.019) is `common_envelopes/radius2_before_ce` (Radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
-- [ ] `CommonEnvelopes/RocheLobe_1<CE` (values 0.138344 to 1.6576e+07) is `common_envelopes/roche_lobe1_before_ce` (Roche radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
+- [x] `CommonEnvelopes/RocheLobe_1<CE` (values 0.138344 to 1.6576e+07) is `common_envelopes/roche_lobe1_before_ce` (Roche radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file:  Rsun
 - [ ] `CommonEnvelopes/RocheLobe_1>CE` (values 0.00758654 to 3.23974e+06) is `common_envelopes/roche_lobe1_before_ce` (Roche radius of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
-- [ ] `CommonEnvelopes/RocheLobe_2<CE` (values 0.140699 to 3.96482e+07) is `common_envelopes/roche_lobe2_before_ce` (Roche radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
+- [x] `CommonEnvelopes/RocheLobe_2<CE` (values 0.140699 to 3.96482e+07) is `common_envelopes/roche_lobe2_before_ce` (Roche radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file:  Rsun
 - [ ] `CommonEnvelopes/RocheLobe_2>CE` (values 0.0107577 to 1.0686e+07) is `common_envelopes/roche_lobe2_before_ce` (Roche radius of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: Rsun). Unit in the file: 
 - [ ] `CommonEnvelopes/Stellar_Type_1` (values 1 to 14) is `common_envelopes/stellar_type1_after_ce` (Stellar type (per Hurley2000); standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Stellar_Type_1<CE` (values 1 to 14) is `common_envelopes/stellar_type1_before_ce` (Stellar type (per Hurley2000) of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: none). Unit in the file: 
+- [x] `CommonEnvelopes/Stellar_Type_1<CE` (values 1 to 14) is `common_envelopes/stellar_type1_before_ce` (Stellar type (per Hurley2000) of the primary star at the onset of RLOF leading to the common-envelope episode; standard unit: none). Unit in the file:  dimensionless
 - [ ] `CommonEnvelopes/Stellar_Type_2` (values 1 to 14) is `common_envelopes/stellar_type2_after_ce` (Stellar type (per Hurley2000); standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Stellar_Type_2<CE` (values 1 to 14) is `common_envelopes/stellar_type2_before_ce` (Stellar type (per Hurley2000) of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: none). Unit in the file: 
-- [ ] `CommonEnvelopes/Tau_Dynamical<CE_1` (values 0 to 3.49403e-06) is `common_envelopes/tau_dynamical1_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file: 
-- [ ] `CommonEnvelopes/Tau_Dynamical<CE_2` (values 0 to 6.56156e-06) is `common_envelopes/tau_dynamical2_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file: 
+- [x] `CommonEnvelopes/Stellar_Type_2<CE` (values 1 to 14) is `common_envelopes/stellar_type2_before_ce` (Stellar type (per Hurley2000) of the secondary star at the onset of RLOF leading to the common-envelope episode; standard unit: none). Unit in the file:  dimensionless
+- [x] `CommonEnvelopes/Tau_Dynamical<CE_1` (values 0 to 3.49403e-06) is `common_envelopes/tau_dynamical1_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file:  Myr
+- [x] `CommonEnvelopes/Tau_Dynamical<CE_2` (values 0 to 6.56156e-06) is `common_envelopes/tau_dynamical2_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file:  Myr
 - [ ] `CommonEnvelopes/Tau_Nuclear<CE_1` (values 0 to 9.29042e+307) is `common_envelopes/tau_dynamical1_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file: 
 - [ ] `CommonEnvelopes/Tau_Nuclear<CE_2` (values 0 to 3.11188e+15) is `common_envelopes/tau_dynamical2_before_ce` (Dynamical timescale immediately prior to common envelope event; standard unit: Myr). Unit in the file: 
 - [ ] `CommonEnvelopes/Tau_Radial<CE_1` (values -1 to 0) is `common_envelopes/tau_radial1_before_ce` (e-folding time of stellar radius immediately following common envelope event; standard unit: Myr). Unit in the file: 
 - [ ] `CommonEnvelopes/Tau_Radial<CE_2` (values -1 to 0) is `common_envelopes/tau_radial2_before_ce` (e-folding time of stellar radius immediately following common envelope event; standard unit: Myr). Unit in the file: 
 - [ ] `CommonEnvelopes/Tau_Sync` (values 0 to 8.06386e+13) is `common_envelopes/tau_sync1` (Tidal synchronisation timescale for the primary star; standard unit: Myr). Unit in the file: 
-- [ ] `CommonEnvelopes/Tau_Thermal<CE_1` (values 0 to 0.400132) is `common_envelopes/tau_thermal1_before_ce` (Thermal timescale at the onset of the unstable RLOF leading to the CE; standard unit: Myr). Unit in the file: 
-- [ ] `CommonEnvelopes/Tau_Thermal<CE_2` (values 0 to 0.250723) is `common_envelopes/tau_thermal2_before_ce` (Thermal timescale at the onset of the unstable RLOF leading to the CE; standard unit: Myr). Unit in the file: 
+- [x] `CommonEnvelopes/Tau_Thermal<CE_1` (values 0 to 0.400132) is `common_envelopes/tau_thermal1_before_ce` (Thermal timescale at the onset of the unstable RLOF leading to the CE; standard unit: Myr). Unit in the file:  Myr
+- [x] `CommonEnvelopes/Tau_Thermal<CE_2` (values 0 to 0.250723) is `common_envelopes/tau_thermal2_before_ce` (Thermal timescale at the onset of the unstable RLOF leading to the CE; standard unit: Myr). Unit in the file:  Myr
 - [ ] `CommonEnvelopes/Teff<CE_1` (values 0.388015 to 3185.65) is `common_envelopes/teff1_before_ce` (Effective temperature at the unstable RLOF leading to the CE; standard unit: K). Unit in the file: 
 - [ ] `CommonEnvelopes/Teff<CE_2` (values 0.40318 to 610.925) is `common_envelopes/teff2_before_ce` (Effective temperature at the unstable RLOF leading to the CE; standard unit: K). Unit in the file: 
-- [ ] `CommonEnvelopes/Zeta_Star_Compare` (values -0.124618 to 12.9263) is `common_envelopes/zeta_star` (Mass-radius exponent of the star at the onset of the RLOF; standard unit: none). Unit in the file: 
-- [ ] `Supernovae/Applied_Kick_Velocity_SN` (values 0 to 1461.18) is `supernovae/applied_kick_magnitude_sn` (Magnitude of natal kick received during a supernova; standard unit: km s^-1). Unit in the file: 
-- [ ] `Supernovae/Experienced_RLOF_SN` (values False to True) is `supernovae/experienced_rlof_sn` (Flag to indicate whether the star has overflowed its Roche Lobe at any time prior to the current timestep; standard unit: none). Unit in the file: 
-- [ ] `Supernovae/Fallback_Fraction_SN` (values 0 to 1) is `supernovae/fallback_fraction_sn` (Fallback fraction during a supernova; standard unit: none). Unit in the file: 
-- [ ] `Supernovae/Hydrogen_Poor_SN` (values False to True) is `supernovae/is_hydrogen_poor_sn` (Flag to indicate if the star is hydrogen poor; standard unit: none). Unit in the file: 
+- [x] `CommonEnvelopes/Zeta_Star_Compare` (values -0.124618 to 12.9263) is `common_envelopes/zeta_star` (Mass-radius exponent of the star at the onset of the RLOF; standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/Applied_Kick_Velocity_SN` (values 0 to 1461.18) is `supernovae/applied_kick_magnitude_sn` (Magnitude of natal kick received during a supernova; standard unit: km s^-1). Unit in the file:  km s^-1
+- [x] `Supernovae/Experienced_RLOF_SN` (values False to True) is `supernovae/experienced_rlof_sn` (Flag to indicate whether the star has overflowed its Roche Lobe at any time prior to the current timestep; standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/Fallback_Fraction_SN` (values 0 to 1) is `supernovae/fallback_fraction_sn` (Fallback fraction during a supernova; standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/Hydrogen_Poor_SN` (values False to True) is `supernovae/is_hydrogen_poor_sn` (Flag to indicate if the star is hydrogen poor; standard unit: none). Unit in the file:  dimensionless
 - [ ] `Supernovae/Hydrogen_Rich_SN` (values False to True) is `supernovae/is_hydrogen_poor_sn` (Flag to indicate if the star is hydrogen poor; standard unit: none). Unit in the file: 
 - [ ] `Supernovae/Kick_Velocity(uK)` (values 0 to 92151.5) is `supernovae/systemic_velocity_x` (Post-supernova systemic (centre-of-mass) velocity in x-direction; standard unit: km s^-1). Unit in the file: 
-- [ ] `Supernovae/Mass_CO_Core@CO_SN` (values 1.15295 to 162.998) is `supernovae/co_core_mass_at_cc_sn` (Carbon-Oxygen core mass immediately prior to a supernova; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/Mass_CP` (values 0 to 256.121) is `supernovae/mass_cp` (Mass; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/Mass_Core@CO_SN` (values 1.15295 to 162.998) is `supernovae/core_mass_at_cc_sn` (Core mass immediately prior to a supernova; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/Mass_He_Core@CO_SN` (values 1.15295 to 181.523) is `supernovae/he_core_mass_at_cc_sn` (Helium core mass immediately prior to a supernova; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/Mass_SN` (values 0 to 163.37) is `supernovae/mass_sn` (Mass; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/Mass_Total@CO_SN` (values 1.38002 to 181.523) is `supernovae/total_mass_at_cc_sn` (Total mass of the star at the beginning of a supernova event; standard unit: Msun). Unit in the file: 
-- [ ] `Supernovae/SN_Kick_Phi_SN` (values 4.1108e-07 to 6.28318) is `supernovae/sn_kick_phi_sn` (Angle between 'x' and 'y', both in the orbital plane of supernovae vector (rad); standard unit: none). Unit in the file: 
-- [ ] `Supernovae/SN_Kick_Theta_SN` (values -1.57024 to 1.57053) is `supernovae/sn_kick_theta_sn` (Angle between the orbital plane and the ’z’ axis of supernovae vector (rad); standard unit: none). Unit in the file: 
-- [ ] `Supernovae/SN_Type_SN` (values 1 to 16) is `supernovae/sn_type_sn` (The type of supernova event currently being experienced by the star; standard unit: none). Unit in the file: 
+- [x] `Supernovae/Mass_CO_Core@CO_SN` (values 1.15295 to 162.998) is `supernovae/co_core_mass_at_cc_sn` (Carbon-Oxygen core mass immediately prior to a supernova; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/Mass_CP` (values 0 to 256.121) is `supernovae/mass_cp` (Mass; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/Mass_Core@CO_SN` (values 1.15295 to 162.998) is `supernovae/core_mass_at_cc_sn` (Core mass immediately prior to a supernova; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/Mass_He_Core@CO_SN` (values 1.15295 to 181.523) is `supernovae/he_core_mass_at_cc_sn` (Helium core mass immediately prior to a supernova; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/Mass_SN` (values 0 to 163.37) is `supernovae/mass_sn` (Mass; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/Mass_Total@CO_SN` (values 1.38002 to 181.523) is `supernovae/total_mass_at_cc_sn` (Total mass of the star at the beginning of a supernova event; standard unit: Msun). Unit in the file:  Msun
+- [x] `Supernovae/SN_Kick_Phi_SN` (values 4.1108e-07 to 6.28318) is `supernovae/sn_kick_phi_sn` (Angle between 'x' and 'y', both in the orbital plane of supernovae vector (rad); standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/SN_Kick_Theta_SN` (values -1.57024 to 1.57053) is `supernovae/sn_kick_theta_sn` (Angle between the orbital plane and the ’z’ axis of supernovae vector (rad); standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/SN_Type_SN` (values 1 to 16) is `supernovae/sn_type_sn` (The type of supernova event currently being experienced by the star; standard unit: none). Unit in the file:  dimensionless
 - [ ] `Supernovae/Separation<SN` (values -2432.95 to 2.92043e+08) is `supernovae/fallback_fraction_sn` (Fallback fraction during a supernova; standard unit: none). Unit in the file: 
 - [ ] `Supernovae/Stellar_Type_Prev_CP` (values 1 to 16) is `supernovae/stellar_type_prev_sn` (Stellar type (per Hurley2000) at previous timestep; standard unit: none). Unit in the file: 
-- [ ] `Supernovae/Stellar_Type_Prev_SN` (values 4 to 12) is `supernovae/stellar_type_prev_sn` (Stellar type (per Hurley2000) at previous timestep; standard unit: none). Unit in the file: 
-- [ ] `Supernovae/Stellar_Type_SN` (values 13 to 15) is `supernovae/stellar_type_sn` (Stellar type (per Hurley2000); standard unit: none). Unit in the file: 
+- [x] `Supernovae/Stellar_Type_Prev_SN` (values 4 to 12) is `supernovae/stellar_type_prev_sn` (Stellar type (per Hurley2000) at previous timestep; standard unit: none). Unit in the file:  dimensionless
+- [x] `Supernovae/Stellar_Type_SN` (values 13 to 15) is `supernovae/stellar_type_sn` (Stellar type (per Hurley2000); standard unit: none). Unit in the file:  dimensionless
 - [ ] `Supernovae/Systemic_Velocity` (values 0 to 1110.63) is `supernovae/systemic_velocity_x` (Post-supernova systemic (centre-of-mass) velocity in x-direction; standard unit: km s^-1). Unit in the file: 
 
 ## Found under the standard name or a known other name
@@ -201,29 +201,29 @@ Please fill in the unit, what the column is, and where you found this (paper sec
 
 | Group | Column | dtype | Min | Max | Example | Unit | What it is | Source |
 |---|---|---|---|---|---|---|---|---|
-| `SystemParameters` | `Equilibrated` | bool | False | False | False | | | |
-| `SystemParameters` | `Experienced_RLOF_1` | bool | False | True | True | | | |
-| `SystemParameters` | `Experienced_RLOF_2` | bool | False | True | True | | | |
-| `SystemParameters` | `Experienced_SN_Type_1` | int64 | 0 | 16 | 0 | | | |
-| `SystemParameters` | `Experienced_SN_Type_2` | int64 | 0 | 16 | 0 | | | |
-| `SystemParameters` | `LBV_Multiplier` | float64 | 1.5 | 1.5 | 1.5 | | | |
-| `SystemParameters` | `LBV_Phase_Flag_1` | bool | False | True | False | | | |
-| `SystemParameters` | `LBV_Phase_Flag_2` | bool | False | True | False | | | |
-| `SystemParameters` | `SN_Kick_Mean_Anomaly_1` | float64 | 5.99796e-08 | 6.28318 | 4.28151 | | | |
-| `SystemParameters` | `SN_Kick_Mean_Anomaly_2` | float64 | 2.92584e-07 | 6.28318 | 0.627867 | | | |
-| `SystemParameters` | `SN_Kick_Phi_1` | float64 | 2.73566e-07 | 6.28318 | 5.78999 | | | |
-| `SystemParameters` | `SN_Kick_Phi_2` | float64 | 2.50159e-07 | 6.28318 | 3.50332 | | | |
-| `SystemParameters` | `SN_Kick_Theta_1` | float64 | -1.56989 | 1.57053 | 0.503087 | | | |
-| `SystemParameters` | `SN_Kick_Theta_2` | float64 | -1.57029 | 1.57065 | 0.29838 | | | |
-| `SystemParameters` | `Time` | float64 | 0 | 14200 | 150.867 | | | |
-| `SystemParameters` | `WR_Multiplier` | float64 | 0 | 1 | 0 | | | |
-| `CommonEnvelopes` | `Separation<CE` | float64 | 0.462188 | 7.22468e+07 | 268.58 | | | |
-| `CommonEnvelopes` | `Separation>CE` | float64 | 0 | 1.75746e+07 | 5.72738 | | | |
-| `CommonEnvelopes` | `Zeta_RLOF_Analytic` | float64 | -1.07144 | 84.1303 | 0.319014 | | | |
-| `Supernovae` | `Drawn_Kick_Velocity_SN` | float64 | 0 | 1594.69 | 378.247 | | | |
-| `Supernovae` | `Runaway_CP` | bool | False | True | True | | | |
-| `Supernovae` | `Separation` | float64 | -3.13289e+10 | 2.38172e+09 | -5.74182 | | | |
-| `Supernovae` | `True_Anomaly(psi)_SN` | float64 | -3.13508 | 6.28318 | 3.3466 | | | |
+| `SystemParameters` | `Equilibrated` | bool | False | False | False | dimensionless | Binary masses equilibrated flag; distinct from Equilibrated_At_Birth; all False in this file | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `Experienced_RLOF_1` | bool | False | True | True | dimensionless | Star 1 has experienced Roche-lobe overflow | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `Experienced_RLOF_2` | bool | False | True | True | dimensionless | Star 2 has experienced Roche-lobe overflow | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `Experienced_SN_Type_1` | int64 | 0 | 16 | 0 | dimensionless | Bitmask of supernova events experienced by star 1; retain integer encoding | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `Experienced_SN_Type_2` | int64 | 0 | 16 | 0 | dimensionless | Bitmask of supernova events experienced by star 2; retain integer encoding | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `LBV_Multiplier` | float64 | 1.5 | 1.5 | 1.5 | dimensionless | Multiplier f_LBV in the LBV mass-loss prescription; value 1.5 (paper 3.1.3) | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `LBV_Phase_Flag_1` | bool | False | True | False | dimensionless | Star 1 has entered an LBV phase | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `LBV_Phase_Flag_2` | bool | False | True | False | dimensionless | Star 2 has entered an LBV phase | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Mean_Anomaly_1` | float64 | 5.99796e-08 | 6.28318 | 4.28151 | rad | Mean anomaly used for supernova kick geometry of star 1 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Mean_Anomaly_2` | float64 | 2.92584e-07 | 6.28318 | 0.627867 | rad | Mean anomaly used for supernova kick geometry of star 2 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Phi_1` | float64 | 2.73566e-07 | 6.28318 | 5.78999 | rad | In-plane kick direction angle for star 1 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Phi_2` | float64 | 2.50159e-07 | 6.28318 | 3.50332 | rad | In-plane kick direction angle for star 2 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Theta_1` | float64 | -1.56989 | 1.57053 | 0.503087 | rad | Kick angle out of the orbital plane for star 1 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `SN_Kick_Theta_2` | float64 | -1.57029 | 1.57065 | 0.29838 | rad | Kick angle out of the orbital plane for star 2 | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `Time` | float64 | 0 | 14200 | 150.867 | Myr | Age of binary at the final recorded system state; not the DCO formation time | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `SystemParameters` | `WR_Multiplier` | float64 | 0 | 1 | 0 | dimensionless | Wolf–Rayet wind multiplier f_WR; four submodel values (paper 3.1.3) | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `CommonEnvelopes` | `Separation<CE` | float64 | 0.462188 | 7.22468e+07 | 268.58 | AU | Semi-major axis before common envelope | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `CommonEnvelopes` | `Separation>CE` | float64 | 0 | 1.75746e+07 | 5.72738 | AU | Semi-major axis after common envelope | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `CommonEnvelopes` | `Zeta_RLOF_Analytic` | float64 | -1.07144 | 84.1303 | 0.319014 | dimensionless | Analytical Roche-lobe mass-radius response exponent; legacy ZetaRLOFAnalytic | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `Supernovae` | `Drawn_Kick_Velocity_SN` | float64 | 0 | 1594.69 | 378.247 | km s^-1 | Drawn kick speed before fallback modulation; differs from Applied_Kick_Velocity_SN | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `Supernovae` | `Runaway_CP` | bool | False | True | True | dimensionless | Companion runaway-event flag | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `Supernovae` | `Separation` | float64 | -3.13289e+10 | 2.38172e+09 | -5.74182 | Rsun | Post-supernova semi-major axis; negative for hyperbolic unbound orbits; file unit attribute Rsol | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
+| `Supernovae` | `True_Anomaly(psi)_SN` | float64 | -3.13508 | 6.28318 | 3.3466 | rad | True anomaly of the orbit at the supernova; preserve signed periodic representation | File units and COMPAS v02.11.04 src/constants.h; event flags/geometry in BaseStar/BaseBinaryStar |
 
 ## Sanity checks
 
@@ -264,3 +264,52 @@ The main DCO table contains 260,622 BBHs, 19,383 BHNS and 11,248 BNS (types 14/1
 ## Completion status
 
 Only the direct aliases above have been confirmed so far. Remaining possible matches and the extra-column descriptions still require review; Task 5 is not complete, and this mapping has not been approved by a co-lead. No standardized files have been produced from this draft.
+
+### Second pass through legacy output definitions
+
+Additional direct aliases for binding energies (BE_ prefix), lambdas explicitly named Lambda_, pre-CE luminosities/masses/radii/Roche radii, envelope masses, RLOF flags, dynamical and thermal timescales, and SN component masses/cores/type/kick angles were checked against the historical property definitions and actual units attributes. Ticked matches remain subject to co-lead review.
+
+Additional rejected suggestions: Radius_1>CE and RocheLobe_1>CE (and component 2) are post-CE, not pre-CE; Tau_Nuclear is not Tau_Dynamical; Hydrogen_Rich is not Hydrogen_Poor; dimensionless Kick_Velocity(uK) is not a systemic velocity component; Separation<SN is not a fallback fraction; Stellar_Type_Prev_CP describes the companion, not the exploding star; Systemic_Velocity is a speed magnitude, not its x component. They remain unchecked.
+
+Teff<CE has units Tsol in this legacy file, not kelvin. Do not approve its K mapping without an explicit solar-temperature convention and conversion. The single Tau_Sync is a binary synchronization timescale and must not automatically become a star-1-specific quantity.
+
+### Corrected mappings (same legacy source evidence)
+
+These replace rejected suggestions; the earlier unchecked lines are retained as an audit trail.
+
+- [x] `CommonEnvelopes/Radius_1>CE` is `common_envelopes/radius1_after_ce`. Unit in the file: Rsun
+- [x] `CommonEnvelopes/Radius_2>CE` is `common_envelopes/radius2_after_ce`. Unit in the file: Rsun
+- [x] `CommonEnvelopes/RocheLobe_1>CE` is `common_envelopes/roche_lobe1_after_ce`. Unit in the file: Rsun
+- [x] `CommonEnvelopes/RocheLobe_2>CE` is `common_envelopes/roche_lobe2_after_ce`. Unit in the file: Rsun
+- [x] `CommonEnvelopes/Kruckow_1` is `common_envelopes/lambda_kruckow1`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Kruckow_2` is `common_envelopes/lambda_kruckow2`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Loveridge_1` is `common_envelopes/lambda_loveridge1`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Loveridge_2` is `common_envelopes/lambda_loveridge2`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Loveridge_Winds_1` is `common_envelopes/lambda_loveridge_winds1`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Loveridge_Winds_2` is `common_envelopes/lambda_loveridge_winds2`. Unit in the file: dimensionless
+- [x] `CommonEnvelopes/Separation<CE` is `common_envelopes/semi_major_axis_before_ce`. Unit in the file: AU
+- [x] `CommonEnvelopes/Separation>CE` is `common_envelopes/semi_major_axis_after_ce`. Unit in the file: AU
+- [x] `Supernovae/Drawn_Kick_Velocity_SN` is `supernovae/drawn_kick_magnitude_sn`. Unit in the file: km s^-1
+- [x] `Supernovae/Systemic_Velocity` is `supernovae/systemic_speed`. Unit in the file: km s^-1
+- [x] `Supernovae/Separation<SN` is `supernovae/semi_major_axis_before_sn`. Unit in the file: Rsun
+- [x] `Supernovae/Separation` is `supernovae/semi_major_axis_after_sn`. Unit in the file: Rsun
+- [x] `SystemParameters/LBV_Multiplier` is `systems/po_lbv_factor`. Unit in the file: dimensionless
+- [x] `SystemParameters/WR_Multiplier` is `systems/po_wr_factor`. Unit in the file: dimensionless
+
+### Unmapped quantities retained as extra
+
+| Column | Unit | Meaning / reason not mapped |
+|---|---|---|
+| DCO MT_Case_1/2 | dimensionless | Initial mass-transfer case codes; not compact masses |
+| CE Core_Mass_1/2 | Msun | Final envelope-stripped masses used in CE calculation; source MASS_1_FINAL/MASS_2_FINAL |
+| CE Tau_Nuclear<CE_1/2 | Myr | Nuclear timescales; no correct standard target identified |
+| CE Tau_Radial<CE_1/2 | Myr | Pre-CE radial-expansion timescales; draft standard description says following CE, so equivalence unresolved |
+| CE Tau_Sync | Myr | Binary synchronization timescale; no component-1-only equivalence established |
+| CE Teff<CE_1/2 | Tsol | Effective temperature relative to solar; conversion convention pending |
+| SN Hydrogen_Rich_SN | dimensionless | Hydrogen-rich state; not hydrogen-poor |
+| SN Kick_Velocity(uK) | dimensionless | Dimensionless kick velocity; not any systemic component |
+| SN Stellar_Type_Prev_CP | dimensionless | Companion stellar type at previous time step; not exploding-star previous type |
+| Systems Omega@ZAMS_1/2 | yr^-1 | Angular frequency, not assumed to be cyclic Hz |
+| CE Stellar_Type_1/2 | dimensionless | Current type at record time; determine record timing before mapping to post-CE type |
+
+Negative radii and enormous alternative-lambda/energy/timescale values are recorded in the raw inventory. They need physical/sentinel interpretation; value preservation does not imply scientific validity.

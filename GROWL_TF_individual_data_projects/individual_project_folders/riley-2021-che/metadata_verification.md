@@ -6,7 +6,7 @@ Checked by Hamza Ghani with AI assistance, 2026-12-01. Ledger: `meta_data/pop_sy
 
 | Parameter | Ledger | Paper evidence | Observed original-file values | Assessment |
 |---|---|---|---|---|
-| Primary masses | Kroupa, exponent -2.3, 5–150 Msun | Section 3.1.2, Eq. 1 | Mass@ZAMS_1: 4.001714–149.9993 Msun | Upper bound agrees. Lower tail is below sampling limit; do not change stated sampling range to 4. Need to separate birth-equilibrated systems before attributing the difference. |
+| Primary masses | Kroupa, exponent -2.3, 5–150 Msun | Section 3.1.2, Eq. 1; birth equilibration in 3.1.4 | Mass@ZAMS_1: 4.001714–149.9993 Msun | All 143,917 rows below 5 Msun have Equilibrated_At_Birth=True; none are unflagged. This supports equilibration as the explanation. Keep the original sampling lower limit at 5 Msun. |
 | Secondary masses / q | Flat q; secondary >=3 Msun | Section 3.1.2 | Mass@ZAMS_2: 3–149.8996 Msun | Secondary cut agrees. q-distribution requires checking the pre-equilibration selection; extrema do not prove flatness. |
 | Semi-major axis | Log-flat 0.01–1000 AU; independent of masses | Section 3.1.2, Eq. 2 | Separation@ZAMS: 0.01000001–999.9997 AU | Range agrees; distribution shape not established by extrema alone. |
 | Eccentricity | 0 | Section 3.1.2 | Eccentricity@ZAMS: 0–0 | Agrees. |
@@ -29,4 +29,4 @@ Julia's dataset-specific verification list has not been received. Do not interpr
 
 ## Pending checks
 
-Check initial-condition distributions, correlate the sub-5 Msun primary tail with Equilibrated_At_Birth, repeat using confirmed standardized columns, and post the proposed corrections for review. No shared ledger values have been edited.
+Check initial-condition distributions, repeat using confirmed standardized columns, and post the proposed corrections for review. The sub-5 Msun primary tail has now been explicitly correlated with Equilibrated_At_Birth as reported above. No shared ledger values have been edited.

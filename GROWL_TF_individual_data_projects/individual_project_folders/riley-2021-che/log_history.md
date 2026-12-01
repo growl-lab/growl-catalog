@@ -25,3 +25,11 @@ Critical updates, oldest first. Add new entries at the bottom with date, name, w
 - Found unsafe suggestions such as MT_Case_1 mapping to compact-object mass and Core_Mass_1 mapping to total stellar mass. These must remain unchecked; fuzzy matching is not evidence of equivalent physics.
 - Added [paper_summary.md](paper_summary.md), adapting Hamza's own earlier wording with his approved corrections. Figure list remains a draft pending caption and co-lead checks.
 - Posted Hamza's authorized message in the private dataset Discord channel on 2026-12-01 at 10:47 AM PT: invitation accepted, proposed submodel names, tool-development status, sampling normalization questions, and SampledZ scope. Awaiting response.
+
+### 2026-12-01 (Hamza Ghani, with AI assistance): legacy mapping review and draft PR
+
+- Opened [draft PR #42](https://github.com/growl-lab/growl-catalog/pull/42), linked to checklist #36, containing small deliverable files only. It is explicitly unfinished; no task checklist was marked complete.
+- Further mapping review against public COMPAS v02.11.04 source commit 327aeb06e83b6f8e56eb7f28c2adbed3a4934bec and actual HDF5 unit attributes yielded 96 parsed investigator-confirmed mappings. These are not co-lead-approved mappings.
+- Filled descriptions for every initially unmatched column. Preserved and rejected unsafe fuzzy suggestions, including pre/post-CE confusion, nuclear vs dynamical timescales, hydrogen-rich vs hydrogen-poor flags, and speed magnitude vs velocity component.
+- Directly counted all 143,917 primary masses below 5 Msun: every one has Equilibrated_At_Birth=True. Updated the provisional metadata audit with that evidence.
+- No naming, column-mapping, figure-list or normalization confirmation has arrived in the dataset Discord channel at this checkpoint. No standardization or formation-efficiency calculation has been claimed complete.
