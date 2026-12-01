@@ -32,7 +32,7 @@ number of simulated binaries for the formation efficiency has to come from the p
 
 | Dataset | Code version | Run_Details in the file? | All simulated binaries in the file? | Weights? | Metallicities | Submodels |
 |---|---|---|---|---|---|---|
-| boesky-2024-bbhrate | v02.31.04 (papers) | yes, exported to `run_details_boesky_2024_bbh_rate.csv` | ? | yes, STROOPWAFEL (papers) | ? | 12 (2e7 binaries) |
+| boesky-2024-bbhrate | v02.31.04 (papers) | yes, exported to `run_details.csv` | ? | yes, STROOPWAFEL (papers) | ? | 12 (2e7 binaries) |
 | broekgaarden-2022-dcorates | legacy COMPAS (pre-v02) | no (legacy output) | ? | ? | ? | 20 (A–T) per DCO type |
 | compas-2022-methods1 | v02.21.00 (tag, commit c61a6db) | yes per Zenodo; check | ? | yes, STROOPWAFEL | log-uniform, 1e-4 to 0.03 | none (1e7 binaries) |
 | compas-2022-repz | v02.27.05 (no tag, commit 6161c3e) | yes per Zenodo; a text Run_Details is overridden by a grid file | ? | no, plain Monte Carlo | log-uniform (`Z_all.zip`) | none (5e6 binaries) |
@@ -53,7 +53,7 @@ number of simulated binaries for the formation efficiency has to come from the p
 - Floor is transferring all the original data files to Floor's cluster, so that students
   (starting with Maryam) can access them there.
 
-- This list replaces the spreadsheet `instructions_task_force/COMPAS models for GROWL catalog.xlsx`
+- This list replaces the spreadsheet `COMPAS models for GROWL catalog.xlsx`
   (not in git). Assignments are updated to match the folder READMEs.
 - Step 2 is being prepared: (a) compare each file with the GROWL standard columns
   ([growl-tools](https://github.com/growl-lab/growl-tools), `docs/standard_columns.md`) and upload

@@ -16,11 +16,13 @@ GROWL Task Force.
 .pre-commit-config.yml        git pre-commit hooks, optimized for prek.
 GROWL_TF_individual_data_projects/
   README.md                   how to contribute: start here
-  instructions_task_force/    instruction notebooks (one per step) and templates
+  tasks/                      the tasks for contributors, one file each
+  template_dataset_folder/    templates for every file a dataset folder holds
   individual_project_folders/
     <dataset>/                one folder per dataset, e.g. vanson-2022-nopeaks
-      README.md               notes and results for this dataset
-      metadata.csv            the dataset's metadata, checked against the paper
+      README.md               the critical details of this dataset
+      log_history.md          the critical updates for the project, oldest first
+      ...                     the deliverables of each task (see tasks/)
 ```
 
 Dataset names are lowercase, `<first author>-<year>-<short tag>`. Simulation data is never stored

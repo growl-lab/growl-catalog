@@ -1,45 +1,63 @@
 # vanson-2022-nopeaks: van Son et al. (2022), "No peaks without valleys"
 
-**Team:** Maryam Ahsan
+## Dataset at a glance
 
-## Project log (Floor)
+| | |
+|---|---|
+| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2022-nopeaks` |
+| **Nickname** | TBD |
+| **Student(s) assigned** | Maryam Ahsan (both parts) |
+| **Discord channel** for this dataset |  |
+| **Dataset authors** (who made and published the simulation) |  |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7080725](https://zenodo.org/records/7080725) (part 1, 13 submodels) and [Zenodo 7080164](https://zenodo.org/records/7080164) (part 2, 12 submodels incl. fiducial). ⚠️ Both records cite arXiv:2209.03385, which is a different paper (a typo) |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2022), ApJ 940, 184, [doi:10.3847/1538-4357/ac9b0a](https://iopscience.iop.org/article/10.3847/1538-4357/ac9b0a), [arXiv:2209.13609](https://arxiv.org/abs/2209.13609) |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.26.03 (Zenodo version field; the text says 'v02.26') |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/LowMBH_and_StableChannel> |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No (verified by reading part 1 and part 2 (fiducial) files). Only 3 groups: `BSE_Double_Compact_Objects`, `BSE_RLOF` and a Rates group (no Run_Details, no `BSE_System_Parameters`) |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Notes** (what is verified, what still needs checking) | 25 submodels of 1e7 binaries each, STROOPWAFEL weights. Files are stripped down. |
 
-*Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
+## How to cite this dataset
 
-- **September 2026** *(exact date to check)*: First task force dataset: van Son et al. (2022),
-  "No peaks without valleys", ApJ 940, 184 ([arXiv:2209.13609](https://arxiv.org/abs/2209.13609)).
-  Maryam started with the ζ_eff = 4.5 submodel from [Zenodo 7080725](https://zenodo.org/records/7080725),
-  with a starter notebook (`starter_beta0_5_zetaHG4_5_RMS_Delayed.ipynb`). ⚠️ Both Zenodo records
-  cite arXiv:2209.03385, which is a different paper (a typo).
-- **2026-10-30**: Maryam also took the second record, [Zenodo 7080164](https://zenodo.org/records/7080164),
-  which includes the fiducial model (previously given to Harry). Starter notebook:
-  `starter_part2_zetaHG6_0_fiducial.ipynb`.
-- **2026-11-16**: Moved the project to growl-catalog and merged the two folders
-  (`vanSon22noPeaks_1__Maryam_Ahsan`, `vanSon22noPeaks_2__Maryam_Ahsan`) into this one. The two
-  step 1 notebooks are now `step1_Maryam_Ahsan_part1.ipynb` (Zenodo 7080725) and
-  `step1_Maryam_Ahsan_part2.ipynb` (Zenodo 7080164).
-- **2026-11-24**: Floor is transferring all the original data files to Floor's cluster, so that
-  Maryam will have access to them there.
-- **2026-11-24**: Floor is working on the next steps and will add them here within the next two days.
+If you use this dataset, give credit to the people who made it:
 
-## Notes (Maryam)
+- **The data:**
+- **The paper(s):**
+- **The simulation code:**
 
-- **2026-10-04 (Maryam):** Cloned the original GROWL repository and began reading van Son et al. (2022),
-  "No peaks without valleys", ApJ 940, 184 ([arXiv:2209.13609](https://arxiv.org/abs/2209.13609)).
-- **2026-10-10 (Maryam):** Completed a first reading of the paper and downloaded all 13 datasets for part 1 from [Zenodo 7080725](https://zenodo.org/records/7080725).
-- **2026-10-19 (Maryam):** Completed tasks A-G in `step1_Maryam_Ahsan_part1` notebook for, working with ζ_eff = 4.5 submodel. Identified several discrepancies and limitations in the publicly available data:
-  - The paper describes a mass range of approximately 10–150 M☉, whereas the dataset contains objects with masses extending down to approximately 5 M☉.
-  - Several important parameters are unavailable in Zenodo files, including initial orbital separation, eccentricity, coalescence time, and delay time.
-  - The Zenodo files do not contain the complete simulated population, including systems that did not form binaries. Consequently, although merger rates are provided, the available data is insufficient to independently reconstruct the merger rates through cosmic integration.
-- **2026-10-29 (Maryam):** Contacted Lieke van Son, paper's first author, to clarify the discrepancies and inquire about access to the missing simulation data.
-- **2026-11-04:** Began downloading dataset part 2 from [Zenodo 7080164](https://zenodo.org/records/7080164).
-- **2026-11-11 (Maryam):** Received a response from Lieke van Son, who kindly offered to share the additional simulation data. We are currently exploring suitable methods for transferring the files.
-- **2026-11-16 (Maryam):** Completed the `step1_Maryam_Ahsan_part2` notebook.
-- **2026-11-17 (Maryam):** Cloned the new `growl-catalog` repository and began updating the project documentation: updated `README.md` with notes thus far and created`download_instructions.txt`.
+BibTeX:
 
-**Outstanding items / Next steps:**
+```bibtex
+```
 
-- Arrange the transfer of the additional simulation data from Lieke van Son.
-- Revisit the missing parameters and merger-rate calculations once the complete data become available.
-- Explore the paper's corresponding [LowMBH_and_StableChannel repository](https://github.com/LiekeVanSon/LowMBH_and_StableChannel) to reproduce paper figures.
-- Transfer the completed `step_1...` work into the updated notebooks in `growl-catalog`, incorporating any changes to the instructions.
+## Files in this folder
+
+| File | What it is | From task |
+|---|---|---|
+| [`README.md`](README.md) | This page: the critical details of the dataset | 1 |
+| [`log_history.md`](log_history.md) | The critical updates for this project, oldest first | all |
+| [`download_instructions.md`](download_instructions.md) | Exactly how to download the data | 2 |
+| `run_details.csv` | The simulation's parameter settings (`option,value`) | 2 |
+| `submodels.md` | The submodels, the fiducial model, and their GROWL names | 3 |
+| `paper_summary.md` | Summary of the paper, and the figures we can reproduce with the data | 4 |
+| `data_headers.csv` | Every group and column in the data file (generated by `growl-check-columns`) | 5 |
+| `column_mapping.md` | How the columns map onto the GROWL standard columns (generated, then completed) | 5 |
+| `standardization_report.md` | What was converted to the GROWL standard format, and the checks (generated by `growl-standardize`) | 6 |
+| `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
+| `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
+| `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
+
+## Getting started
+
+1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
+   your work with a pull request.
+2. **Your tasks** are in [`tasks/`](../../tasks/). Each task
+   says which file to deliver; templates for those files are in
+   [`template_dataset_folder/`](../../template_dataset_folder/).
+3. **Record critical updates in [`log_history.md`](log_history.md)**: results, deliverables you
+   uploaded, decisions, open questions. Informal discussion stays on Discord.
+4. **Never upload data** (`.h5`, `.zip`, `.tar.gz`, large tables). The data stays on your own
+   machine; only notes and small text files go in this folder.
+5. **Ask questions** on Discord (your dataset channel or the shared "individual projects" channel)
+   and bring results to the hands-on sessions, even small or half-finished ones.

@@ -1,40 +1,63 @@
 # boesky-2024-bbhrate: Boesky, Broekgaarden & Berger (2024), BBH merger rate deviates from the cosmic SFR
 
-**Team:** Sofia (MIT)
+## Dataset at a glance
 
-## Project log (Floor)
+| | |
+|---|---|
+| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `boesky-2024-bbhrate` |
+| **Nickname** | TBD |
+| **Student(s) assigned** | Sofia (MIT) |
+| **Discord channel** for this dataset |  |
+| **Dataset authors** (who made and published the simulation) |  |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [GWLandscape publication 63](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjYz/); paper 1 points to <https://gwlandscape.org.au/compas/> for the data. Zenodo record: TBD |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Two companion papers (Boesky, Broekgaarden & Berger 2024): (1) 'Investigating the Cosmological Rate of Compact Object Mergers from Isolated Massive Binary Stars', ApJ 976, 24, [doi:10.3847/1538-4357/ad7fe3](https://doi.org/10.3847/1538-4357/ad7fe3) ([arXiv:2405.01630](https://arxiv.org/abs/2405.01630)); (2) 'The Binary Black Hole Merger Rate Deviates from the Cosmic Star Formation Rate: A Tug of War between Metallicity and Delay Times', ApJ 976, 23, [doi:10.3847/1538-4357/ad7fe4](https://doi.org/10.3847/1538-4357/ad7fe4) ([arXiv:2405.01623](https://arxiv.org/abs/2405.01623)). Also an APS April Meeting 2024 abstract: [2024APS..APRS12003B](https://ui.adsabs.harvard.edu/abs/2024APS..APRS12003B/abstract) |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.31.04 (stated in both papers; matches Adam's COMPAS fork), but Run_Details records **v02.31.09** (Sofia) |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | Probably <https://github.com/Adam-Boesky/Exploring_Parameter_Space> (config files, run + analysis scripts); COMPAS fork: <https://github.com/Adam-Boesky/COMPAS_merger_z_evolution> (confirm with Adam) |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Yes: exported by Sofia to [`run_details.csv`](run_details.csv) |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Notes** (what is verified, what still needs checking) | Sampled with STROOPWAFEL (both papers), so expect weights. 12 submodels with 20 million simulated binaries. The config files in the GitHub repo vary the CE α and the mass-transfer efficiency fa. |
 
-*Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
+## How to cite this dataset
 
-- **2026-11-18**: Added Boesky, Broekgaarden & Berger (2024) and assigned it to Sofia (MIT).
-  Data: [GWlandscape publication page](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjYz/)
-  (paper 1 points to <https://gwlandscape.org.au/compas/> for the data). Zenodo record: TBD.
-  - **Papers** (two companion papers):
-    1. "Investigating the Cosmological Rate of Compact Object Mergers from Isolated Massive Binary
-       Stars", ApJ 976, 24, [doi:10.3847/1538-4357/ad7fe3](https://doi.org/10.3847/1538-4357/ad7fe3)
-       ([arXiv:2405.01630](https://arxiv.org/abs/2405.01630)).
-    2. "The Binary Black Hole Merger Rate Deviates from the Cosmic Star Formation Rate: A Tug of
-       War between Metallicity and Delay Times", ApJ 976, 23,
-       [doi:10.3847/1538-4357/ad7fe4](https://doi.org/10.3847/1538-4357/ad7fe4)
-       ([arXiv:2405.01623](https://arxiv.org/abs/2405.01623)).
-    - Also an APS April Meeting 2024 abstract:
-      [2024APS..APRS12003B](https://ui.adsabs.harvard.edu/abs/2024APS..APRS12003B/abstract).
-  - **Code:** probably <https://github.com/Adam-Boesky/Exploring_Parameter_Space> (config files,
-    run + analysis scripts); COMPAS fork: <https://github.com/Adam-Boesky/COMPAS_merger_z_evolution>
-    (confirm with Adam).
-  - **COMPAS version:** v02.31.04 (stated in both papers; matches Adam's COMPAS fork). Check
-    `Run_Details`.
-  - **Run_Details in HDF5:** probably yes (v02.31.04 is newer than v02.19.00, when `Run_Details`
-    was added to the HDF5 output); check the downloaded file.
-  - **Models:** 12 submodels with 20 million simulated binaries. The config files in the GitHub
-    repo vary the CE α and the mass-transfer efficiency fa.
-  - **Sampling:** STROOPWAFEL (both papers), so expect weights.
-- **2026-11-18**: Sofia notes that `Run_Details` records **v02.31.09** instead of v02.31.04.
-- **2026-11-24**: ✅ Sofia uploaded `Run_Details` to the repository
-  (`run_details_boesky_2024_bbh_rate.csv`); Floor checked the folder and everything is in there.
-  **Next step:** upload a list of all the parameter header names (groups and columns) in the
-  Boesky data file.
+If you use this dataset, give credit to the people who made it:
 
-## Notes
+- **The data:**
+- **The paper(s):**
+- **The simulation code:**
 
-*New entries go below, with your name and the date, e.g. `### 2026-12-01 (Name)`.*
+BibTeX:
+
+```bibtex
+```
+
+## Files in this folder
+
+| File | What it is | From task |
+|---|---|---|
+| [`README.md`](README.md) | This page: the critical details of the dataset | 1 |
+| [`log_history.md`](log_history.md) | The critical updates for this project, oldest first | all |
+| `download_instructions.md` | Exactly how to download the data | 2 |
+| [`run_details.csv`](run_details.csv) | The simulation's parameter settings (`option,value`) | 2 |
+| `submodels.md` | The submodels, the fiducial model, and their GROWL names | 3 |
+| `paper_summary.md` | Summary of the paper, and the figures we can reproduce with the data | 4 |
+| `data_headers.csv` | Every group and column in the data file (generated by `growl-check-columns`) | 5 |
+| `column_mapping.md` | How the columns map onto the GROWL standard columns (generated, then completed) | 5 |
+| `standardization_report.md` | What was converted to the GROWL standard format, and the checks (generated by `growl-standardize`) | 6 |
+| `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
+| `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
+| `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
+
+## Getting started
+
+1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
+   your work with a pull request.
+2. **Your tasks** are in [`tasks/`](../../tasks/). Each task
+   says which file to deliver; templates for those files are in
+   [`template_dataset_folder/`](../../template_dataset_folder/).
+3. **Record critical updates in [`log_history.md`](log_history.md)**: results, deliverables you
+   uploaded, decisions, open questions. Informal discussion stays on Discord.
+4. **Never upload data** (`.h5`, `.zip`, `.tar.gz`, large tables). The data stays on your own
+   machine; only notes and small text files go in this folder.
+5. **Ask questions** on Discord (your dataset channel or the shared "individual projects" channel)
+   and bring results to the hands-on sessions, even small or half-finished ones.

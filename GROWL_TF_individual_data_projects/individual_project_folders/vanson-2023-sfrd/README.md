@@ -1,47 +1,80 @@
-# vanson-2023-sfrd: van Son et al. (2023), Zenodo 7612755
+# vanson-2023-sfrd: van Son et al. (2023) stripped-down simulation (the onboarding tutorial 2/3 file)
 
-**Team:** Edward Vu (since 2026-11-16). Mike Steele worked on this dataset until November 2026
-and handed it off; his results so far are below.
+## Dataset at a glance
 
 | | |
 |---|---|
-| 📄 **Paper** | van Son et al. (2023), *The Locations of Features in the Mass Distribution of Merging Binary Black Holes Are Robust against Uncertainties in the Metallicity-dependent Cosmic Star Formation History*, ApJ 948, 105 · [doi:10.3847/1538-4357/acbf51](https://doi.org/10.3847/1538-4357/acbf51) · [arXiv:2209.03385](https://arxiv.org/abs/2209.03385) |
-| 💾 **Data** | [Zenodo 7612755](https://zenodo.org/records/7612755): `COMPAS_Output_wWeights.tar.gz` (3.0 GB), one HDF5 file. This is also the file used in onboarding Tutorials 2 and 3. |
-| 💻 **Authors' code** | [github.com/LiekeVanSon/SFRD_fit](https://github.com/LiekeVanSon/SFRD_fit) (named in the paper's Software & Data section) |
-| 💻 **Simulation code** | COMPAS v02.26.03, according to the Zenodo record and the 2023 paper; **cannot be verified from the file** (no `Details` / `Run_Details` group) |
-| 🔗 **Related dataset** | [`vanson-2022-weightymatter`](../vanson-2022-weightymatter/) (Zenodo 5544170): a **different** simulation, see below |
+| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2023-sfrd` |
+| **Nickname** | TBD |
+| **Student(s) assigned** | Edward Vu (since 2026-11-16); Mike Steele until November 2026 (hand-off below) |
+| **Discord channel** for this dataset |  |
+| **Dataset authors** (who made and published the simulation) |  |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7612755](https://zenodo.org/records/7612755) (`COMPAS_Output_wWeights.tar.gz`, 3.0 GB), one HDF5 file. Also the file used in onboarding Tutorials 2 and 3 |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2023), ApJ 948, 105, [doi:10.3847/1538-4357/acbf51](https://doi.org/10.3847/1538-4357/acbf51), [arXiv:2209.03385](https://arxiv.org/abs/2209.03385); simulation from van Son+22 (Fig. 1) |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.26.03 (Zenodo record title 'SFRD fit v02.26.03 of COMPAS'); cannot be verified from the file (no Run_Details) |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/SFRD_fit> |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No (verified on the tutorial copy: groups `BSE_Double_Compact_Objects`, `BSE_RLOF`, `BSE_System_Parameters`, one Rates group) |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Notes** (what is verified, what still needs checking) | 1e7 binaries, STROOPWAFEL weights. Mike's Task 0: a **different** simulation from Zenodo 5544170 ([`vanson-2022-weightymatter`](../vanson-2022-weightymatter/)), see below. |
 
-## Project log (Floor)
+## How to cite this dataset
 
-*Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
+If you use this dataset, give credit to the people who made it:
 
-- **2026-10-27**: Gave Mike Steele the van Son et al. (2022) "weighty matter" dataset, with a
-  Task 0: check whether its Zenodo release (5544170) and the tutorial file (Zenodo 7612755) are the
-  same simulation.
-- **2026-11-05**: Mike's Task 0 showed they are **different simulations**. Mike's dataset became
-  Zenodo 7612755 (this one, released with van Son et al. 2023); Zenodo 5544170 went to Tanmoy
-  ([`vanson-2022-weightymatter`](../vanson-2022-weightymatter/)).
-- **2026-11-16**: Moved the project to growl-catalog; folder renamed from
-  `vanSon22weightyMatter_1__Mike_Steele`. Mike handed the dataset off (see below).
-- **2026-11-16**: Assigned this dataset to **Edward Vu**, starting from Mike's hand-off. Added
-  `step1_Edward_Vu.ipynb`.
-- **2026-11-24**: Check-in with Ed. **First task:** find a way to upload a `.csv` file (or
-  something similar) that lists all the available parameter header names (groups and columns)
-  in the data file.
+- **The data:**
+- **The paper(s):**
+- **The simulation code:**
 
-In Mike's notes, "2022a" means van Son et al. (2022), *The redshift evolution of the binary black
-hole merger rate: a weighty matter*, ApJ 931, 17 (the paper behind Zenodo 5544170).
+BibTeX:
+
+```bibtex
+```
+
+## Files in this folder
+
+| File | What it is | From task |
+|---|---|---|
+| [`README.md`](README.md) | This page: the critical details of the dataset | 1 |
+| [`log_history.md`](log_history.md) | The critical updates for this project, oldest first | all |
+| `download_instructions.md` | Exactly how to download the data | 2 |
+| `run_details.csv` | The simulation's parameter settings (`option,value`) | 2 |
+| `submodels.md` | The submodels, the fiducial model, and their GROWL names | 3 |
+| `paper_summary.md` | Summary of the paper, and the figures we can reproduce with the data | 4 |
+| `data_headers.csv` | Every group and column in the data file (generated by `growl-check-columns`) | 5 |
+| `column_mapping.md` | How the columns map onto the GROWL standard columns (generated, then completed) | 5 |
+| `standardization_report.md` | What was converted to the GROWL standard format, and the checks (generated by `growl-standardize`) | 6 |
+| `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
+| `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
+| `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
+
+## Getting started
+
+1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
+   your work with a pull request.
+2. **Your tasks** are in [`tasks/`](../../tasks/). Each task
+   says which file to deliver; templates for those files are in
+   [`template_dataset_folder/`](../../template_dataset_folder/).
+3. **Record critical updates in [`log_history.md`](log_history.md)**: results, deliverables you
+   uploaded, decisions, open questions. Informal discussion stays on Discord.
+4. **Never upload data** (`.h5`, `.zip`, `.tar.gz`, large tables). The data stays on your own
+   machine; only notes and small text files go in this folder.
+5. **Ask questions** on Discord (your dataset channel or the shared "individual projects" channel)
+   and bring results to the hands-on sessions, even small or half-finished ones.
 
 ---
 
 ## Hand-off from Mike Steele (November 2026)
 
+In Mike's notes, "2022a" means van Son et al. (2022), *The redshift evolution of the binary black
+hole merger rate: a weighty matter*, ApJ 931, 17 (the paper behind Zenodo 5544170).
+
 Mike's notebooks (on his own GitHub, not in this repository):
 - Task 0 (A vs B comparison): [growl-task0](https://github.com/steele-stats/growl-task0/blob/main/step1_vanSon22weightyMatter_Mike_Steele.ipynb)
 - Last snapshot, including Task E: [growl_last_update_mike](https://github.com/steele-stats/growl_last_update_mike)
 
-`step1_Mike_Steele.ipynb` in this folder is the instructions copy that was prepared for him; his
-filled-in work is in the links above. Edward works in `step1_Edward_Vu.ipynb`. **Tasks A–D, F and G have not been started** for this dataset.
+Mike's filled-in work is in the links above. The task letters below (A–G) refer to the old step 1
+notebook, now in [`tasks/archive/`](../../tasks/archive/).
 
 ### Task 0 result: this is NOT the same simulation as Zenodo 5544170
 
@@ -118,9 +151,3 @@ paper before copying it into `metadata.csv`.** The sources are listed, so this s
   which is right (the "flat" may refer to the metallicity sampling).
 - Minor: the `Rates_…` group name carries rounded S(Z,z) parameters (μ_z −0.05, σ₀ 1.125,
   c 4.45) instead of the exact Table 1 digits; the same rounding issue as the paper's footnote 7.
-
----
-
-## Notes
-
-*New entries go below, with your name and the date, e.g. `### 2026-12-01 (Edward)`.*

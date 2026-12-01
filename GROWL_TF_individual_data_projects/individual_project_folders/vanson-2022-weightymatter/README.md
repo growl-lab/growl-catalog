@@ -1,33 +1,66 @@
-# vanson-2022-weightymatter: van Son et al. (2022) "weighty matter", Zenodo 5544170
+# vanson-2022-weightymatter: van Son et al. (2022), "The redshift evolution of the BBH merger rate: a weighty matter"
 
-**Team:** Tanmoy Bhowmik
+## Dataset at a glance
 
 | | |
 |---|---|
-| 📄 **Paper** | van Son et al. (2022), *The redshift evolution of the binary black hole merger rate: a weighty matter*, ApJ 931, 17 · [doi:10.3847/1538-4357/ac64a3](https://doi.org/10.3847/1538-4357/ac64a3) · [arXiv:2110.01634](https://arxiv.org/abs/2110.01634) |
-| 💾 **Data** | [Zenodo 5544170](https://zenodo.org/records/5544170): `COMPAS_Output_wRates.tar.gz` (8.1 GB). Note: the archive contains a file named `COMPAS_Output_wWeights.h5` |
-| 💻 **Authors' code** | [github.com/LiekeVanSon/RedshiftEvolution_BBHMergers_WeightyMatter](https://github.com/LiekeVanSon/RedshiftEvolution_BBHMergers_WeightyMatter) |
-| 💻 **Simulation code** | COMPAS v02.19.04 (from the file's `Details` group and the paper) |
-| 🔗 **Related dataset** | [`vanson-2023-sfrd`](../vanson-2023-sfrd/) (Zenodo 7612755, the tutorial file): a **different** simulation, see below |
+| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2022-weightymatter` |
+| **Nickname** | TBD |
+| **Student(s) assigned** | Tanmoy Bhowmik |
+| **Discord channel** for this dataset |  |
+| **Dataset authors** (who made and published the simulation) |  |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5544170](https://zenodo.org/records/5544170): `COMPAS_Output_wRates.tar.gz` (8.1 GB); the archive contains a file named `COMPAS_Output_wWeights.h5` |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2022), ApJ 931, 17, [doi:10.3847/1538-4357/ac64a3](https://doi.org/10.3847/1538-4357/ac64a3), [arXiv:2110.01634](https://arxiv.org/abs/2110.01634) |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.19.04 (from the file's `Details` group and the paper) |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/RedshiftEvolution_BBHMergers_WeightyMatter> |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Zenodo lists groups `DoubleCompactObjects`, `Details`, `SystemParameters`. `Details` may be the run settings; check. Probably yes (Mike's Task 0: 346 run-setting columns) |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Notes** (what is verified, what still needs checking) | NOT the tutorial file (that is Zenodo 7612755, [`vanson-2023-sfrd`](../vanson-2023-sfrd/)): a different simulation, see below. One fiducial model (~8 GB), STROOPWAFEL, three `Rates_…` groups (Mike's Task 0). |
 
-## Project log (Floor)
+## How to cite this dataset
 
-*Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
+If you use this dataset, give credit to the people who made it:
 
-- **2026-10-27**: Gave this dataset to Mike Steele, with a Task 0: check whether this Zenodo release
-  (5544170) and the tutorial file (Zenodo 7612755) are the same simulation.
-- **2026-11-05**: Mike's Task 0 showed they are different simulations. Assigned this dataset
-  (Zenodo 5544170) to **Tanmoy Bhowmik**; Mike continued with Zenodo 7612755
-  ([`vanson-2023-sfrd`](../vanson-2023-sfrd/)).
-- **2026-11-16**: Moved the project to growl-catalog; folder renamed from
-  `vanSon22weightyMatter_2__Tanmoy_Bhowmik`.
-- **2026-11-24**: ✅ Tanmoy checked the entries of our COMPAS catalog checklist. **Next steps:**
-  1. Check whether the file has a `Run_Details` group. Here it is probably the group called
-     `Details` (see Mike's Task 0 below). If so, export its first row to a CSV in this folder, one
-     line per setting (`option,value`), like Sofia's
-     [`run_details_boesky_2024_bbh_rate.csv`](../boesky-2024-bbhrate/run_details_boesky_2024_bbh_rate.csv).
-  2. List all the parameter headers (groups and columns) in the data file in a text file, and
-     upload that too.
+- **The data:**
+- **The paper(s):**
+- **The simulation code:**
+
+BibTeX:
+
+```bibtex
+```
+
+## Files in this folder
+
+| File | What it is | From task |
+|---|---|---|
+| [`README.md`](README.md) | This page: the critical details of the dataset | 1 |
+| [`log_history.md`](log_history.md) | The critical updates for this project, oldest first | all |
+| `download_instructions.md` | Exactly how to download the data | 2 |
+| `run_details.csv` | The simulation's parameter settings (`option,value`) | 2 |
+| `submodels.md` | The submodels, the fiducial model, and their GROWL names | 3 |
+| `paper_summary.md` | Summary of the paper, and the figures we can reproduce with the data | 4 |
+| `data_headers.csv` | Every group and column in the data file (generated by `growl-check-columns`) | 5 |
+| `column_mapping.md` | How the columns map onto the GROWL standard columns (generated, then completed) | 5 |
+| `standardization_report.md` | What was converted to the GROWL standard format, and the checks (generated by `growl-standardize`) | 6 |
+| `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
+| `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
+| `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
+
+## Getting started
+
+1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
+   your work with a pull request.
+2. **Your tasks** are in [`tasks/`](../../tasks/). Each task
+   says which file to deliver; templates for those files are in
+   [`template_dataset_folder/`](../../template_dataset_folder/).
+3. **Record critical updates in [`log_history.md`](log_history.md)**: results, deliverables you
+   uploaded, decisions, open questions. Informal discussion stays on Discord.
+4. **Never upload data** (`.h5`, `.zip`, `.tar.gz`, large tables). The data stays on your own
+   machine; only notes and small text files go in this folder.
+5. **Ask questions** on Discord (your dataset channel or the shared "individual projects" channel)
+   and bring results to the hands-on sessions, even small or half-finished ones.
 
 ---
 
@@ -57,9 +90,3 @@ Many of the tier-2 physics settings Mike collected for B come from **this** pape
 so his list in [`vanson-2023-sfrd/README.md`](../vanson-2023-sfrd/README.md#task-e-metadata-found-so-far)
 is a useful starting point. ⚠️ Check every value against the paper **and** the `Details` group:
 the two simulations differ, so values cannot simply be copied.
-
----
-
-## Notes
-
-*New entries go below, with your name and the date, e.g. `### 2026-12-01 (Tanmoy)`.*
