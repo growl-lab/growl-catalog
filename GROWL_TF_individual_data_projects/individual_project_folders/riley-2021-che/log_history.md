@@ -33,3 +33,11 @@ Critical updates, oldest first. Add new entries at the bottom with date, name, w
 - Filled descriptions for every initially unmatched column. Preserved and rejected unsafe fuzzy suggestions, including pre/post-CE confusion, nuclear vs dynamical timescales, hydrogen-rich vs hydrogen-poor flags, and speed magnitude vs velocity component.
 - Directly counted all 143,917 primary masses below 5 Msun: every one has Equilibrated_At_Birth=True. Updated the provisional metadata audit with that evidence.
 - No naming, column-mapping, figure-list or normalization confirmation has arrived in the dataset Discord channel at this checkpoint. No standardization or formation-efficiency calculation has been claimed complete.
+
+### 2026-12-01 (Hamza Ghani, with AI assistance): error-code compatibility found
+
+- Historical COMPAS v02.11.04 defines ERROR::NONE as 46, consistent with the constant raw Error=46 in all 12 million system rows. The draft GROWL error definition expects zero for no error. Added an explicit conversion gate in column_mapping.md; automatic alias recognition alone is insufficient.
+- Parsed the mapping and checked that all 96 investigator-confirmed targets exist in the draft standard. Verified the raw inventory contains exactly 161 unique group/column pairs and that MT_Case columns are never approved as masses.
+- Figure captions 2, 4, 6–10 were checked against arXiv v2. Figure 9 uses arbitrary counts in log-delay bins, with metallicities equally weighted, not detection weighting.
+
+- The registered Zenodo BibTeX was retrieved successfully via DOI content negotiation and checked against the README citation. The direct ADS export returned a robot-verification page, so no ADS export is claimed.

@@ -27,10 +27,12 @@
 - Code: Team COMPAS: Riley, J. et al. (2022), ApJS 258(2), 34, https://doi.org/10.3847/1538-4365/ac416c; arXiv:2109.10352.
 
 ```bibtex
-@dataset{Riley2021Data,
+@misc{Riley2021Data,
   author = {Riley, Jeff and Mandel, Ilya and Marchant, Pablo and Butler, Ellen and Nathaniel, Kaila and Neijssel, Coenraad and Shortt, Spencer and Vigna-Gomez, Alejandro},
   title = {Chemically Homogeneous Evolution: A rapid population synthesis approach},
-  year = {2021}, publisher = {Zenodo}, doi = {10.5281/zenodo.5595426}
+  year = {2021}, publisher = {Zenodo}, doi = {10.5281/zenodo.5595426},
+  url = {https://zenodo.org/record/5595426},
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 @article{Riley2021CHE,
   author = {Riley, Jeff and Mandel, Ilya and Marchant, Pablo and Butler, Ellen and Nathaniel, Kaila and Neijssel, Coenraad and Shortt, Spencer and Vigna-Gomez, Alejandro},
@@ -48,7 +50,7 @@
 }
 ```
 
-Citation provenance: Zenodo API metadata rechecked 2026-12-01; paper bibliographic fields checked against Crossref DOI metadata. Zenodo BibTeX export timed out and the ADS export page returned no citation text, so the entries above are metadata-based transcriptions rather than claimed direct exports. The requested Zenodo/ADS export check remains pending. Crossref's methods-paper BibTeX omitted the collaboration author; the explicit Team COMPAS credit is retained above.
+Citation provenance: Zenodo API metadata rechecked 2026-12-01; paper bibliographic fields checked against Crossref DOI metadata. The data citation was additionally verified through DOI content negotiation (Accept: application/x-bibtex), which returned the registered Zenodo authors, title, DOI, publisher, year and license; its citation key is shortened above. Zenodo's own API export timed out. ADS returned a JavaScript robot-verification page rather than a citation, so direct ADS exports remain pending; the article entries are DOI-metadata transcriptions, not claimed ADS exports. Crossref's methods-paper BibTeX omitted the collaboration author; the explicit Team COMPAS credit is retained above.
 
 ## Files in this folder
 
