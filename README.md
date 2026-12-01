@@ -20,8 +20,9 @@ GROWL_TF_individual_data_projects/
   template_dataset_folder/    templates for every file a dataset folder holds
   individual_project_folders/
     <dataset>/                one folder per dataset, e.g. vanson-2022-nopeaks
-      README.md               notes and results for this dataset
-      metadata.csv            the dataset's metadata, checked against the paper
+      README.md               the critical details of this dataset
+      log_history.md          the critical updates for the project, oldest first
+      ...                     the deliverables of each task (see tasks/)
 ```
 
 Dataset names are lowercase, `<first author>-<year>-<short tag>`. Simulation data is never stored

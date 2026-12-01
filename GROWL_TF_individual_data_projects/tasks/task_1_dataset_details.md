@@ -16,6 +16,9 @@ If you use an LLM for this task, please read [Using LLMs](../README.md#using-llm
 
 ## 1.1 Set up
 
+Your dataset has a checklist issue on GitHub, opened by a mentor when the dataset was assigned
+(titled "[TF] <dataset-name>"). Please tick off each task there when it is done.
+
 1. Check that your dataset has a folder in [`individual_project_folders/`](../individual_project_folders/).
    If it does not, ask a mentor to create it (the mentor confirms the dataset name). Copy
    `README.md` and `log_history.md` from the [template folder](../template_dataset_folder/) if they
@@ -52,8 +55,8 @@ Some pointers on where to find the information:
   COMPAS this is `Run_Details`, which COMPAS writes into the HDF5 file from v02.19.00 on (older
   versions and legacy COMPAS do not). Check whether the data page lists such a file; you confirm
   this in the data itself as the first step after downloading (Task 2).
-- **Submodels**: for now only how many there are and which one is the fiducial model. The details
-  are Task 3.
+- **Submodels**: for now only how many there are and which one is the fiducial model (if the
+  paper defines one). The details are Task 3.
 
 ## 1.3 Link the papers
 

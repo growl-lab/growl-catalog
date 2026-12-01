@@ -31,14 +31,35 @@ documentation ([`docs/standard_columns.md`](https://github.com/growl-lab/growl-t
 
 ## 5.2 Run the script
 
-Run the script on your data file. If your dataset has several submodels, run it on all of them at
-once (one file per submodel); the script then also reports the differences between the files.
+Run the script on your data file:
 
 ```bash
 growl-check-columns <PATH>/<dataset-name>/<submodel>/<file>.h5 \
     --dataset <dataset-name> \
     --out <your copy of growl-catalog>/GROWL_TF_individual_data_projects/individual_project_folders/<dataset-name>/
 ```
+
+If your dataset has several submodels, run it on all of them at once, by giving all the files.
+The script then also reports which groups and columns are present in some files but not in
+others. With the folder structure from Task 3, where each submodel has its own folder, you can
+use `*` to select every submodel folder. For example, for a dataset with the submodels `alpha1_0`
+and `alpha2_0`:
+
+```
+<PATH>/demo-2026-alpha/
+├── alpha1_0/COMPAS_Output.h5
+└── alpha2_0/COMPAS_Output.h5
+```
+
+```bash
+growl-check-columns <PATH>/demo-2026-alpha/*/COMPAS_Output.h5 \
+    --dataset demo-2026-alpha \
+    --out <your copy of growl-catalog>/GROWL_TF_individual_data_projects/individual_project_folders/demo-2026-alpha/
+```
+
+In the output the files are named after their submodel folder (e.g.
+`alpha1_0/COMPAS_Output.h5`). The summary and the checklist in `column_mapping.md` describe the
+first file; the section "Differences between the files" lists what differs in the others.
 
 The script reads every column to compute its minimum and maximum, which can take a few minutes
 for large files. If it is too slow, add `--quick` to skip the statistics (and mention this in your
@@ -71,6 +92,12 @@ Open `column_mapping.md` and go through the sections marked "(to do)":
 Also have a look at the section "Sanity checks". A warning means that the values of a column fall
 outside the range we expect (for example an eccentricity above 1). This is not necessarily an
 error, but please try to find out why, and note it in `column_mapping.md` or ask on Discord.
+
+Deciding whether two columns describe the same quantity is often subtle: names can be similar
+while the definitions differ (for example the mass of star 1 versus the mass of the more massive
+star), and units are often not stated. Whenever you are in doubt, please ask in your Discord
+channel, and check your matches and descriptions there with a co-lead before you submit. It is
+much better to ask than to guess: these mappings end up in the standard list that everyone uses.
 
 ## 5.4 Log and submit
 

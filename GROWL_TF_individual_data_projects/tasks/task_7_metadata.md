@@ -41,26 +41,39 @@ data:
 - the metallicities (the range, and whether they are a fixed set of values or sampled from a
   distribution).
 
-Check the minimum and maximum values in the data itself, using the initial-condition columns (in
-COMPAS: `Mass@ZAMS(1)`, `Mass@ZAMS(2)`, `SemiMajorAxis@ZAMS`, `Eccentricity@ZAMS`,
-`Metallicity@ZAMS(1)` in `BSE_System_Parameters`) and the settings in `run_details.csv` (Task 2). The minimum and maximum values are also listed in
-`data_headers.csv` (Task 5).
-For example:
+Check the minimum and maximum values in the data itself, and the settings in `run_details.csv`
+(Task 2).
+
+Note that this task uses the standardized column names from Task 6, not the names in your
+original data file. For the initial conditions these are `mass1_zams`, `mass2_zams`,
+`semi_major_axis_zams`, `eccentricity_zams` and `metallicity_zams`, in the group `systems` (see
+the [standard columns](https://github.com/growl-lab/growl-tools/blob/main/docs/standard_columns.md)).
+Your original file may call them differently (in COMPAS, for example, `Mass@ZAMS(1)` in
+`BSE_System_Parameters`); `column_mapping.md` from Task 5 shows which name corresponds to which.
+
+The minimum and maximum of every column are already listed in `data_headers.csv` (Task 5): look
+for the rows where `standard_column` is one of the names above. Note that these values are in the
+unit of your original file (the column `unit_in_file`), which is not always the standard unit.
+
+You can also read the values in Python with growl-tools. This works both on your original file
+and on the standardized file from Task 6, and gives the values under the standard names and in
+the standard units (masses in Msun, semi-major axes in AU):
 
 ```python
-import h5py
+from growl_tools.standard_format import read_standard
 
-with h5py.File("<file>.h5", "r") as f:
-    group = f["BSE_System_Parameters"]
-    for column in ["Mass@ZAMS(1)", "Mass@ZAMS(2)", "SemiMajorAxis@ZAMS", "Metallicity@ZAMS(1)"]:
-        if column in group:
-            values = group[column][()]
-            print(f"{column:25s} min = {values.min():.4g}   max = {values.max():.4g}")
+systems = read_standard("<file>.h5", "systems")
+for column in ["mass1_zams", "mass2_zams", "semi_major_axis_zams", "eccentricity_zams",
+               "metallicity_zams"]:
+    if column in systems:
+        print(f"{column:22s} min = {systems[column].min():.4g}   max = {systems[column].max():.4g}")
 ```
 
-Note that the range found in the data can be slightly narrower than the range that was sampled,
-and that not every file contains all binaries (some files only contain the double compact
-objects). If a value in the table disagrees with the paper or the data, write down what you think
+Note that the range found in the data can differ slightly from the range that was sampled. It
+is often a bit narrower, and not every file contains all binaries (some files only contain the
+double compact objects). It can also be a bit wider: COMPAS adjusts the masses of binaries whose
+stars already overflow their Roche lobes at birth (the column `equilibrated_at_birth`), so a few
+binaries can have a `mass1_zams` below the sampled minimum. If a value in the table disagrees with the paper or the data, write down what you think
 the correct value is, and where it comes from.
 
 ## 7.3 Check the entries marked for verification
