@@ -13,6 +13,8 @@ we will use for them in GROWL.
 Please post any questions in your Discord channel. Working out what the submodel names mean often
 takes some guessing at first, so do ask early.
 
+If you use an LLM for this task, please read [Using LLMs](../README.md#using-llms) first.
+
 ## 3.1 What we mean by a submodel
 
 Most population synthesis papers run more than one simulation: a fiducial (default) model and a

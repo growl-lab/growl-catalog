@@ -90,6 +90,20 @@ folder names) in your checklist issue, and a mentor **confirms** it before you c
 
 ---
 
+## Using LLMs
+
+You are encouraged to use LLMs (ChatGPT, Claude, ...) in your project: to brainstorm, to explain a
+passage in a paper that you find hard, or to help you write code. This is allowed and often useful.
+
+Please be critical of what they give you, though. LLMs can sound confident while being wrong: they
+invent results and references, mix up similar papers by the same authors, quote numbers that are
+not in the paper, and write code that runs but does the wrong thing. You are responsible for
+everything you upload. You should be able to explain and defend every entry, value and result,
+and say where it comes from: a section, table or figure in the paper, the code documentation, or
+the data itself. If you cannot, leave it out, or mark it as not verified and ask on Discord.
+
+---
+
 ## What goes in your folder
 
 Every file has a template in [`template_dataset_folder/`](template_dataset_folder/): copy it into

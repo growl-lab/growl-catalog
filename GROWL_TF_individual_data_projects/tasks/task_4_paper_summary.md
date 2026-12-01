@@ -15,15 +15,12 @@ skip this task; please note this in `log_history.md`.
 ## Using an LLM
 
 You may use an LLM (ChatGPT, Claude, ...) to help you brainstorm, or to explain a passage you find
-hard. That is allowed and often useful.
-
-However, everything you write in `paper_summary.md` must be in your own words and checked by you
-against the paper. Language models can invent results, mix up similar papers by the same authors,
-and quote numbers that are not in the paper. For a catalog that other people rely on, that is worse
-than no entry at all. So for every statement, note the section, figure or table it comes from; if
-you cannot find it in the paper, leave it out. These papers assume a lot of background knowledge,
-so it is completely normal to have questions: please ask on Discord rather than write something you
-have not verified.
+hard. That is allowed and often useful (see also [Using LLMs](../README.md#using-llms)). Everything
+you write in `paper_summary.md` must still be in your own words and checked by you against the
+paper, so for every statement note the section, figure or table it comes from; if you cannot find
+it in the paper, leave it out. These papers assume a lot of background knowledge, so it is
+completely normal to have questions: please ask on Discord rather than write something you have
+not verified.
 
 ## 4.1 Goal and findings
 

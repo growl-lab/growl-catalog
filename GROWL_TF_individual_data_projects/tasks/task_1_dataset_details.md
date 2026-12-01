@@ -12,6 +12,8 @@ details at a glance.
 
 If anything is unclear, please ask in your Discord channel.
 
+If you use an LLM for this task, please read [Using LLMs](../README.md#using-llms) first.
+
 ## 1.1 Set up
 
 1. Check that your dataset has a folder in [`individual_project_folders/`](../individual_project_folders/).

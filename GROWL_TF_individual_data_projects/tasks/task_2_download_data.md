@@ -13,6 +13,8 @@ whether the data contain a parameter settings file (`Run_Details` for COMPAS).
 
 If anything is unclear, please ask in your Discord channel.
 
+If you use an LLM for this task, please read [Using LLMs](../README.md#using-llms) first.
+
 ## 2.1 Before you start
 
 These files are often several GB. Check that you have enough free disk space (`df -h .` in a

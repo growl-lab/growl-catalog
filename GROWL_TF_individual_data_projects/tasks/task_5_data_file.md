@@ -15,6 +15,8 @@ its suggestions and describe what it could not recognise.
 
 If anything is unclear, please ask in your Discord channel.
 
+If you use an LLM for this task, please read [Using LLMs](../README.md#using-llms) first.
+
 ## 5.1 Install growl-tools
 
 The script is part of [growl-tools](https://github.com/growl-lab/growl-tools), the GROWL Python

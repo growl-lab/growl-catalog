@@ -14,6 +14,8 @@ and the data, and to resolve the entries that are marked for verification.
 
 If anything is unclear, please ask in your Discord channel.
 
+If you use an LLM for this task, please read [Using LLMs](../README.md#using-llms) first.
+
 ## 7.1 Find your dataset in the metadata table
 
 The table is [`meta_data/pop_synth_ledger_2.html`](../../meta_data/pop_synth_ledger_2.html). It is
