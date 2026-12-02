@@ -17,7 +17,7 @@
 | Simulation code and version | COMPAS v02.11.01a, a special build; functionality integrated into public v02.11.04 (paper Acknowledgements). No embedded Run_Details version. |
 | Public code | [TeamCOMPAS/COMPAS](https://github.com/TeamCOMPAS/COMPAS), linked in paper and Zenodo. Public [v02.11.04](https://github.com/TeamCOMPAS/COMPAS/tree/v02.11.04) provides historical implementation context, not proof of identical special-build settings. An author-provided paper-specific plotting pipeline has not been verified. |
 | Parameter settings file | None in inspected main archive: contains only COMPAS_Output.h5. Four groups, no Run_Details or Details, no root attributes; no run_details.csv can be extracted. SampledZ uninspected. |
-| Submodels | Four WR wind multipliers: 0, 0.2, 0.6, 1.0. Fiducial = 1.0 (Section 3.1.3). Proposed names and SampledZ distinction in [submodels.md](submodels.md); mentor naming approval pending. |
+| Submodels | Four WR wind multipliers: 0, 0.2, 0.6, 1.0. Fiducial = 1.0 (Section 3.1.3). Names in [submodels.md](submodels.md) accepted by Floor on 2026-12-02 at 09:36 PT; SampledZ catalog scope remains pending. |
 | Notes | Main file includes 12 million systems and BBH, BHNS and BNS outcomes, although paper focuses on BBHs. Metadata and column interpretations are being reviewed; Tasks 3–9 are not all complete. |
 
 ## How to cite this dataset

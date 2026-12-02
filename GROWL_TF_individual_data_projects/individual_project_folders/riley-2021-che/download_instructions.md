@@ -62,5 +62,5 @@ The version cannot be compared against a settings file. The paper's Acknowledgem
 
 - Main archive extracted file size: 7,108,423,440 bytes, from its saved archive listing.
 - The earlier inspection recorded a matching main-archive MD5. This update reopened the HDF5 rather than repeating the multi-GB archive checksum.
-- Four `SystemParameters/WR_Multiplier` values (0, 0.2, 0.6, 1) each have 3,000,000 rows. Folder names await mentor confirmation; the original file has not been split or renamed.
+- Four `SystemParameters/WR_Multiplier` values (0, 0.2, 0.6, 1) each have 3,000,000 rows. Floor accepted the proposed folder names on 2026-12-02; the original file has not been split or renamed.
 - Keep all simulation archives and HDF5 files local. Only documentation goes into the PR.

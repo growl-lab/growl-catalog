@@ -1,8 +1,41 @@
 # riley-2021-che: log history
 
-Critical updates, oldest first. Add new entries at the bottom with date, name, work completed, evidence, and open questions. Do not edit earlier entries to conceal corrections. Informal discussion belongs on Discord.
+The critical updates for this project, in one list, **oldest entry first**: assignments,
+deliverables uploaded, results, decisions, next steps and open questions. Everyone (students and
+mentors) writes in the same list. Informal discussion stays on Discord.
+
+## How to add an entry
+
+Add it at the **bottom**, in this format:
+
+```markdown
+### YYYY-MM-DD (Your Name): one-line summary
+
+- what you did, found, decided or changed
+- links to the files you added, e.g. [run_details.csv](run_details.csv)
+- next steps or open questions, if any
+```
+
+Don't edit or delete earlier entries; if something turns out to be wrong, add a new entry that
+corrects it.
 
 ## Log
+
+### 2026-10-30 (Floor): dataset assigned to Hamza
+
+- Assigned to Hamza: Riley et al. (2021), MNRAS 505, 663,
+  [Zenodo 5595426](https://zenodo.org/records/5595426) (built with a special COMPAS version,
+  v02.11.01a). `COMPAS_Output` holds 30 metallicities × 4 values of f_WR in one file.
+- Extra task (Task H): reproduce Table 1 and Fig. 4.
+
+### 2026-11-16 (Floor): moved to growl-catalog
+
+- Moved the project to growl-catalog; folder renamed from `Riley21CHE_1__Hamza`.
+
+### 2026-11-24 (Floor): check-in; next step header list
+
+- **Next step:** list all the parameter headers (groups and columns) that exist in the data file,
+  in a text or `.csv` file, and upload it to this folder.
 
 ### 2026-12-01 (Hamza Ghani, with AI assistance): Task 2 documentation prepared
 
@@ -63,3 +96,9 @@ Critical updates, oldest first. Add new entries at the bottom with date, name, w
 - Reorganized [paper_summary.md](paper_summary.md) into the required question, DCO-type and reproducible-figure fields without replacing Hamza's approved summary wording.
 - Reorganized [metadata_verification.md](metadata_verification.md) into the required metadata-table fields and separate initial-condition rows. Preserved every proposed correction and clearly left Julia's verification list pending.
 - Added the required source, DOI/version, downloader/date and size fields to [download_instructions.md](download_instructions.md). No data or results were added merely to fill a template cell.
+
+### 2026-12-02 (Hamza Ghani, with AI assistance): branch update and Tasks 1–3 audit
+
+- Preserved all original Floor entries and all student entries while resolving the log conflict.
+- Compared Tasks 1–3 with current instructions. Direct ADS citation exports remain pending; the main-file download recipe and absence of settings are documented.
+- Floor accepted the four proposed names on Discord at 09:36 PT; SampledZ scope and the SEED joining explanation still require discussion.

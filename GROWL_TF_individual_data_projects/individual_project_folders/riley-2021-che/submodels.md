@@ -12,7 +12,7 @@
 
 ## All wind submodels
 
-These proposed names are **not mentor-confirmed**. There are no named submodel folders inside the archive, so the parameter value must distinguish the mixed populations. No local submodel folder has been renamed or created yet.
+Floor confirmed that these names “sound good” in #individual-hamza-che-riley on 2026-12-02 at 09:36 PT. There are no named submodel folders inside the archive, so the parameter value distinguishes the mixed populations. No local submodel folder has been renamed or created yet. This approval covers names; the SEED-based record assignment still needs discussion.
 
 | Fiducial? | Name in archive | Proposed GROWL name | Plot label | What varies | Fiducial value | Archive |
 |---|---|---|---|---|---|---|
