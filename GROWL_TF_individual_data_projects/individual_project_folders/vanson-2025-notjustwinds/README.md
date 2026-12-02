@@ -6,30 +6,57 @@
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2025-notjustwinds` |
 | **Nickname** | TBD |
-| **Student(s) assigned** | Prathmesh Shaswat |
-| **Discord channel** for this dataset |  |
-| **Dataset authors** (who made and published the simulation) |  |
+| **Student(s) assigned** | Prathmesh Shashwat |
+| **Discord channel** for this dataset | https://discord.com/channels/1528642395602813068/1567958155982536849 |
+| **Dataset authors** (who made and published the simulation) | L. A. C. van Son |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 14508864](https://zenodo.org/records/14508864) (`simulations.tar.gz`, 7.5 GB); the paper cites an older version, 13999532 |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2025), ApJ 979, 209, [doi:10.3847/1538-4357/ada14a](https://doi.org/10.3847/1538-4357/ada14a), [arXiv:2411.02484](https://arxiv.org/abs/2411.02484) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | https://arxiv.org/abs/2411.02484, , DOI: <br>https://doi.org/10.48550/arXiv.2411.02484 |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v03.01.02 |
 | **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/ZdependentFormEff> |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Probably yes (v03.01.02); check |
-| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Not present |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) | total  10 models,  including 1 fiducial and 9 variations |
 | **Notes** (what is verified, what still needs checking) | 12 metallicities (5 × 10⁶ binaries with the same seeds at every metallicity), fiducial + 9 variations; unclear whether the archive holds all models. |
 
 ## How to cite this dataset
 
 If you use this dataset, give credit to the people who made it:
 
-- **The data:**
-- **The paper(s):**
-- **The simulation code:**
+- **The data:** DOI 10.5281/zenodo.14508864
+- **The paper(s):** L. A. C. van Son et al 2025 ApJ 979 209
+- **The simulation code: **   	arXiv:2109.10352    DOI- https://doi.org/10.48550/arXiv.2109.10352
+
 
 BibTeX:
 
-```bibtex
-```
+```bibtex  
+`@dataset{van_son_2024_14508864,
+  author       = {van Son, Lieke A. C.},
+  title        = {Data belonging to "Not just winds: why models find
+                   binary black hole formation is metallicity
+                   dependent, while binary neutron star formation is
+                   not "
+                  },
+  year         = 2024,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.14508864},
+  url          = {https://doi.org/10.5281/zenodo.14508864},
+}
+
+
+
+@article{2022,
+   title={Rapid Stellar and Binary Population Synthesis with COMPAS},
+   volume={258},
+   ISSN={1538-4365},
+   url={http://dx.doi.org/10.3847/1538-4365/ac416c},
+   DOI={10.3847/1538-4365/ac416c},
+   number={2},
+   journal={The Astrophysical Journal Supplement Series},
+   publisher={American Astronomical Society},
+   author={ and Riley, Jeff and Agrawal, Poojan and Barrett, Jim W. and Boyett, Kristan N. K. and Broekgaarden, Floor S. and Chattopadhyay, Debatri and Gaebel, Sebastian M. and Gittins, Fabian and Hirai, Ryosuke and Howitt, George and Justham, Stephen and Khandelwal, Lokesh and Kummer, Floris and Lau, Mike Y. M. and Mandel, Ilya and de Mink, Selma E. and Neijssel, Coenraad and Riley, Tim and van Son, Lieke and Stevenson, Simon and Vigna-Gómez, Alejandro and Vinciguerra, Serena and Wagg, Tom and Willcox, Reinhold},
+   year={2022},
+   month=Feb, pages={34} }``
 
 ## Files in this folder
 
