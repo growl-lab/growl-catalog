@@ -23,7 +23,9 @@ Floor confirmed that these names “sound good” in #individual-hamza-che-riley
 
 ## Separate sampling product
 
-The Zenodo description identifies COMPAS_Output_SampledZ.h5 as the source for Figure 14, corresponding to Section 4.4.5. It should not automatically be counted as a fifth wind-physics model. Its contents and the appropriate catalog treatment still require inspection and mentor confirmation.
+The Zenodo description identifies `COMPAS_Output_SampledZ.h5` as the source for Figure 14. Section 4.4.5 explicitly uses `f_WR = 1.0` and continuous metallicity sampling to avoid artificial steps caused by the main product's discrete metallicity grid. It compares the detectable chirp-mass distributions of all BBHs and CHE BBHs at aLIGO O1 sensitivity, including sampling fluctuations for sets of ten detections.
+
+Thus the release has four wind-physics submodels and two sampling products. SampledZ is an additional continuously sampled realization of the fiducial wind model, not a fifth wind variation. This classification comes from the paper and release description; the archive itself remains undownloaded and its groups, counts, metallicity distribution and settings have not been verified. Whether GROWL should process it as a separate catalog product remains a mentor decision. Do not combine its rows with the fixed-grid product or reuse the fixed-grid normalization without checking its sampling.
 
 ## Joining records safely
 

@@ -11,7 +11,7 @@
 | Student(s) assigned | Hamza Ghani (@HammieG) |
 | Discord channel | #individual-hamza-che-riley; shared #individual-projects-growl-taskforce checked on 2026-12-01 |
 | Dataset authors | Jeff Riley, Ilya Mandel, Pablo Marchant, Ellen Butler, Kaila Nathaniel, Coenraad Neijssel, Spencer Shortt, Alejandro Vigna-Gómez (Zenodo creators and paper authors) |
-| Data | [Zenodo record 5595426](https://zenodo.org/records/5595426); version-specific DOI [10.5281/zenodo.5595426](https://doi.org/10.5281/zenodo.5595426), published 2021-07-01; record has no version label. Main COMPAS_Output.zip downloaded; SampledZ not downloaded. |
+| Data | [Zenodo record 5595426](https://zenodo.org/records/5595426); release v1, DOI [10.5281/zenodo.5595426](https://doi.org/10.5281/zenodo.5595426), published 2021-07-01. Version label checked directly on Zenodo on 2026-12-02. Main COMPAS_Output.zip downloaded; SampledZ not downloaded. |
 | Paper describing data | Riley et al. (2021), *Chemically homogeneous evolution: a rapid population synthesis approach*, MNRAS 505, 663–676. [arXiv PDF](https://arxiv.org/pdf/2010.00002), [published DOI](https://doi.org/10.1093/mnras/stab1291). |
 | Methods paper | Team COMPAS: Riley et al. (2022), *Rapid Stellar and Binary Population Synthesis with COMPAS*, ApJS 258, 34. [arXiv PDF](https://arxiv.org/pdf/2109.10352), [published DOI](https://doi.org/10.3847/1538-4365/ac416c). This later methods paper describes the code, not the exact earlier run. |
 | Simulation code and version | COMPAS v02.11.01a, a special build; functionality integrated into public v02.11.04 (paper Acknowledgements). No embedded Run_Details version. |
@@ -42,7 +42,7 @@
   doi = {10.1093/mnras/stab1291}, eprint = {2010.00002}, archivePrefix = {arXiv}
 }
 @article{TeamCOMPAS2022,
-  author = {{Team COMPAS} and Riley, Jeff and others},
+  author = {{Team Compas} and {Riley}, Jeff and {Agrawal}, Poojan and {Barrett}, Jim W. and {Boyett}, Kristan N. K. and {Broekgaarden}, Floor S. and {Chattopadhyay}, Debatri and {Gaebel}, Sebastian M. and {Gittins}, Fabian and {Hirai}, Ryosuke and others},
   title = {Rapid Stellar and Binary Population Synthesis with COMPAS},
   journal = {The Astrophysical Journal Supplement Series},
   year = {2022}, volume = {258}, number = {2}, pages = {34},
@@ -50,7 +50,7 @@
 }
 ```
 
-Citation provenance: Zenodo API metadata rechecked 2026-12-01; paper bibliographic fields checked against Crossref DOI metadata. The data citation was additionally verified through DOI content negotiation (Accept: application/x-bibtex), which returned the registered Zenodo authors, title, DOI, publisher, year and license; its citation key is shortened above. Zenodo's own API export timed out. ADS returned a JavaScript robot-verification page rather than a citation, so direct ADS exports remain pending; the article entries are DOI-metadata transcriptions, not claimed ADS exports. Crossref's methods-paper BibTeX omitted the collaboration author; the explicit Team COMPAS credit is retained above.
+Citation provenance: the data citation was verified through registered DOI BibTeX content negotiation on 2026-12-01. On 2026-12-02, both paper citations were directly exported in BibTeX through the SAO/NASA ADS browser interface: [Riley 2021 export](https://ui.adsabs.harvard.edu/abs/2021MNRAS.505..663R/exportcitation) and [COMPAS 2022 export](https://ui.adsabs.harvard.edu/abs/2022ApJS..258...34R/exportcitation). Authors, titles, years, volumes, article/page numbers, DOIs and arXiv identifiers were checked. The compact entries above use readable journal names, shortened citation keys and standard BibTeX `others` for the methods export's trailing `et al.`; the collaboration credit and exported named authors are retained. The earlier ADS access problem is resolved. Zenodo's release page directly identifies version v1.
 
 ## Files in this folder
 

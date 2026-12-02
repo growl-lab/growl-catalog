@@ -102,3 +102,10 @@ corrects it.
 - Preserved all original Floor entries and all student entries while resolving the log conflict.
 - Compared Tasks 1–3 with current instructions. Direct ADS citation exports remain pending; the main-file download recipe and absence of settings are documented.
 - Floor accepted the four proposed names on Discord at 09:36 PT; SampledZ scope and the SEED joining explanation still require discussion.
+
+### 2026-12-02 (Hamza Ghani, with AI assistance): citations checked and SampledZ classified
+
+- Retrieved both paper BibTeX exports directly from SAO/NASA ADS in Chrome and checked authors, titles, publication details, DOIs and arXiv identifiers. Updated README citation provenance and the methods-paper author list.
+- Corrected the earlier missing-version statement: Zenodo explicitly labels release 5595426 as v1.
+- Checked Section 4.4.5: SampledZ uses continuous metallicity sampling at f_WR=1 for Figure 14 to avoid discrete-grid granularity. It is a second sampling product for the fiducial wind physics, not a fifth wind variation.
+- Tasks 1–3 documentation is prepared for mentor review. SampledZ archive contents remain uninspected; a mentor must decide whether it needs a separate catalog entry or processing product. The fixed-grid and continuous-sampling data must not be combined without checking normalization.
