@@ -41,3 +41,25 @@ Critical updates, oldest first. Add new entries at the bottom with date, name, w
 - Figure captions 2, 4, 6–10 were checked against arXiv v2. Figure 9 uses arbitrary counts in log-delay bins, with metallicities equally weighted, not detection weighting.
 
 - The registered Zenodo BibTeX was retrieved successfully via DOI content negotiation and checked against the README citation. The direct ADS export returned a robot-verification page, so no ADS export is claimed.
+
+### 2026-12-01 (Hamza Ghani, with AI assistance): Task 6 smoke test
+
+- Ran all tests in growl-tools development PR #1 at commit `486cdad113e1e4e27b4675e445f994d92712c7cc`: 30 passed and 3 were skipped because their optional reference data were unavailable.
+- Built a temporary, local-only Riley test file containing 3,593 system rows and 1,000 rows from each event group. It preserves the real group names, columns, attributes and the system rows needed for event seeds.
+- The provisional mapping produced a readable test `growl_standard.h5`; row-count and value spot checks passed for all 161 source columns. This is only a smoke test, not a completed Task 6 file or a scientific result.
+- The test exposed two unresolved tool issues. First, raw legacy `systems/error = 46` was copied unchanged although the draft standard defines no error as 0. Second, the report listed several tier-1 columns as missing even though they are visibly present in the standardized file; the report currently uses the pre-mapping missing list.
+- No full dataset was converted, no final submodel folders were created, and no formation efficiency was calculated. Mentor approval of the mapping, naming and error-code treatment remains required.
+
+### 2026-12-01 (Hamza Ghani, with AI assistance): Tasks 8–9 inputs documented
+
+- Added [formation_efficiency.md](formation_efficiency.md) with the paper-backed sampling setup: primary masses 5–150 Msun, secondary masses at least 3 Msun, flat conditional mass ratio, 30 fixed metallicities, and 3 million unweighted binaries per wind setting.
+- Left the binary fraction, full IMF normalization limits, final DCO selection and every numerical result explicitly pending Floor's required approval. No values were inferred or fabricated.
+- Added [merger_rates.md](merger_rates.md) with the paper's Neijssel et al. (2019) star-formation-history choice and Figure 10 comparison target. All merger-rate results remain pending Tasks 6 and 8.
+- Verified the fixed-grid denominator directly: every wind setting has exactly 100,000 systems in each of 30 metallicity bins. Pre-normalization merging counts were recorded by DCO type for every wind setting; these are validation counts, not formation efficiencies.
+- Rechecked Section 3.1.4 in the paper: the non-CHE population uses pessimistic HG common-envelope selection and treats immediate post-CE RLOF as merger. Updated the planned Task 8 selection accordingly, still subject to Floor confirming tool semantics.
+
+### 2026-12-01 (Hamza Ghani, with AI assistance): template-alignment audit
+
+- Reorganized [paper_summary.md](paper_summary.md) into the required question, DCO-type and reproducible-figure fields without replacing Hamza's approved summary wording.
+- Reorganized [metadata_verification.md](metadata_verification.md) into the required metadata-table fields and separate initial-condition rows. Preserved every proposed correction and clearly left Julia's verification list pending.
+- Added the required source, DOI/version, downloader/date and size fields to [download_instructions.md](download_instructions.md). No data or results were added merely to fill a template cell.

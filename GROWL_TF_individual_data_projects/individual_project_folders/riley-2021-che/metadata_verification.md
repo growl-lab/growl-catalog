@@ -1,32 +1,47 @@
 # riley-2021-che: metadata verification
 
-Checked by Hamza Ghani with AI assistance, 2026-12-01. Ledger: `meta_data/pop_synth_ledger_2.html`, catalog commit `0376dd815cf7d4f6ac37c145f58dba9591a5467c`, paper id `riley21`. This is a provisional comparison against the original file; Task 6 standardized-file verification is still pending. Findings have not yet been posted for Julia's review.
+| | |
+|---|---|
+| **Column in the metadata table (paper)** | `riley21` |
+| **Version of the metadata table checked** | `meta_data/pop_synth_ledger_2.html`, catalog commit `0376dd815cf7d4f6ac37c145f58dba9591a5467c`, checked 2026-12-01 |
+| **Checked by, and when** | Hamza Ghani with AI assistance, 2026-12-01 |
+| **Posted on Discord** | Pending Julia/co-lead review; questions prepared but not yet sent |
+
+This comparison uses the original HDF5 because the full standardized files are not yet approved. The generated `data_headers.csv` records the original names, units and ranges.
 
 ## Initial conditions
 
-| Parameter | Ledger | Paper evidence | Observed original-file values | Assessment |
-|---|---|---|---|---|
-| Primary masses | Kroupa, exponent -2.3, 5–150 Msun | Section 3.1.2, Eq. 1; birth equilibration in 3.1.4 | Mass@ZAMS_1: 4.001714–149.9993 Msun | All 143,917 rows below 5 Msun have Equilibrated_At_Birth=True; none are unflagged. This supports equilibration as the explanation. Keep the original sampling lower limit at 5 Msun. |
-| Secondary masses / q | Flat q; secondary >=3 Msun | Section 3.1.2 | Mass@ZAMS_2: 3–149.8996 Msun | Secondary cut agrees. q-distribution requires checking the pre-equilibration selection; extrema do not prove flatness. |
-| Semi-major axis | Log-flat 0.01–1000 AU; independent of masses | Section 3.1.2, Eq. 2 | Separation@ZAMS: 0.01000001–999.9997 AU | Range agrees; distribution shape not established by extrema alone. |
-| Eccentricity | 0 | Section 3.1.2 | Eccentricity@ZAMS: 0–0 | Agrees. |
-| Metallicity | 30 fixed log-spaced values, log10 Z=-4 to -1.825 | Section 3.1.2; Section 4 | Metallicity@ZAMS_1: 0.0001–0.01496236 | Endpoints agree; earlier grid inspection found 30 values and 100,000 binaries per wind/grid cell. |
-| Binary fraction | Not specified, normalization refers to Neijssel et al. 2019 | Section 3.1.2 | No Run_Details; cannot infer binary fraction from a binary-only file | Keep unspecified until normalization is checked with Floor. |
-| Solar Z | 0.014 | Section 3.1.3 | A model convention, not the maximum grid Z | Agrees with the paper. |
+| Parameter | Value in metadata table | Value in paper (section/table) | Data: min/max (file, column) | Agrees? | Proposed correction |
+|---|---|---|---|---|---|
+| Primary mass range | 5–150 Msun | 5–150 Msun, Section 3.1.2, Eq. 1 | 4.001714–149.9993 Msun, `SystemParameters/Mass@ZAMS_1` | yes, with explained tail | Keep sampled range 5–150. All 143,917 rows below 5 have `Equilibrated_At_Birth=True`; none are unflagged. |
+| Initial mass function | Kroupa, exponent -2.3 | `p(m1) proportional to m1^-2.3`, Section 3.1.2, Eq. 1 | Distribution not proven by extrema; no `Run_Details` | yes from paper; data check limited | Keep; normalization bounds below the simulated range require Floor's confirmation for Task 8. |
+| Secondary mass / mass-ratio range | Flat q; secondary at least 3 Msun | Flat q with `m2 >= 3 Msun`, Section 3.1.2 | 3–149.8996 Msun, `SystemParameters/Mass@ZAMS_2` | yes | No correction to the range. |
+| Mass-ratio distribution | Flat | `p(q)=1`, Section 3.1.2 | Requires pre-equilibration distribution check | unclear from final data alone | Keep paper value; final post-equilibration masses cannot independently prove the sampled distribution. |
+| Minimum secondary mass | 3 Msun | 3 Msun, Section 3.1.2 | 3 Msun | yes | None. |
+| Semi-major-axis range | 0.01–1000 AU | 0.01–1000 AU, Section 3.1.2, Eq. 2 | 0.01000001–999.9997 AU, `SystemParameters/Separation@ZAMS` | yes | None. |
+| Semi-major-axis distribution | Log-flat and independent of masses | `p(a) proportional to 1/a`, Section 3.1.2, Eq. 2 | Distribution not proven by extrema | yes from paper; data check limited | Keep paper value. |
+| Eccentricity | 0 | Circular at birth, Section 3.1.2 | 0–0, `SystemParameters/Eccentricity@ZAMS` | yes | None. |
+| Metallicities | 30 fixed log-spaced values, `log10 Z = -4` to `-1.825` | Sections 3.1.2 and 4 | 0.0001–0.01496236; 30 values; exactly 100,000 systems per Z per fWR | yes | None. |
 
-Units are interpreted using the paper and development column definitions; no change to the original HDF5 was made. The generated data_headers.csv also records file units where present.
+Additional checked convention: the paper uses solar metallicity `Z_sun = 0.014` (Section 3.1.3). This is a model convention, not the maximum sampled metallicity.
 
-## Proposed ledger corrections
+## Entries marked "verify by student"
 
-- The mass-ratio commentary says the secondary cut is why this column has no NSNS content. That is incorrect if interpreted as the dataset contents: the released main file contains 11,248 BNS, 19,383 BHNS, and 260,622 BBH rows (stellar types 13/14). The paper's focus is BBHs, but the file includes all three types.
-- The CHE treatment entry says very close binaries avoid RLOF entirely. Sections 3.1.4 and 4.2 explicitly allow over-contact systems and mass equilibration at ZAMS; only sufficiently severe L2 overflow produces prompt merger. Proposed wording: CHE avoids the large post-main-sequence expansion; over-contact/RLOF at birth can still occur and survive after equilibration.
-- The version entry correctly distinguishes simulation build v02.11.01a from public v02.11.04 (Acknowledgements).
-- Several ledger page/section pointers appear to use a different layout than the saved arXiv v2 PDF; section identifiers and quoted physical statements should take precedence over PDF page numbers.
+Julia's dataset-specific list has not been received. This is not evidence that the list is empty.
 
-## Entries marked for verification
+| Parameter | Value in metadata table | Paper/data evidence | Proposed solution |
+|---|---|---|---|
+| Julia's requested entries | Pending list | Pending | Ask Julia to identify every Riley entry marked for verification, then check each before Task 7 completion. |
 
-Julia's dataset-specific verification list has not been received. Do not interpret this as an empty list. Request her list and check every entry before completing Task 7.
+## Additional proposed ledger corrections
 
-## Pending checks
+- **DCO content:** A ledger note implying the secondary cut removes NSNS systems is incorrect if interpreted as file content. The released file contains 260,622 BBHs, 19,383 BHNS systems and 11,248 BNS systems. The paper focuses on BBHs, but the file includes all three types.
+- **CHE and RLOF:** Wording that very close CHE binaries avoid RLOF entirely is too broad. Sections 3.1.4 and 4.2 allow over-contact/RLOF at birth and mass equilibration; only sufficiently severe L2 overflow produces prompt merger. Proposed wording: CHE avoids large post-main-sequence expansion, while over-contact/RLOF at birth can occur and survive after equilibration.
+- **COMPAS version:** The paper's Acknowledgements distinguish the special simulation build v02.11.01a from public v02.11.04, into which its functionality was integrated. The HDF5 itself has no `Run_Details` version.
+- **Section pointers:** Several ledger page numbers appear to follow a different paper layout. Prefer stable section identifiers and the physical statement over PDF page numbers.
 
-Check initial-condition distributions, repeat using confirmed standardized columns, and post the proposed corrections for review. The sub-5 Msun primary tail has now been explicitly correlated with Equilibrated_At_Birth as reported above. No shared ledger values have been edited.
+## Notes
+
+- Repeat the numerical range check through approved standardized columns after Task 6.
+- Post the proposed corrections and Julia's requested entries in Discord before marking Task 7 complete.
+- No shared metadata table has been edited.

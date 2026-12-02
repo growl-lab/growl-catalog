@@ -316,4 +316,13 @@ Negative radii and enormous alternative-lambda/energy/timescale values are recor
 
 ### Error-code compatibility gate
 
-All 12,000,000 SystemParameters/Error values are 46. In COMPAS v02.11.04 `src/constants.h`, the zero-based ERROR enum has `NONE` at index 46, and BaseBinaryStar initializes m_Error to ERROR::NONE. Thus a nonzero raw value must not automatically be treated as failure. The draft GROWL systems/error description instead says no error is zero. The checker automatically recognizes this alias, but an identity rename would preserve incompatible encoding. Ask a co-lead for a version-aware conversion (preserving the raw code) or retain it under extra until resolved. Public v02.11.04 is evidence for the inherited implementation; the special v02.11.01a build has no separately verified source tag. No remapping has yet been applied.
+All 12,000,000 SystemParameters/Error values are 46. In COMPAS v02.11.04 `src/constants.h`, the zero-based ERROR enum has `NONE` at index 46, and BaseBinaryStar initializes m_Error to ERROR::NONE. Thus a nonzero raw value must not automatically be treated as failure. The draft GROWL systems/error description instead says no error is zero. The checker automatically recognizes this alias, but an identity rename would preserve incompatible encoding. Ask a co-lead for a version-aware conversion (preserving the raw code) or retain it under extra until resolved. Public v02.11.04 is evidence for the inherited implementation; the special v02.11.01a build has no separately verified source tag. No remapping has yet been applied to the full dataset. A local-only smoke test confirmed that the development standardizer copies raw value 46 unchanged, so this gate is active rather than hypothetical.
+
+### Task 6 smoke-test findings
+
+The development standardizer was tested on a temporary file preserving every Riley column and 1,000 rows from each event group. It wrote a readable standardized file and its 161 source-column spot checks passed. Two issues prevent treating that result as final:
+
+- The standardized `systems/error` contains only 46, conflicting with the draft standard's no-error value of 0.
+- The generated report says tier-1 columns such as `systems/mass1_zams` are missing even though those datasets exist in the output. The report derives this line from the pre-confirmation comparison rather than the completed output plan.
+
+The temporary test files remain outside the repository and are not deliverables. Resolve these two issues with a co-lead before full Task 6 conversion.

@@ -1,10 +1,13 @@
 # riley-2021-che: download instructions
 
-## Source and files
+| | |
+|---|---|
+| **Source** | [Zenodo record 5595426](https://zenodo.org/records/5595426) |
+| **DOI and version downloaded** | [10.5281/zenodo.5595426](https://doi.org/10.5281/zenodo.5595426); record published 2021-07-01 and exposes no separate version label |
+| **Downloaded by, and when** | Hamza Ghani; existing main archive inspected and documented 2026-11-26 to 2026-12-01 |
+| **Total size** | Main archive 2,970,906,755 bytes; extracted main HDF5 7,108,423,440 bytes. SampledZ archive 6,857,364,006 bytes, not downloaded. |
 
-Zenodo record: https://zenodo.org/records/5595426
-
-Dataset DOI: https://doi.org/10.5281/zenodo.5595426
+## Files
 
 | File | Direct download | Size (bytes) | MD5 | Status |
 |---|---|---:|---|---|

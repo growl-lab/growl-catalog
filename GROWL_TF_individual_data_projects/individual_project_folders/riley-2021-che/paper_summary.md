@@ -1,31 +1,46 @@
 # riley-2021-che: paper summary
 
+Paper: Riley et al. (2021), "Chemically homogeneous evolution: a rapid population synthesis approach", MNRAS 505, 663–676.
+
 ## Goal and findings
 
-The paper studies how tightly orbiting stars can spin fast enough for material to mix throughout their interiors, allowing them to stay compact; this process is called chemically homogeneous evolution (CHE) (Sections 2 and 3.1.1). The authors simulated 12 million star pairs with different chemical compositions and four choices of Wolf–Rayet wind strength to investigate how they form merging black holes (Section 4; Table 1). The model produces heavy black hole pairs whose detectable mass distribution broadly agrees with the observations available to the authors, although it predicts more detections than were observed (Abstract; Sections 4.4.4–4.4.5; Figures 12 and 14). This suggests that CHE could contribute substantially to detected black hole mergers, while the predicted numbers still depend on uncertain assumptions (Section 5).
+**What question does the paper ask?** The paper studies how two massive stars in a tight orbit can mix throughout their interiors, stay compact through chemically homogeneous evolution (CHE), and later form merging binary black holes (Sections 2 and 3.1.1).
 
-Adapted from Hamza's earlier supplied paragraph, with corrections approved on 2026-12-01: internal mixing keeps stars compact; excess predicted detections are not false detections. Figure eligibility below is an AI-assisted draft awaiting co-lead review.
+**What did they find?** The authors simulated 12 million binaries across 30 metallicities and four Wolf–Rayet wind strengths (Section 4; Table 1). The model produces heavy merging BBHs with a detectable mass distribution broadly consistent with the observations available to the authors, but it predicts more detections than were observed (Abstract; Sections 4.4.4–4.4.5; Figures 12 and 14).
 
-## DCO types
+**Why does it matter?** CHE may produce a substantial fraction of the heaviest detectable BBH mergers, while the excess predicted rate shows that wind physics and the cosmic star-formation model remain important uncertainties (Section 5).
 
-The paper studies BBHs. The released main file also contains BHNS and BNS: its compact-object type columns have values 13 (NS) and 14 (BH), and counts should be reported separately when the data are processed. Do not restrict the catalog to BBHs solely because of the paper's focus.
+This wording adapts Hamza's earlier supplied summary with his approved corrections: internal mixing keeps the stars compact, and excess predicted detections are not "false detections."
 
-## Figures eligible for co-lead discussion
+## DCO types studied
 
-| Figure | Axes / colour | Quantity and selection | Models | Eligibility |
-|---|---|---|---|---|
-| 2 | Initial total mass and orbital period; colours classify outcome | Simulated binary systems, including non-DCO outcomes | Combined four wind settings | Candidate population-count figure; confirm with co-lead because it includes stellar outcomes |
-| 4 | Initial total mass and orbital period; colour = Z | Individual CHE BBHs merging within 14 Gyr | f_WR = 1 | Candidate; 2,306 points reproduced in earlier local analysis |
-| 6 | BBH total mass and orbital period at DCO formation; colour = Z | Individual CHE BBHs merging within 14 Gyr | f_WR = 0.2 | Candidate |
-| 7 | Metallicity and BBH yield per star-forming mass | Formation efficiency of merging BBHs; channel split | Four wind settings | Candidate; normalization needs Task 8 review |
-| 8 | Redshift and formation-rate density | Intrinsic BBH formation rates; requires cosmic star-formation model | Four wind settings / channel split | Ask co-lead whether formation rates belong in this list, which requests intrinsic merger rates |
-| 9 | Delay time and arbitrary counts per uniform log-delay bin | BBH delay-time distribution; all metallicities combined with equal weight | Four wind settings; full and CHE populations | Candidate; caption explicitly specifies arbitrary counts rather than cosmic or detector weighting |
-| 10 | Redshift and merger-rate density | Intrinsic BBH merger rates | Four wind settings / channel split | Candidate for Task 9 |
+| DCO type | Studied in the paper? (yes / no) |
+|---|---|
+| BBH (black hole + black hole) | yes |
+| BHNS (black hole + neutron star) | no |
+| BNS (neutron star + neutron star) | no |
+| Other | no |
 
-This is a candidate list, not a completed Task 4.3. Captions for Figures 2, 4, 6–10 were checked against the saved arXiv v2 PDF on 2026-12-01. Figures 11–15 involve detection selection or comparison with observations and are not automatically eligible under the new intrinsic-population criterion. Figure 1 specifies a cosmic star-formation model; Figure 3 is an analytic CHE boundary; Figure 5 follows a single star, so these do not meet that criterion directly. Appendix fits are stellar-model calibrations rather than DCO population counts.
+The paper focuses on BBHs. The released main file nevertheless contains 260,622 BBHs, 19,383 BHNS systems and 11,248 BNS systems (stellar types 14 and 13). Catalog calculations should therefore keep the three file populations separate rather than assuming the file contains only BBHs.
 
-Table 1 is essential for the four submodels and evolutionary counts. The earlier local reproduction agrees with the CHE merging subset (9,062 total; 2,306 for f_WR=1) but found discrepancies in total BBH counts and merging flags; those discrepancies must be retained rather than forcing agreement.
+## Figures that can be reproduced with the data
+
+Only direct population-synthesis quantities are listed. Co-lead approval remains pending.
+
+| Figure | What it shows | x-axis | y-axis or colour scale (with units) | Quantity | DCO type | Submodels shown | Checked by co-lead? |
+|---|---|---|---|---|---|---|---|
+| 2 | Initial binary parameters and final outcomes | Initial total mass [Msun] | Initial orbital period [days]; colours classify outcomes | Number of simulated systems | All simulated binaries | Four fWR settings combined | pending |
+| 4 | CHE progenitors of BBHs merging within 14 Gyr | Initial total mass [Msun] | Initial orbital period [days]; colour is metallicity Z | Number of systems | BBH | fWR = 1 | pending; 2,306 points reproduced locally |
+| 6 | CHE BBHs immediately after formation | BBH total mass [Msun] | Orbital period [days]; colour is metallicity Z | Number of systems | BBH | fWR = 0.2 | pending |
+| 7 | Merging-BBH yield versus metallicity | Metallicity Z | Formation efficiency [Msun^-1] | Formation efficiency | BBH | Four fWR settings; all BBHs and CHE subset | pending Task 8 normalization |
+| 8 | Formation-rate density versus redshift | Redshift z | BBH formation rate [Gpc^-3 yr^-1] | Intrinsic formation rate | BBH | Four fWR settings; all BBHs and CHE subset | pending; confirm formation-rate eligibility |
+| 9 | Formation-to-merger delay distribution | Delay time [Myr/Gyr, logarithmic] | Arbitrary counts in uniform log-delay bins | Number of systems | BBH | Four fWR settings; all BBHs and CHE subset | pending |
+| 10 | Merger-rate density versus redshift | Redshift z | BBH merger rate [Gpc^-3 yr^-1, source time] | Intrinsic merger rate | BBH | Four fWR settings; all BBHs and CHE subset | pending Task 9 |
+
+**Useful table:** Table 1 lists the four wind submodels and population counts. The released file reproduces the CHE-merging subset (9,062 total and 2,306 for fWR=1) but not every total-BBH or Hubble-time count; the discrepancy must be reported, not forced away.
+
+**Figures excluded or uncertain:** Figure 1 is an external cosmic star-formation model; Figure 3 is an analytic CHE boundary; Figure 5 follows one star; Figures 11–15 include detector selection or observational comparison. Figure 8 is retained as uncertain because it is an intrinsic formation rate rather than an intrinsic merger rate. Appendix figures are stellar-model calibrations, not DCO population counts.
 
 ## Review status
 
-Co-lead review of the figure list: pending. No co-lead has been claimed as a reviewer.
+Captions for Figures 2, 4 and 6–10 were checked against arXiv v2 on 2026-12-01. Co-lead review of the final list is still required; no reviewer is claimed yet.

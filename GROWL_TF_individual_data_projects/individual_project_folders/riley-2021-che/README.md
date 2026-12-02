@@ -63,6 +63,8 @@ Citation provenance: Zenodo API metadata rechecked 2026-12-01; paper bibliograph
 | [data_headers.csv](data_headers.csv) | Full development-tool inventory of the main file |
 | [column_mapping.md](column_mapping.md) | Task 5 mapping under review |
 | [metadata_verification.md](metadata_verification.md) | Task 7 provisional comparison |
+| [formation_efficiency.md](formation_efficiency.md) | Task 8 verified inputs and pending normalization gate |
+| [merger_rates.md](merger_rates.md) | Task 9 planned integration and pending prerequisites |
 
 ## Project log (Floor)
 
