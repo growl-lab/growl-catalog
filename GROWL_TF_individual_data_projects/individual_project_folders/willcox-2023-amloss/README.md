@@ -7,11 +7,11 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `willcox-2023-amloss` |
 | **Nickname** | WC23 |
 | **Student(s) assigned** | Harry |
-| **Discord channel** for this dataset |  |
-| **Dataset authors** (who made and published the simulation) |  |
+| **Discord channel** for this dataset | individual-harry-willcox-2023-am-paper |
+| **Dataset authors** (who made and published the simulation) | Reinhold Willcox and Morgan MacLeod |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 8386385](https://zenodo.org/records/8386385) (19 `.h5` files, 14.9 GB total) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Willcox et al. (2023), ApJ 958, 138, [doi:10.3847/1538-4357/acffb1](https://doi.org/10.3847/1538-4357/acffb1), [arXiv:2308.06666](https://arxiv.org/abs/2308.06666) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | --- |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.38.07 (verified from Run_Details) |
 | **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/reinhold-willcox/arXiv.2308.06666_scripts/tree/09b8ece5306d108b5890b74b7890b6e6455fe485> |
 | **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Yes (verified in `zetaDefault_betaComp_fgamma0.00`: 25 rows, one per batch) |
