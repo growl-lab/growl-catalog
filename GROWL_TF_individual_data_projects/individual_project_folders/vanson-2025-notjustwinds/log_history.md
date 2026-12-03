@@ -44,3 +44,11 @@ corrects it.
   per setting (`option,value`), like Sofia's
   [`run_details.csv`](../boesky-2024-bbhrate/run_details.csv).
 - If it isn't there, write that down here; that is a useful result too.
+
+
+2026-12-2 (Prathmesh): Filled in ReadMe, download_intructions.md
+ - Cloned the github repo to my own local machine.
+- Filled in all details in readme, the data has two versions V1 and V2, the latter being the latest one while the paper uses V1. THe file does not have a run_details file
+- Copied download_instructions.md to my personal dataset folder.
+- Filled in all the download_instructions.md file
+- Filled in the submodels.md file
