@@ -1,6 +1,6 @@
 # Download instructions — van Son et al. (2022), *No peaks without valleys*
 
-**Prepared by:** Maryam Ahsan  
+**Prepared by:** Maryam Ahsan
 **Date:** 2026-11-17
 
 ## Datasets and setup

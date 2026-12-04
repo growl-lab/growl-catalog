@@ -49,4 +49,4 @@ corrects it.
 
 - **Download:** Downloaded the `zetaDefault_betaComp_fgamma0.00_COMPAS_Output.h5`.
 - **Update:** Updated the `log_history.md`, `download_instructions.md` and uploaded the `run_details_wc23.csv`(run_details_wc23.csv) file.
-- **Next Step:** Figuring out how to work with the data set and started reading the paper. 
+- **Next Step:** Figuring out how to work with the data set and started reading the paper.
