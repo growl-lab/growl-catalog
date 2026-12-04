@@ -29,7 +29,7 @@ If you use this dataset, give credit to the people who made it:
 
 BibTeX:
 
-```bibtex  
+```bibtex
 `@dataset{van_son_2024_14508864,
   author       = {van Son, Lieke A. C.},
   title        = {Data belonging to "Not just winds: why models find
