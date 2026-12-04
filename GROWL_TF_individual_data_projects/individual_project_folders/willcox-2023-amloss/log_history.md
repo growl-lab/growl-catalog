@@ -48,5 +48,5 @@ corrects it.
 ### 2026-12-02 (Harry): check-in
 
 - **Download:** Downloaded the `zetaDefault_betaComp_fgamma0.00_COMPAS_Output.h5`.
-- **Update:** Updated the `log_history.md`, `download_instructions.md` and uploaded the `run_details_wc23.csv`(run_details_wc23.csv) file.
+- **Update:** Updated the `log_history.md`, `download_instructions.md` and uploaded the `run_details.csv`(run_details.csv) file.
 - **Next Step:** Figuring out how to work with the data set and started reading the paper. 
