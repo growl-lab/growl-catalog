@@ -103,3 +103,35 @@ corrects it.
 ### 2026-11-24 (Floor): next steps coming
 
 - Floor is working on the next steps and will add them here within the next two days.
+
+### 2026-12-07 (Maryam): completed task_1
+
+- Filled in the README.md table and citation detail section
+- Removed the line about citation typo on Zenodo archive from the Data row of Data at Glance table.
+- Cited both, [doi:10.3847/1538-4357/ac64a3] and [10.3847/1538-4357/acbf51](https://iopscience.iop.org/article/10.3847/1538-4357/acbf51), as methods paper.
+- Added ❌ in the `run_details.csv` row of last table, as no such file exists for this dataset.
+- Added custom BibTeX citation keys for cited papers and datasets.
+- Nickname for data to be confirmed.
+- Deliverables for other tasks need to be linked and mentioned as they are completed.
+
+### 2026-12-07 (Maryam): completed task_2 using the new template
+
+- Updated [download_instructions.md](./download_instructions.md) according to the new template.
+- Added direct download links, MD5 checksums, and archive and extracted file sizes for all available submodels.
+- No run details were available; therefore, `download_instructions.md` was the only task-specific deliverable.
+
+### 2026-12-07 (Maryam): completed task_3 using the new template
+
+- Created [submodels.md](./submodels.md) according to the new template, documenting all 26 submodels, including their archive names, proposed GROWL names, short labels, physical variations, and corresponding fiducial values.
+- Documented the missing ζ<sub>eff</sub> = 3.5 submodel, which was described in the paper but was not available for download on Zenodo.
+- Documented open questions and discrepancies identified during the analysis.
+- Updated the "Submodels" row in [README.md](./README.md) and linked it to `submodels.md`.
+
+### 2026-12-07 (Maryam): filled task_4 deliverable, pending approval
+
+- Filled in `paper_summary.md`.
+- Shared reproducible figures table in the Discord channel for verification by the co-leads.
+
+### 2026-12-07 (Maryam): opened PR for submitting task_1 - task_3 deliverables
+- Pushed the latest changes, including the updated `log_history.md`, and opened a pull request.
+- Awaiting co-lead confirmation of the reproducible-figures table in `paper_summary.md` before pushing Task 4.
