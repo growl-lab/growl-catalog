@@ -1,7 +1,7 @@
 ---
 name: "GROWL TF dataset checklist"
 about: "Progress checklist for one dataset of the GROWL Task Force individual data projects. A mentor opens one per dataset when it is assigned."
-title: "[TF] <dataset-name>"
+title: "<dataset-name>"
 labels: ["task force"]
 ---
 
