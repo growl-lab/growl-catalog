@@ -15,14 +15,14 @@ Please read [Before you start](#before-you-start) first.
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) (add the DOI in Task 1) |
 | **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS (version not stated in the paper or the files; check) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details`; each model has the `pythonSubmit.py` used to run it |
-| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4: 0 Fiducial, 1 Stable accretion (folder `1SuperEdd`), 2 CE accretion, 3 Combined |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | please check in task 1 and add github scripts link |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details`; each model has the `pythonSubmit.py` used to run it; we can probably upload this instead ! (see steps) ; check in with floor when you reach this step |
+| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4: 0 Fiducial, 1 Stable accretion (folder `1SuperEdd`), 2 CE accretion, 3 Combined. Note from Floor: not sure if Combined is basically a combination of 2 &3 or a new submodel, probably the latter |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.001 only). All four files opened on 2026-12-09, see caveat 1 |
 
 ## Before you start
 
-Floor looked through this record before it was assigned (2026-12-09). It is a small dataset and
+Floor looked through this record before it was assigned (2026-12-09). It is a smaller dataset and
 complete enough for GROWL. Please read this section, and ask on Discord if anything is unclear.
 
 ### 1. What is in the files
@@ -52,7 +52,8 @@ flat in log between 0.01 and 1000 AU, and Z = 0.001. Because primaries below 20 
 simulated, most BNSs and many BHNSs are missing. In Task 8, please compute the formation
 efficiency for BBHs, and ask Floor whether to report BHNS and BNS at all. Check the star-forming
 mass per simulated binary carefully: the lower mass limit of 20 M☉ changes it a lot compared with
-the usual 5 M☉.
+the usual 5 M☉. Check (step 1) whether the initial mass limits (and other initial limits) from the data
+are in agreement with the paper (see also the `pythonSubmit.py` file).
 
 ### 3. One metallicity
 
