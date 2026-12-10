@@ -7,15 +7,15 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `gwlandscape-default` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Tanush |
-| **Discord channel** for this dataset |  |
-| **Dataset authors** (who made and published the simulation) |  |
+| **Discord channel** for this dataset | individual-tanush-compas-v023901 |
+| **Dataset authors** (who made and published the simulation) | Ilya Mandel |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [GWLandscape publication 27](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjI3/) (take the log-uniform file) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | No paper (as far as we know) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | [Team COMPAS 2022, ApJS 258, 34](https://arxiv.org/pdf/2109.10352); [DOI link](https://doi.org/10.3847/1538-4365/ac416c) |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.39.01 (no git tag; commit aa3f463) |
 | **Publicly available code** (authors' GitHub, post-processing scripts) | No (no author pipeline; COMPAS defaults at commit aa3f463) |
 | **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Yes: exported by Tanush to [`run_details.csv`](run_details.csv) |
-| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) | 1 |
 | **Notes** (what is verified, what still needs checking) | 1 submodel. Settings must come from Run_Details + the v02.39.01 defaults. |
 
 ## How to cite this dataset
