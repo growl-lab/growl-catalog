@@ -48,3 +48,8 @@ corrects it.
 ### 2026-11-30 (Floor): deliverables renamed to the standard file names
 
 - Renamed `Run_Details_gwlandscape-default.csv` → `run_details.csv` (trailing spaces removed) and `metadata_table.csv` → `metadata.csv`, so that every dataset folder uses the same file names. The contents are unchanged.
+
+### 2026-12-10 (Tanush): Task 1 completed
+
+- completed the dataset at a glance table
+- since this dataset has no zenodo record or a paper, what should be written in the "how to cite"? 
