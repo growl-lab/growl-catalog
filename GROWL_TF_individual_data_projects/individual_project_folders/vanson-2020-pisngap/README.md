@@ -1,0 +1,90 @@
+# vanson-2020-pisngap: van Son et al. (2020), "Polluting the pair-instability mass gap for binary black holes through super-Eddington accretion in isolated binaries"
+
+Please read [Before you start](#before-you-start) first.
+
+## Dataset at a glance
+
+| | |
+|---|---|
+| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2020-pisngap` |
+| **Nickname** | TBD |
+| **Student(s) assigned** | |
+| **Discord channel** for this dataset | |
+| **Dataset authors** (who made and published the simulation) | Lieke A. C. van Son, Selma E. de Mink, Floor S. Broekgaarden, Mathieu Renzo, Stephen Justham, Eva Laplace, Javier Morán-Fraile, David D. Hendriks, Rob Farmer (Zenodo record) |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3871801](https://zenodo.org/records/3871801), [doi:10.5281/zenodo.3871801](https://doi.org/10.5281/zenodo.3871801) (2020, CC-BY 4.0): `COMPASdata_VanSonETALL2020.tar` (0.80 GB; about 2.3 GB unpacked) and `README_COMPASdata_vanSonEtall2020.txt` |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) (add the DOI in Task 1) |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS (version not stated in the paper or the files; check) |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details`; each model has the `pythonSubmit.py` used to run it |
+| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4: 0 Fiducial, 1 Stable accretion (folder `1SuperEdd`), 2 CE accretion, 3 Combined |
+| **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.001 only). All four files opened on 2026-12-09, see caveat 1 |
+
+## Before you start
+
+Floor looked through this record before it was assigned (2026-12-09). It is a small dataset and
+complete enough for GROWL. Please read this section, and ask on Discord if anything is unclear.
+
+### 1. What is in the files
+
+The archive has one folder per model, each with a `pythonSubmit.py` and one HDF5 file (about
+0.56 GB). What we checked (2026-12-09):
+
+| Model (folder, file) | `systems` rows | `doubleCompactObjects` rows | BBH | BHNS + NSBH | BNS |
+|---|---|---|---|---|---|
+| `0Fiducial/COMPASOutput_0Fiducial.h5` | 1,000,002 | 596,939 | 576,332 | 20,577 | 30 |
+| `1SuperEdd/COMPASOutput_1StableAccretion.h5` | 1,000,003 | 617,785 | 588,854 | 28,900 | 31 |
+| `2CEaccretion/COMPASOutput_2CEaccretion.h5` | 1,000,006 | 599,964 | 584,643 | 15,289 | 32 |
+| `3CombinedModel/COMPASOutput_3Combined.h5` | 1,000,000 | 608,698 | 588,100 | 20,563 | 35 |
+
+These are counts of rows, not of real systems: the data are sampled with STROOPWAFEL (adaptive
+importance sampling, targeting merging BBHs), so every binary has a `weight` in `systems`, and
+the weights must be used for all rates and distributions. The groups use the old COMPAS names
+(`systems`, `doubleCompactObjects`, `commonEnvelopes`), the columns are described in the Zenodo
+`README`, and `commonEnvelopes` has only 2 columns (`randomSeed`, `immediateRLOFAfterCEE`).
+Each folder also contains a macOS `.DS_Store` file, which you can ignore.
+
+### 2. Only BBHs are well sampled, and primary masses start at 20 M☉
+
+The paper is about BBHs. The initial conditions (paper, Section 3.1, and `pythonSubmit.py`) are:
+Kroupa IMF with primary masses **20–150 M☉**, a flat mass ratio (with M2 ≥ 0.1 M☉), separations
+flat in log between 0.01 and 1000 AU, and Z = 0.001. Because primaries below 20 M☉ were not
+simulated, most BNSs and many BHNSs are missing. In Task 8, please compute the formation
+efficiency for BBHs, and ask Floor whether to report BHNS and BNS at all. Check the star-forming
+mass per simulated binary carefully: the lower mass limit of 20 M☉ changes it a lot compared with
+the usual 5 M☉.
+
+### 3. One metallicity
+
+All four models are at Z = 0.001. This is a **fixed-metallicity dataset**: we do Tasks 1 to 8
+(at Z = 0.001), and it is not used for the cosmic merger rates (Task 9). Check with Floor before
+you start Task 8.
+
+## How to cite this dataset
+
+If you use this dataset, give credit to the people who made it:
+
+- **The data:** van Son, L. A. C., de Mink, S. E., Broekgaarden, F. S., et al. (2020). Polluting
+  the pair-instability mass gap for binary black holes through super-Eddington accretion in
+  isolated binaries. Zenodo. [doi:10.5281/zenodo.3871801](https://doi.org/10.5281/zenodo.3871801)
+- **The paper(s):** van Son, L. A. C., de Mink, S. E., Broekgaarden, F. S., Renzo, M., Justham,
+  S., Laplace, E., Morán-Fraile, J., Hendriks, D. D., & Farmer, R. (2020), ApJ 897, 100,
+  [arXiv:2004.05187](https://arxiv.org/abs/2004.05187)
+- **The simulation code:**
+  <!-- the methods paper of the code -->
+
+The Zenodo `README` also asks to cite Stevenson et al. (2017), Vigna-Gómez et al. (2018),
+Broekgaarden et al. (2019) and Farmer et al. (2019).
+
+BibTeX:
+
+```bibtex
+<!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
+```
+
+## How to work on this dataset
+
+Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
+and the templates for every file you deliver are in
+[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
+[`log_history.md`](log_history.md), and never upload data files.
