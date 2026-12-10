@@ -9,7 +9,7 @@ Please read [Before you start](#before-you-start) first.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2020-pisngap` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Gurchit Singh |
-| **Discord channel** for this dataset | |
+| **Discord channel** for this dataset | `#ind-vanson-2020-pisngap-gurchit` |
 | **Dataset authors** (who made and published the simulation) | Lieke A. C. van Son, Selma E. de Mink, Floor S. Broekgaarden, Mathieu Renzo, Stephen Justham, Eva Laplace, Javier Morán-Fraile, David D. Hendriks, Rob Farmer (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3871801](https://zenodo.org/records/3871801), [doi:10.5281/zenodo.3871801](https://doi.org/10.5281/zenodo.3871801) (2020, CC-BY 4.0): `COMPASdata_VanSonETALL2020.tar` (0.80 GB; about 2.3 GB unpacked) and `README_COMPASdata_vanSonEtall2020.txt` |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) (add the DOI in Task 1) |
