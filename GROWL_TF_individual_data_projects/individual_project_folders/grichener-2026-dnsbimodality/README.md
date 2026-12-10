@@ -10,14 +10,14 @@ objects and the supernovae, as CSV files, at one metallicity.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `grichener-2026-dnsbimodality` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | |
-| **Discord channel** for this dataset | |
+| **Discord channel** for this dataset | `#ind-grichener-2026-dnsbimodality` |
 | **Dataset authors** (who made and published the simulation) | Aldana Grichener, Paul Disberg, Ryosuke Hirai, Ilya Mandel (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 21651784](https://zenodo.org/records/21651784), [doi:10.5281/zenodo.21651784](https://doi.org/10.5281/zenodo.21651784) (2026, CC-BY 4.0): `EccentricityBimodality.zip` (1.6 GB; about 5.9 GB unzipped) and `DNS_properties_updated.txt` (the observed DNSs of Table 1 in the paper) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Grichener, Disberg, Hirai & Mandel (2026), [arXiv:2608.00174](https://arxiv.org/abs/2608.00174) (add the published reference in Task 1, if there is one) |
 | **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v03.27.01 (Zenodo description and the paper) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details` file; the Zenodo description gives the full COMPAS command for every model (see caveat 3) |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | Check: we will have to find this / check how useful this is |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details` file; we might be able to ask the author to send over the Run Details, check in with Floor when you reach this point. The Zenodo description gives the full COMPAS command for every model (see caveat 3) |
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 10: `MM_USSN_kick_0` (the main model, "M&M,0"), `MM_normal`, `Fryer`, `Fryer_USSN_kick_0`, and `MM_USSN_kick_5`, `_10`, `_20`, `_30`, `_40`, `_50` |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.0142 only). Zip contents checked remotely on 2026-12-09, see caveat 1 |
 
@@ -30,7 +30,10 @@ paper and runs).
 
 ### 1. Only DCOs and supernovae, no file of all simulated binaries
 
-Each model folder in the zip contains only two CSV files:
+Each model folder in the zip contains only two CSV files (see the table below). One of the first
+steps should actually be for us to reach out to Aldana to see if she can send over the full
+datafiles. Please check in with Floor about this (after downloading the dataset and doing a first
+check of what is in there).
 
 | File | Size per model (unzipped) | Contents |
 |---|---|---|
