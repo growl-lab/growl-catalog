@@ -35,3 +35,8 @@ corrects it.
   1. Two metallicities (Z☉ = 0.014 and 0.1 Z☉): fixed-metallicity dataset, no Task 9.
   2. Check whether the GWLandscape files are the same as the Zenodo files.
   3. `SystemParameters` has 8 rows more than the 10⁶ binaries in the paper; find out why.
+
+### 2026-12-10 (Floor): dataset assigned to Naagaa Prachet Kadaba Pradeep
+
+- Assigned this dataset to Naagaa Prachet Kadaba Pradeep.
+- Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
