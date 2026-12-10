@@ -36,3 +36,10 @@ corrects it.
      the initial distributions come from the COMPAS command on Zenodo.
   2. CSV, not HDF5: ask a co-lead before Task 5.
   3. One metallicity (Z = 0.0142): fixed-metallicity dataset, no Task 9.
+
+### 2026-12-10 (Floor): dataset assigned to Lucas Chen
+
+- Assigned this dataset to Lucas Chen.
+- Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
+  After downloading the data and a first check of what is in it, check in with Floor about asking
+  Aldana Grichener for the full data files.
