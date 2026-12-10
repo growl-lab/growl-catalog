@@ -103,13 +103,15 @@ whether growl-tools needs an update). Don't write your own converter without che
 ### 5. Only 4 fixed metallicities
 
 Each metallicity is a separate run of 10⁷ binaries at one fixed Z (0.01, 0.1, 1 and 2 Z☉), not a
-continuous or log-flat sampling. That is a special case for the formation efficiencies (Task 8)
-and makes the cosmic integration (Task 9) coarse.
+continuous or log-flat sampling. This makes it a **fixed-metallicity dataset**: it is **not**
+used for the cosmic merger rates, so Task 9 is not done for it. If Task 8 works, it is done at these
+four metallicities only (Part I, formation efficiencies; Part II, the properties of the double
+compact objects at fixed metallicity).
 
-**Task 8 (and therefore Task 9) might not work for this dataset, and we might decide not to do
-them.** That is fine: Tasks 1–7 are a complete and valuable contribution on their own. Task 8
-already says to check with Floor before you start; for this dataset that is **essential**, and
-Floor will decide whether Tasks 8 and 9 are done.
+**Whether Task 8 works for this dataset is still open** (CSV files, 5–100 M☉ primaries, see
+[issue #55](https://github.com/growl-lab/growl-catalog/issues/55)). Floor will decide. That is fine:
+Tasks 1–7 are a complete and valuable contribution on their own. Task 8 already says to check with
+Floor before you start; for this dataset that is **essential**.
 
 ### 6. Primary masses only up to 100 M☉
 
