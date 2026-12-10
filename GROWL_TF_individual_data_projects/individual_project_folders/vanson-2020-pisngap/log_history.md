@@ -36,3 +36,9 @@ corrects it.
   2. Primary masses 20–150 M☉: BBHs are well sampled, BNSs and BHNSs are not.
   3. One metallicity (Z = 0.001): fixed-metallicity dataset, no Task 9.
   4. COMPAS version not stated; settings in `pythonSubmit.py`.
+
+### 2026-12-10 (Floor): dataset assigned to Gurchit Singh
+
+- Assigned this dataset to Gurchit Singh.
+- Next step: start with Task 1, and read the [caveats in the README](README.md#before-you-start)
+  first.
