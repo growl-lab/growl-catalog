@@ -47,7 +47,7 @@ corrects it.
   7. The paper is mainly about NS/BH–core mergers; DCOs are a side product.
 - **First step for the student (during Task 1): email the author, Aldana Grichener, cc Floor**,
   about the other α values, the original `Run_Details`, and the metallicities. See
-  [step 0 in the README](README.md#0-first-step-email-the-author-cc-floor).
+  [step 0 in the README](README.md#0-first-step-email-the-author-check-in-with-floor-first-cc-floor).
 
 ### 2026-12-10 (Floor): dataset assigned to Alexandre Franco
 

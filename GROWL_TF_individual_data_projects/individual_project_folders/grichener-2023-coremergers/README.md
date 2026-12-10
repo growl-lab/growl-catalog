@@ -28,10 +28,10 @@ Floor looked through this record before it was assigned (2026-12-03). It is a go
 GROWL, but it is not a "standard" one. Please read this whole section, and ask on Discord if
 anything is unclear.
 
-### 0. First step: email the author (cc Floor)
+### 0. First step: email the author (check in with Floor first, cc Floor)
 
-**Do this at the very beginning, during Task 1**, because the answers can take a while and they
-change what you will do later. Write a short, friendly email to the dataset author, Aldana
+**Prepare this at the very beginning, during Task 1**, because the answers can take a while and
+they change what you will do later. Write a short, friendly email to the dataset author, Aldana
 Grichener (her email address is in the Zenodo `README.txt`), and **cc Floor**. Introduce yourself
 and the GROWL Task Force, say that we are adding her dataset to the GROWL catalog (with full
 credit), and ask:
@@ -41,8 +41,9 @@ credit), and ask:
 3. Are the 4 metallicities the complete set used in the paper, and was anything else changed
    from the settings in the Zenodo README?
 
-Ask on Discord if you'd like someone to look at your email before you send it. Record in the log
-when you sent it and what she answered.
+**Please check in with Floor before you send it**: post your draft in your Discord channel, and
+send it only after Floor has looked at it. Record in the log when you sent it and what she
+answered.
 
 ### 1. It is big, so plan your disk space (and ask for a hard drive if needed)
 
@@ -168,8 +169,8 @@ BibTeX:
 1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
    your work with a pull request.
 2. **Read the caveats above** ([Before you start](#before-you-start-what-you-are-getting-into)),
-   **email the author (cc Floor)** as described in step 0, and check your free disk space
-   (`df -h .`) before you download anything.
+   **prepare the email to the author** as described in step 0 (check in with Floor before you
+   send it), and check your free disk space (`df -h .`) before you download anything.
 3. **Your tasks** are in [`tasks/`](../../tasks/). Each task
    says which file to deliver; templates for those files are in
    [`template_dataset_folder/`](../../template_dataset_folder/).
