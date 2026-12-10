@@ -69,6 +69,9 @@ FDM-20, BMF-FL and RM-R. On Zenodo:
 - the Zenodo `README` mentions an "Upload_2" with a `Fiducial_massive` model (more binaries),
   which is not in this record. Floor will check whether it exists.
 
+We might want to reach out to the authors to check in on the missing data. Please check in with
+Floor before you contact them.
+
 ### 4. Initial conditions
 
 From the paper (Section 2): 10⁷ binaries per model, primary masses 4–100 M☉ (Kroupa IMF),
