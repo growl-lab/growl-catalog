@@ -9,8 +9,8 @@ described in the paper, and the files are large.
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vignagomez-2021-fallbacksn` |
 | **Nickname** | TBD |
-| **Student(s) assigned** | |
-| **Discord channel** for this dataset | |
+| **Student(s) assigned** | Saanika Kulkarni |
+| **Discord channel** for this dataset | `#ind-vignagomez-2021-fallbacksn-saanika` |
 | **Dataset authors** (who made and published the simulation) | Alejandro Vigna-Gómez, David R. Aguilera-Dena, Reinhold Willcox (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 4682798](https://zenodo.org/records/4682798), [doi:10.5281/zenodo.4682798](https://doi.org/10.5281/zenodo.4682798) (2021, CC-BY 4.0). Five HDF5 files, one per metallicity, 13.6–14.0 GB each (about 69 GB in total) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Vigna-Gómez et al. (2021), ApJL 920, L17, [doi:10.3847/2041-8213/ac2903](https://doi.org/10.3847/2041-8213/ac2903), [arXiv:2106.12381](https://arxiv.org/abs/2106.12381). The paper does **not** describe the COMPAS runs (see caveat 1) |

@@ -38,3 +38,9 @@ corrects it.
   3. Large: 5 files of about 14 GB (69 GB in total). Ask Floor for an external hard drive if needed.
   4. 5 fixed metallicities (0.0001, 0.001, 0.01, 0.0142, 0.02): fixed-metallicity dataset, no
      Task 9.
+
+### 2026-12-10 (Floor): dataset assigned to Saanika Kulkarni
+
+- Assigned this dataset to Saanika Kulkarni.
+- Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
+  Check your free disk space before downloading (5 files of about 14 GB each).
