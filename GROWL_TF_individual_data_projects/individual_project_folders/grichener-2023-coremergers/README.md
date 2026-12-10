@@ -10,8 +10,8 @@
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `grichener-2023-coremergers` |
 | **Nickname** | TBD |
-| **Student(s) assigned** | |
-| **Discord channel** for this dataset | |
+| **Student(s) assigned** | Alexandre Franco |
+| **Discord channel** for this dataset | `#ind-grichener-2023-coremergers` |
 | **Dataset authors** (who made and published the simulation) | Aldana Grichener |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 11237180](https://zenodo.org/records/11237180), [doi:10.5281/zenodo.11237180](https://doi.org/10.5281/zenodo.11237180) (2024, CC-BY 4.0). Full data only in `alpha_1.zip` (17.75 GB, about 115 GB unzipped) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Grichener (2023), MNRAS 523, 221, [doi:10.1093/mnras/stad1449](https://doi.org/10.1093/mnras/stad1449), [arXiv:2302.06663](https://arxiv.org/abs/2302.06663) |
@@ -65,7 +65,8 @@ unzip alpha_1.zip 'alpha_1/*/Data/BSE_System_Parameters.csv' 'alpha_1/*/Data/BSE
 ```
 
 That needs about **45 GB** free in total (the zip plus the two files). Unzipping everything needs
-about **135 GB**.
+about **135 GB**. We can probably convert it to HDF5 to save space (see caveat 4: ask a co-lead
+before you convert anything).
 
 > 💾 **Not enough space on your laptop? Don't struggle with it: ask Floor on Discord for an
 > external hard drive.** That is a completely normal request for this dataset.

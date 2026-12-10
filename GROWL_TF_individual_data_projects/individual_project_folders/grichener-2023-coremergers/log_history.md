@@ -36,7 +36,9 @@ corrects it.
   2. **Only α_CE = 1 has full data.** The other α values are only seed lists (`more_alphas.zip`);
      ignore them.
   3. **`Run_Details` is a re-run template** (`common-envelope-alpha = Chosen_Value`, placeholder
-     grid path), not the record of the original run; check the settings against the paper.
+     grid path), not the record of the original run; check the settings against the paper. We
+     should email the author Aldana, to ask if she has the original Run_Details that belonged with
+     this data at all; check in with Floor on this before sending the email.
   4. **CSV, not HDF5:** ask a co-lead before Task 5 how to handle this.
   5. **4 fixed metallicities** (0.01, 0.1, 1, 2 Z☉; Z☉ = 0.0142), 10⁷ binaries each: special case
      for Tasks 8 and 9. **Task 8 (and so Task 9) might not work, and we might not do them**;
@@ -46,3 +48,10 @@ corrects it.
 - **First step for the student (during Task 1): email the author, Aldana Grichener, cc Floor**,
   about the other α values, the original `Run_Details`, and the metallicities. See
   [step 0 in the README](README.md#0-first-step-email-the-author-cc-floor).
+
+### 2026-12-10 (Floor): dataset assigned to Alexandre Franco
+
+- Assigned this dataset to Alexandre Franco.
+- Next step: read the [caveats in the README](README.md#before-you-start-what-you-are-getting-into)
+  and start with Task 1, including step 0 (the email to Aldana Grichener; check in with Floor
+  before sending it). Check your free disk space before downloading.
