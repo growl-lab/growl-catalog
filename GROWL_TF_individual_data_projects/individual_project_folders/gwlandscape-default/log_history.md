@@ -53,3 +53,8 @@ corrects it.
 
 - completed the dataset at a glance table
 - since this dataset has no zenodo record or a paper, what should be written in the "how to cite"? 
+
+### 2026-12-0 (Tanush): Task 3 completed
+
+- uploaded submodels.md
+- [submodels.md](https://github.com/growl-lab/growl-catalog/blob/EccentricPhysicist-patch-1/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/submodels.md)
