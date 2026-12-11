@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `gwlandscape-default` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Tanush |
+| **Checklist issue** | [#35](https://github.com/growl-lab/growl-catalog/issues/35) |
 | **Discord channel** for this dataset | individual-tanush-compas-v023901 |
 | **Dataset authors** (who made and published the simulation) | Ilya Mandel |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [GWLandscape publication 27](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjI3/) (take the log-uniform file) |

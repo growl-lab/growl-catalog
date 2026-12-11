@@ -10,6 +10,7 @@ experiments at one metallicity, in legacy text files.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `broekgaarden-2019-stroopwafel` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | |
+| **Checklist issue** | |
 | **Discord channel** for this dataset | |
 | **Dataset authors** (who made and published the simulation) | Floor S. Broekgaarden (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3627403](https://zenodo.org/records/3627403), [doi:10.5281/zenodo.3627403](https://doi.org/10.5281/zenodo.3627403) (version 5, 2019, CC-BY 4.0): `STROOPWAFEL_data_BroekgaardenEtAll.tar.gz` (0.63 GB; about 2.0 GB unpacked) and `README_STROOPWAFEL.txt` |

@@ -10,6 +10,7 @@ catalog, with only the merging double compact objects.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `stevenson-2017-firstgw` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | |
+| **Checklist issue** | |
 | **Discord channel** for this dataset | |
 | **Dataset authors** (who made and published the simulation) | Simon Stevenson, Alejandro Vigna-Gómez (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3358319](https://zenodo.org/records/3358319), [doi:10.5281/zenodo.3358319](https://doi.org/10.5281/zenodo.3358319) (2019, CC-BY 4.0). 14 small text files (up to 32 MB) and a `README` |

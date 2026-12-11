@@ -13,6 +13,7 @@ individual_project_folders/<dataset-name>/README.md, replace every <...>, and le
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | |
 | **Nickname** | |
 | **Student(s) assigned** | |
+| **Checklist issue** | |
 | **Discord channel** for this dataset | |
 | **Dataset authors** (who made and published the simulation) | |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | |

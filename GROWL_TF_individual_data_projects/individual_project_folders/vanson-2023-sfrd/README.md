@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2023-sfrd` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Edward Vu (since 2026-11-16); Mike Steele until November 2026 (hand-off below) |
+| **Checklist issue** | [#40](https://github.com/growl-lab/growl-catalog/issues/40) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7612755](https://zenodo.org/records/7612755) (`COMPAS_Output_wWeights.tar.gz`, 3.0 GB), one HDF5 file. Also the file used in onboarding Tutorials 2 and 3 |

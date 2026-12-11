@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `willcox-2023-amloss` |
 | **Nickname** | WC23 |
 | **Student(s) assigned** | Harry |
+| **Checklist issue** | [#39](https://github.com/growl-lab/growl-catalog/issues/39) |
 | **Discord channel** for this dataset | individual-harry-willcox-2023-am-paper |
 | **Dataset authors** (who made and published the simulation) | Reinhold Willcox and Morgan MacLeod |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 8386385](https://zenodo.org/records/8386385) (19 `.h5` files, 14.9 GB total) |

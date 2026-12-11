@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `broekgaarden-2022-dcorates` |
 | **Nickname** | BR22 |
 | **Student(s) assigned** | Joseph, Jayjanth, Hsin-Yu Ho |
+| **Checklist issue** | [#32](https://github.com/growl-lab/growl-catalog/issues/32) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | BBH: [Zenodo 5651073](https://zenodo.org/records/5651073); BHNS: [Zenodo 5178777](https://zenodo.org/records/5178777); BNS: [Zenodo 5189849](https://zenodo.org/records/5189849). There are also Zenodo files from Paper I, but the second data release is probably the same plus additional models (needs to be checked) |

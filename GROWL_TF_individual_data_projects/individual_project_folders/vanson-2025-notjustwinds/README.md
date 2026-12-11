@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2025-notjustwinds` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Prathmesh Shashwat |
+| **Checklist issue** | [#41](https://github.com/growl-lab/growl-catalog/issues/41) |
 | **Discord channel** for this dataset | https://discord.com/channels/1528642395602813068/1567958155982536849 |
 | **Dataset authors** (who made and published the simulation) | L. A. C. van Son |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 14508864](https://zenodo.org/records/14508864) (`simulations.tar.gz`, 7.5 GB); the paper cites an older version, 13999532 |

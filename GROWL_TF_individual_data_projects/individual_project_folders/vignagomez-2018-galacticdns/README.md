@@ -10,6 +10,7 @@ double compact objects, at one metallicity.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vignagomez-2018-galacticdns` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | |
+| **Checklist issue** | |
 | **Discord channel** for this dataset | |
 | **Dataset authors** (who made and published the simulation) | Alejandro Vigna-Gómez (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3358304](https://zenodo.org/records/3358304), [doi:10.5281/zenodo.3358304](https://doi.org/10.5281/zenodo.3358304) (2019, CC-BY 4.0). 19 text files `allDoubleCompactObjects_00.dat` to `_18.dat` (2–26 MB each) and a `README` |

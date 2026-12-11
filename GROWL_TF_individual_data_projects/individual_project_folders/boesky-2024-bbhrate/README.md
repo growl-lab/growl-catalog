@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `boesky-2024-bbhrate` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Sofia (MIT) |
+| **Checklist issue** | [#31](https://github.com/growl-lab/growl-catalog/issues/31) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [GWLandscape publication 63](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjYz/); paper 1 points to <https://gwlandscape.org.au/compas/> for the data. Zenodo record: TBD |

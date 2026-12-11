@@ -10,6 +10,7 @@ objects and the supernovae, as CSV files, at one metallicity.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `grichener-2026-dnsbimodality` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Lucas Chen |
+| **Checklist issue** | [#60](https://github.com/growl-lab/growl-catalog/issues/60) |
 | **Discord channel** for this dataset | `#ind-grichener-2026-dnsbimodality` |
 | **Dataset authors** (who made and published the simulation) | Aldana Grichener, Paul Disberg, Ryosuke Hirai, Ilya Mandel (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 21651784](https://zenodo.org/records/21651784), [doi:10.5281/zenodo.21651784](https://doi.org/10.5281/zenodo.21651784) (2026, CC-BY 4.0): `EccentricityBimodality.zip` (1.6 GB; about 5.9 GB unzipped) and `DNS_properties_updated.txt` (the observed DNSs of Table 1 in the paper) |
