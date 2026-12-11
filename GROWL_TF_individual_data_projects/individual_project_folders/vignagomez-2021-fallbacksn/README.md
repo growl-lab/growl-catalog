@@ -10,6 +10,7 @@ described in the paper, and the files are large.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vignagomez-2021-fallbacksn` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Saanika Kulkarni |
+| **Checklist issue** | [#65](https://github.com/growl-lab/growl-catalog/issues/65) |
 | **Discord channel** for this dataset | `#ind-vignagomez-2021-fallbacksn-saanika` |
 | **Dataset authors** (who made and published the simulation) | Alejandro Vigna-Gómez, David R. Aguilera-Dena, Reinhold Willcox (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 4682798](https://zenodo.org/records/4682798), [doi:10.5281/zenodo.4682798](https://doi.org/10.5281/zenodo.4682798) (2021, CC-BY 4.0). Five HDF5 files, one per metallicity, 13.6–14.0 GB each (about 69 GB in total) |
