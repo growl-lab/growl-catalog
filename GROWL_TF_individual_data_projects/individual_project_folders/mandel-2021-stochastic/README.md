@@ -9,6 +9,7 @@ Please read [Before you start](#before-you-start) first.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `mandel-2021-stochastic` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Naagaa Prachet Kadaba Pradeep |
+| **Checklist issue** | [#63](https://github.com/growl-lab/growl-catalog/issues/63) |
 | **Discord channel** for this dataset | `#ind-mandel-2021-stochastic` |
 | **Dataset authors** (who made and published the simulation) | Ilya Mandel, Bernhard Müller, Jeff Riley, Selma E. de Mink, Alejandro Vigna-Gómez, Debatri Chattopadhyay (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5154162](https://zenodo.org/records/5154162), [doi:10.5281/zenodo.5154162](https://doi.org/10.5281/zenodo.5154162) (2021, CC-BY 4.0): `COMPAS_Output_Zsolar.h5` and `COMPAS_Output_Z0.1solar.h5` (1.5 GB each). The same paper is also on [GWLandscape (publication 9)](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjk=/) |
