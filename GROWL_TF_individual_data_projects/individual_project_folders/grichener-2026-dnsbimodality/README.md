@@ -22,6 +22,8 @@ objects and the supernovae, as CSV files, at one metallicity.
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 10: `MM_USSN_kick_0` (the main model, "M&M,0"), `MM_normal`, `Fryer`, `Fryer_USSN_kick_0`, and `MM_USSN_kick_5`, `_10`, `_20`, `_30`, `_40`, `_50` |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.0142 only). Zip contents checked remotely on 2026-12-09, see caveat 1 |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start
 
 Floor looked through this record before it was assigned (2026-12-09). Please read this section,
@@ -90,10 +92,3 @@ BibTeX:
 ```bibtex
 <!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
 ```
-
-## How to work on this dataset
-
-Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
-and the templates for every file you deliver are in
-[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
-[`log_history.md`](log_history.md), and never upload data files.
