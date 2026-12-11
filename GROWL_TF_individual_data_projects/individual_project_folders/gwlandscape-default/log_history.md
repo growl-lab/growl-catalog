@@ -52,7 +52,6 @@ corrects it.
 ### 2026-12-10 (Tanush): Tasks 1 and 2 completed
 
 - completed the dataset at a glance table
-- since this dataset has no zenodo record or a paper, what should be written in the "how to cite"? 
 
 ### 2026-12-0 (Tanush): Task 3 completed
 
