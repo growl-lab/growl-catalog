@@ -27,6 +27,7 @@ or in your folder's README.*
 | [vanson-2022-weightymatter](individual_project_folders/vanson-2022-weightymatter/) | van Son et al. (2022), ApJ 931, 17, [arXiv:2110.01634](https://arxiv.org/abs/2110.01634) | Zenodo [5544170](https://zenodo.org/records/5544170) | Tanmoy Bhowmik | Step 1 |
 | [vanson-2023-sfrd](individual_project_folders/vanson-2023-sfrd/) | van Son et al. (2023), ApJ 948, 105, [arXiv:2209.03385](https://arxiv.org/abs/2209.03385) | Zenodo [7612755](https://zenodo.org/records/7612755) (the onboarding tutorial file) | Edward Vu (Mike Steele until Nov 2026) | Step 1 (started 2026-11) |
 | [vanson-2025-notjustwinds](individual_project_folders/vanson-2025-notjustwinds/) | van Son et al. (2025), ApJ 979, 209, [arXiv:2411.02484](https://arxiv.org/abs/2411.02484) | Zenodo [14508864](https://zenodo.org/records/14508864) (paper cites older version 13999532) | Prathmesh Shaswat | Step 1 |
+| [vignagomez-2018-galacticdns](individual_project_folders/vignagomez-2018-galacticdns/) | Vigna-Gómez et al. (2018), MNRAS 481, 4009, [arXiv:1805.07974](https://arxiv.org/abs/1805.07974) | Zenodo [3358304](https://zenodo.org/records/3358304) (19 small text files) | to be assigned | New (2026-12-09), to be assigned; read the caveats in the README first |
 | [willcox-2023-amloss](individual_project_folders/willcox-2023-amloss/) | Willcox et al. (2023), ApJ 958, 138, [arXiv:2308.06666](https://arxiv.org/abs/2308.06666) | Zenodo [8386385](https://zenodo.org/records/8386385) | Harry | Step 1 |
 
 ## Checks so far
@@ -54,6 +55,7 @@ number of simulated binaries for the formation efficiency has to come from the p
 | vanson-2022-weightymatter | v02.19.04 | yes, as group `Details` (Mike's Task 0; Tanmoy to confirm) | yes, as `SystemParameters` (older name) | yes, STROOPWAFEL | log-uniform | 1 (+ 3 rate groups) |
 | vanson-2023-sfrd | v02.26.03 (Zenodo; not in the file) | **no** (verified) | **yes** (verified, 1e7) | **yes**, `mixture_weight` (verified) | log-uniform, 1e-4 to 0.03 (verified) | 1 |
 | vanson-2025-notjustwinds | v03.01.02 | probably; check | ? | ? | 12 (5e6 binaries each, same seeds) | fiducial + 9 variations (check that the archive holds all) |
+| vignagomez-2018-galacticdns | legacy COMPAS | no (legacy output) | **no** (verified): only DCOs; paper gives N = 1e6 and 78,587,000 M☉ per simulation | no | **one** (Z = 0.0142, verified) | 19 (00–18) |
 | willcox-2023-amloss | v02.38.07 (verified from Run_Details) | **yes** (verified) | ? | ? | **one** (Z = 0.0142): fails the "more than 2 metallicities" rule | 19 files |
 
 ## Notes and updates
