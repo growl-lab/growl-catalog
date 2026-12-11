@@ -40,7 +40,7 @@ BibTeX:
                   T. Callister and
                   W. Farr and
                   C. Conroy},
-  title        = {Dataset 1 of 2: No peaks without valleys: The stable mass transfer channel for gravitational-wave sources in 
+  title        = {Dataset 1 of 2: No peaks without valleys: The stable mass transfer channel for gravitational-wave sources in
                   light of the neutron star-black hole mass gap.},
   month        = sep,
   year         = 2022,
@@ -60,7 +60,7 @@ BibTeX:
                   T. Callister and
                   W. Farr and
                   C. Conroy},
-  title        = {Dataset 2 of 2: No peaks without valleys: The stable mass transfer channel for gravitational-wave sources in 
+  title        = {Dataset 2 of 2: No peaks without valleys: The stable mass transfer channel for gravitational-wave sources in
                   light of the neutron star-black hole mass gap.},
   month        = sep,
   year         = 2022,

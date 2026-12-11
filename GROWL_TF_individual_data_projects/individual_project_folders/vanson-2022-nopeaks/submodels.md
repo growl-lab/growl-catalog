@@ -15,7 +15,7 @@
 The archive files are from the two Zenodo records linked above. All listed archive files were downloaded. GROWL names are proposed and await mentor confirmation.
 
 | Fiducial? | Name in the archive | GROWL submodel name | Short label (for plot legends) | What is varied, and to what value | Fiducial value | Archive file |
-|---|---|---|---|---|---|---| 
+|---|---|---|---|---|---|---|
 | yes | `faccFIXEDbeta0.5zetaHG6.0RemMassFRYER2012SNDELAYED` | `faccFIXEDbeta0_5zetaHG6_0RemMassFRYER2012SNDELAYED` | fiducial | — | (n/a) | `faccFIXEDbeta0.5zetaHG6.0RemMassFRYER2012SNDELAYED.tar.gz` (part 2) |
 | no | `faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED` | `faccFIXEDbeta0_5zetaHG4_5RemMassFRYER2012SNDELAYED` | ζ<sub>eff</sub> = 4.5 | Lower donor stability threshold; fewer binaries undergo stable mass transfer | ζ<sub>eff</sub> = 6.0 | `faccFIXEDbeta0.5zetaHG4.5RemMassFRYER2012SNDELAYED.tar.gz` (part 1) |
 | no | `faccFIXEDbeta0.5zetaHG5.5RemMassFRYER2012SNDELAYED` | `faccFIXEDbeta0_5zetaHG5_5RemMassFRYER2012SNDELAYED` | ζ<sub>eff</sub> = 5.5 | Slightly lower stability threshold; restricts stable mass transfer | ζ<sub>eff</sub> = 6.0 | `faccFIXEDbeta0.5zetaHG5.5RemMassFRYER2012SNDELAYED.tar.gz` (part 1) |
@@ -46,6 +46,6 @@ The archive files are from the two Zenodo records linked above. All listed archi
 ## Notes
 
 - **Unavailable submodel:** ζ<sub>eff</sub> = 3.5 is described in the paper (Table 2 and Figure 3), but no corresponding archive was available on Zenodo. Its proposed GROWL name is inferred from the naming convention of the other `zetaHG` variations, not from an actual archive filename.
-- **Core-mass variations:** `fcore` in the archive name is a multiplier of the stellar core mass, whereas the plot labels use the corresponding approximate core-mass fractions in the paper. 
+- **Core-mass variations:** `fcore` in the archive name is a multiplier of the stellar core mass, whereas the plot labels use the corresponding approximate core-mass fractions in the paper.
 - **Initial primary ZAMS mass range:** The referenced methods paper states 10–150 solar masses, whereas the downloaded data contain primary ZAMS masses below 10 solar masses (down to approximately 5 solar masses).
 - **Other open metadata questions:** Maximum evolution time is not stated in the notebook's sources. The inspected Dataset 1 files lack `BSE_System_Parameters` and formation/delay-time columns, preventing independent verification of the total simulated population and recomputation of merger rates for a different star formation history from these files alone.
