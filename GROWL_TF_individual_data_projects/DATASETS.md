@@ -12,6 +12,7 @@ or in your folder's README.*
 | Dataset (folder) | Paper | Data | Students | Status |
 |---|---|---|---|---|
 | [boesky-2024-bbhrate](individual_project_folders/boesky-2024-bbhrate/) | Boesky, Broekgaarden & Berger (2024), ApJ 976, 23 and 24, [arXiv:2405.01623](https://arxiv.org/abs/2405.01623), [arXiv:2405.01630](https://arxiv.org/abs/2405.01630) | [GWLandscape publication 63](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjYz/) | Sofia (MIT) | Step 1: Run_Details exported to CSV |
+| [broekgaarden-2019-stroopwafel](individual_project_folders/broekgaarden-2019-stroopwafel/) | Broekgaarden et al. (2019), MNRAS 490, 5228, [arXiv:1905.00910](https://arxiv.org/abs/1905.00910) | Zenodo [3627403](https://zenodo.org/records/3627403) (0.63 GB `.tar.gz`) | to be assigned | New (2026-12-09), to be assigned; read the caveats in the README first |
 | [broekgaarden-2022-dcorates](individual_project_folders/broekgaarden-2022-dcorates/) | Broekgaarden et al. (2022), MNRAS 516, 5737, [arXiv:2112.05763](https://arxiv.org/abs/2112.05763) | Zenodo [5651073](https://zenodo.org/records/5651073) (BBH), [5178777](https://zenodo.org/records/5178777) (BHNS), [5189849](https://zenodo.org/records/5189849) (BNS) | Joseph, Jayjanth, Hsin-Yu Ho | Step 1 |
 | [compas-2022-methods1](individual_project_folders/compas-2022-methods1/) | Team COMPAS (2022), ApJS 258, 34, [arXiv:2109.10352](https://arxiv.org/abs/2109.10352), Fig. 16 data | Zenodo [5655483](https://zenodo.org/records/5655483) | Nicholas Rodriguez | Step 1 |
 | [compas-2022-repz](individual_project_folders/compas-2022-repz/) | No results paper; cite the COMPAS methods paper (ApJS 258, 34) | Zenodo [6346444](https://zenodo.org/records/6346444) (`Z_all.zip`) | Ethan | Step 1 |
@@ -36,6 +37,7 @@ number of simulated binaries for the formation efficiency has to come from the p
 | Dataset | Code version | Run_Details in the file? | All simulated binaries in the file? | Weights? | Metallicities | Submodels |
 |---|---|---|---|---|---|---|
 | boesky-2024-bbhrate | v02.31.04 (papers) | yes, exported to `run_details.csv` | ? | yes, STROOPWAFEL (papers) | ? | 12 (2e7 binaries) |
+| broekgaarden-2019-stroopwafel | legacy COMPAS | no (legacy output) | **yes** (verified, `Traditional`: 1e6) | yes, STROOPWAFEL (separate weight files) for 6 of the 7 runs | **one** (Z = 0.001, verified) | 7 samplings of one physics model (`Traditional` + 6 STROOPWAFEL targets) |
 | broekgaarden-2022-dcorates | legacy COMPAS (pre-v02) | no (legacy output) | ? | ? | ? | 20 (A–T) per DCO type |
 | compas-2022-methods1 | v02.21.00 (tag, commit c61a6db) | yes per Zenodo; check | ? | yes, STROOPWAFEL | log-uniform, 1e-4 to 0.03 | none (1e7 binaries) |
 | compas-2022-repz | v02.27.05 (no tag, commit 6161c3e) | yes per Zenodo; a text Run_Details is overridden by a grid file | ? | no, plain Monte Carlo | log-uniform (`Z_all.zip`) | none (5e6 binaries) |
