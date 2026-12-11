@@ -11,6 +11,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `grichener-2023-coremergers` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Alexandre Franco |
+| **Checklist issue** | [#62](https://github.com/growl-lab/growl-catalog/issues/62) |
 | **Discord channel** for this dataset | `#ind-grichener-2023-coremergers` |
 | **Dataset authors** (who made and published the simulation) | Aldana Grichener |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 11237180](https://zenodo.org/records/11237180), [doi:10.5281/zenodo.11237180](https://doi.org/10.5281/zenodo.11237180) (2024, CC-BY 4.0). Full data only in `alpha_1.zip` (17.75 GB, about 115 GB unzipped) |
