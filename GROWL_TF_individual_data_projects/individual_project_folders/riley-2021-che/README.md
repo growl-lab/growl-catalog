@@ -2,6 +2,8 @@
 
 **Team:** Hamza
 
+**Checklist issue:** [#36](https://github.com/growl-lab/growl-catalog/issues/36)
+
 ## Project log (Floor)
 
 *Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*

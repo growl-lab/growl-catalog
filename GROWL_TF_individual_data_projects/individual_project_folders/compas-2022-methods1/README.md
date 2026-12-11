@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `compas-2022-methods1` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Nicholas Rodriguez |
+| **Checklist issue** | [#33](https://github.com/growl-lab/growl-catalog/issues/33) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5655483](https://zenodo.org/records/5655483) (`COMPAS_Output_wWeights.tar.gz`, 10.2 GB) |

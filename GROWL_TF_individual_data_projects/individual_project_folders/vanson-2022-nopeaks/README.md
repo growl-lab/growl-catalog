@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2022-nopeaks` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Maryam Ahsan (both parts) |
+| **Checklist issue** | [#37](https://github.com/growl-lab/growl-catalog/issues/37) |
 | **Discord channel** for this dataset | indvidual-maryam-vanson-2022-nopeaks |
 | **Dataset authors** (who made and published the simulation) | L. van Son, S. de Mink, M. Renzo, S. Justham, E. Zapartas, K. Breivik, T. Callister, W. Farr, and C. Conroy |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7080725](https://zenodo.org/records/7080725) (part 1, 13 submodels) and [Zenodo 7080164](https://zenodo.org/records/7080164) (part 2, 12 submodels incl. fiducial). |

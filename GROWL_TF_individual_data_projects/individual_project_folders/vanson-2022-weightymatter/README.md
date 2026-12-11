@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2022-weightymatter` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Tanmoy Bhowmik |
+| **Checklist issue** | [#38](https://github.com/growl-lab/growl-catalog/issues/38) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5544170](https://zenodo.org/records/5544170): `COMPAS_Output_wRates.tar.gz` (8.1 GB); the archive contains a file named `COMPAS_Output_wWeights.h5` |

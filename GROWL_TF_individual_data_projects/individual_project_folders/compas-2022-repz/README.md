@@ -7,6 +7,7 @@
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `compas-2022-repz` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | Ethan |
+| **Checklist issue** | [#34](https://github.com/growl-lab/growl-catalog/issues/34) |
 | **Discord channel** for this dataset |  |
 | **Dataset authors** (who made and published the simulation) |  |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 6346444](https://zenodo.org/records/6346444) (use `Z_all.zip`, log-uniform Z) |
