@@ -10,6 +10,7 @@ large pulsar file that GROWL does not need.
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `chattopadhyay-2021-nsbhpulsars` |
 | **Nickname** | TBD |
 | **Student(s) assigned** | |
+| **Checklist issue** | |
 | **Discord channel** for this dataset | |
 | **Dataset authors** (who made and published the simulation) | Debatri Chattopadhyay, Simon Stevenson, Jarrod Hurley, Matthew Bailes, Floor Broekgaarden (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 4659385](https://zenodo.org/records/4659385), [doi:10.5281/zenodo.4659385](https://doi.org/10.5281/zenodo.4659385) (2021, CC-BY 4.0): 10 `.tar.gz` archives, one per model, 3.8–6.5 GB each (about 46 GB in total) |
