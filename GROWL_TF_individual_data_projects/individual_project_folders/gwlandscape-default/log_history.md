@@ -48,3 +48,12 @@ corrects it.
 ### 2026-11-30 (Floor): deliverables renamed to the standard file names
 
 - Renamed `Run_Details_gwlandscape-default.csv` → `run_details.csv` (trailing spaces removed) and `metadata_table.csv` → `metadata.csv`, so that every dataset folder uses the same file names. The contents are unchanged.
+
+### 2026-12-10 (Tanush): Tasks 1 and 2 completed
+
+- completed the dataset at a glance table
+
+### 2026-12-0 (Tanush): Task 3 completed
+
+- uploaded submodels.md
+- [submodels.md](https://github.com/growl-lab/growl-catalog/blob/EccentricPhysicist-patch-1/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/submodels.md)
