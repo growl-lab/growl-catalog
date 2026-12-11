@@ -1,0 +1,45 @@
+# grichener-2026-dnsbimodality: log history
+
+The critical updates for this project, in one list, **oldest entry first**: assignments,
+deliverables uploaded, results, decisions, next steps and open questions. Everyone (students and
+mentors) writes in the same list. Informal discussion stays on Discord.
+
+## How to add an entry
+
+Add it at the **bottom**, in this format:
+
+```markdown
+### YYYY-MM-DD (Your Name): one-line summary
+
+- what you did, found, decided or changed
+- links to the files you added, e.g. [run_details.csv](run_details.csv)
+- next steps or open questions, if any
+```
+
+Don't edit or delete earlier entries; if something turns out to be wrong, add a new entry that
+corrects it.
+
+## Log
+
+
+### 2026-12-09 (Floor): dataset added, with caveats
+
+- Added Grichener, Disberg, Hirai & Mandel (2026), "On Bimodality in the Eccentricity
+  Distribution of Galactic Double Neutron Stars"
+  ([arXiv:2608.00174](https://arxiv.org/abs/2608.00174)). Data:
+  [Zenodo 21651784](https://zenodo.org/records/21651784), COMPAS v03.27.01, CC-BY 4.0.
+- Checked before assigning: the Zenodo link works; the dataset was not yet in the catalog; the
+  zip has 10 model folders, each with `BSE_Double_Compact_Objects.csv` and `BSE_Supernovae.csv`
+  (`MM_USSN_kick_0`: 51,096 DCOs).
+- **Caveats** (details in the [README](README.md#before-you-start)):
+  1. No `BSE_System_Parameters` and no initial parameters in the DCO file: N = 10⁶ per model and
+     the initial distributions come from the COMPAS command on Zenodo.
+  2. CSV, not HDF5: ask a co-lead before Task 5.
+  3. One metallicity (Z = 0.0142): fixed-metallicity dataset, no Task 9.
+
+### 2026-12-10 (Floor): dataset assigned to Lucas Chen
+
+- Assigned this dataset to Lucas Chen.
+- Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
+  After downloading the data and a first check of what is in it, check in with Floor about asking
+  Aldana Grichener for the full data files.

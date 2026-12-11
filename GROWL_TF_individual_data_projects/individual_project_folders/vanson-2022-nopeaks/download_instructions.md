@@ -45,10 +45,6 @@ I used Windows 11, Google Chrome, VS Code (with the PowerShell terminal), and Wi
 
 1. Made separate folders for the two parts of the dataset. I stored the extracted data in the following local directories:
 
-   ```text
-   <PATH>/vanSon22noPeaks_1/
-   <PATH>/vanSon22noPeaks_2/
-   ```
 
 2. Downloaded the archives. I opened the corresponding Zenodo page in Google Chrome and clicked **Download** for each `.tar.gz` archive under **Files**, which started the download.
 
@@ -116,3 +112,4 @@ I used Windows 11, Google Chrome, VS Code (with the PowerShell terminal), and Wi
 The observations about download speed are anecdotal, not verified fixes; the speed changes may have had other causes.
 
 Part 1 took approximately 20 hours in total, including retries for the problematic archive. No Part 2 downloads failed or required resuming, and there were no significant extraction issues.
+**Combined extracted data size:** approximately **104.55 GB**.
