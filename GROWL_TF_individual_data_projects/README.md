@@ -83,6 +83,21 @@ by a mentor in Task 3.
 - Everyone writes in the shared `log_history.md`, in one list, oldest first. Start each entry
   with the date and your name, e.g. `### 2026-11-20 (Joseph): uploaded run_details.csv`.
 
+### How to add an entry to `log_history.md`
+
+Add it at the **bottom** of the list, in this format:
+
+```markdown
+### YYYY-MM-DD (Your Name): one-line summary
+
+- what you did, found, decided or changed
+- links to the files you added, e.g. [run_details.csv](run_details.csv)
+- next steps or open questions, if any
+```
+
+Don't edit or delete earlier entries; if something turns out to be wrong, add a new entry that
+corrects it.
+
 ---
 
 ## The three rules

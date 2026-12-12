@@ -21,6 +21,8 @@ Please read [Before you start](#before-you-start) first.
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | One model at 2 metallicities: Z☉ = 0.014 and 0.1 Z☉ |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset. Groups checked remotely in the Z☉ file (2026-12-09), see caveat 2 |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start
 
 Floor looked through this record before it was assigned (2026-12-09). It is a small, clean
@@ -79,10 +81,3 @@ BibTeX:
 ```bibtex
 <!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
 ```
-
-## How to work on this dataset
-
-Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
-and the templates for every file you deliver are in
-[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
-[`log_history.md`](log_history.md), and never upload data files.

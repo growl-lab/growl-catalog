@@ -22,6 +22,8 @@ double compact objects, at one metallicity.
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 19 files (variations 00–18; Fiducial = 01, COMPAS α = 00). Variation 19 of the paper is variation 01 with `optimisticCEFlag` (Zenodo `README`) |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.0142 only). Only DCOs, no file of all simulated binaries: N and the star-forming mass come from the paper |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start
 
 Floor looked through this record before it was assigned (2026-12-09). Please read this section,
@@ -72,10 +74,3 @@ BibTeX:
 ```bibtex
 <!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
 ```
-
-## How to work on this dataset
-
-Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
-and the templates for every file you deliver are in
-[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
-[`log_history.md`](log_history.md), and never upload data files.
