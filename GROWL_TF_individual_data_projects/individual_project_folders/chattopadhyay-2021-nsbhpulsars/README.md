@@ -22,6 +22,8 @@ large pulsar file that GROWL does not need.
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 10 archives: Fiducial, BHK_F, BHK_Z, CE_Z, CE_R, ZM_001, ZM_02, FDT_500, FDM_20, BMF_FL (see caveat 3) |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset: Z = 0.0142, with one model each at 0.001 and 0.02 |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start
 
 Floor looked through this record before it was assigned (2026-12-09). Please read this section,
@@ -96,10 +98,3 @@ BibTeX:
 ```bibtex
 <!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
 ```
-
-## How to work on this dataset
-
-Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
-and the templates for every file you deliver are in
-[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
-[`log_history.md`](log_history.md), and never upload data files.

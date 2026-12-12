@@ -23,11 +23,14 @@
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | Full data only for α_CE = 1, at 4 metallicities (0.01, 0.1, 1 and 2 Z☉, with Z☉ = 0.0142); 10⁷ binaries each. To decide in Task 3 |
 | **Notes** (what is verified, what still needs checking) | Data are **CSV, not HDF5**. Primary masses 5–100 M☉ only. See the caveats below |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start: what you are getting into
 
 Floor looked through this record before it was assigned (2026-12-03). It is a good dataset for
 GROWL, but it is not a "standard" one. Please read this whole section, and ask on Discord if
-anything is unclear.
+anything is unclear. Before you download anything, prepare the email to the author described in
+step 0 (check in with Floor before you send it), and check your free disk space (`df -h .`).
 
 ### 0. First step: email the author (check in with Floor first, cc Floor)
 
@@ -164,20 +167,3 @@ BibTeX:
 | `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
 | `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
 | `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
-
-## Getting started
-
-1. **Read the [task force README](../../README.md)** first: the three rules, and how to submit
-   your work with a pull request.
-2. **Read the caveats above** ([Before you start](#before-you-start-what-you-are-getting-into)),
-   **prepare the email to the author** as described in step 0 (check in with Floor before you
-   send it), and check your free disk space (`df -h .`) before you download anything.
-3. **Your tasks** are in [`tasks/`](../../tasks/). Each task
-   says which file to deliver; templates for those files are in
-   [`template_dataset_folder/`](../../template_dataset_folder/).
-4. **Record critical updates in [`log_history.md`](log_history.md)**: results, deliverables you
-   uploaded, decisions, open questions. Informal discussion stays on Discord.
-5. **Never upload data** (`.h5`, `.zip`, `.csv` data files, large tables). The data stays on your
-   own machine (or the external hard drive); only notes and small text files go in this folder.
-6. **Ask questions** on Discord (your dataset channel or the shared "individual projects" channel)
-   and bring results to the hands-on sessions, even small or half-finished ones.

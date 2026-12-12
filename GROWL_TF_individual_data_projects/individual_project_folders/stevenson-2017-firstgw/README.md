@@ -22,6 +22,8 @@ catalog, with only the merging double compact objects.
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | Fiducial at Z = 0.001, 0.002 and 0.005; two variations (`alphalambda0_01`, `fLBV_10`) at Z = 0.001 and 0.002 |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset. Only merging DCOs, no file of all simulated binaries, and the number of simulated binaries is not in the paper |
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Before you start
 
 Floor looked through this record before it was assigned (2026-12-09). It is a small dataset and
@@ -84,10 +86,3 @@ BibTeX:
 ```bibtex
 <!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
 ```
-
-## How to work on this dataset
-
-Read the [task force README](../../README.md) first. Your tasks are in [`tasks/`](../../tasks/),
-and the templates for every file you deliver are in
-[`template_dataset_folder/`](../../template_dataset_folder/). Record critical updates in
-[`log_history.md`](log_history.md), and never upload data files.
