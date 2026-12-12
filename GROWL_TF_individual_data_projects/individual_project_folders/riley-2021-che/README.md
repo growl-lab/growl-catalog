@@ -4,6 +4,8 @@
 
 **Checklist issue:** [#36](https://github.com/growl-lab/growl-catalog/issues/36)
 
+Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
+
 ## Project log (Floor)
 
 *Assignments and changes to this project, kept by Floor. Students: please write in **Notes** below.*
