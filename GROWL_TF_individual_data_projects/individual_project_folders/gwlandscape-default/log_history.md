@@ -47,3 +47,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 - uploaded [column_mapping.md](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/column_mapping.md) and [data_headrers.csv](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/data_headers.csv)
 
+### 2026-12-0 (Tanush): Task 6 deliverable added
+
+- uploaded [standardiation_report.md](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/standardization_report.md)
+
