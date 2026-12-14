@@ -38,16 +38,24 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 - completed the dataset at a glance table
 
-### 2026-12-0 (Tanush): Task 3 completed
+### 2026-12-10 (Tanush): Task 3 completed
 
 - uploaded submodels.md
 - [submodels.md](https://github.com/growl-lab/growl-catalog/blob/EccentricPhysicist-patch-1/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/submodels.md)
 
-### 2026-12-0 (Tanush): Task 5 deliverables added
+### 2026-12-13 (Tanush): Task 5 deliverables added
 
 - uploaded [column_mapping.md](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/column_mapping.md) and [data_headrers.csv](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/data_headers.csv)
 
-### 2026-12-0 (Tanush): Task 6 deliverable added
+### 2026-12-14 (Tanush): Task 6 deliverable added
 
 - uploaded [standardiation_report.md](https://github.com/growl-lab/growl-catalog/blob/task-5-deliverables-for-gwlandscape-default/GROWL_TF_individual_data_projects/individual_project_folders/gwlandscape-default/standardization_report.md)
 
+Columns added:
+
+- `double_compact_objects/metallicity_zams`
+- `double_compact_objects/delay_time`
+- `double_compact_objects/n_common_envelopes`
+- `double_compact_objects/optimistic_ce`
+- `double_compact_objects/immediate_rlof_after_ce`
+- `mass_transfer/mt_episode_number`
