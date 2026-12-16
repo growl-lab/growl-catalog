@@ -30,3 +30,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 - **First task:** find a way to upload a `.csv` file (or something similar) that lists all the
   available parameter header names (groups and columns) in the data file.
+
+### 2026-11-24 (Edward): Task 1 completion
+
+- Added to [README](README.md) with updated information 
