@@ -8,11 +8,11 @@
 | **Nickname** | TBD |
 | **Student(s) assigned** | Edward Vu (since 2026-11-16); Mike Steele until November 2026 (hand-off below) |
 | **Checklist issue** | [#40](https://github.com/growl-lab/growl-catalog/issues/40) |
-| **Discord channel** for this dataset | (Need to add channel) |
+| **Discord channel** for this dataset | [individual-edward-onboarding-data](https://discord.com/channels/1528642395602813068/1564647448599859232) |
 | **Dataset authors** (who made and published the simulation) | van Son, Lieke |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7612755](https://zenodo.org/records/7612755) (`COMPAS_Output_wWeights.tar.gz`, 3.0 GB), one HDF5 file. Also the file used in onboarding Tutorials 2 and 3 |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2023), ApJ 948, 105, [doi:10.3847/1538-4357/acbf51](https://doi.org/10.3847/1538-4357/acbf51), [arXiv:2209.03385](https://arxiv.org/abs/2209.03385); simulation from van Son+22 (Fig. 1) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | N/A |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | <p>van Son et al 2022 ApJ 940 184, [10.3847/1538-4357/ac9b0a](https://doi.org/10.3847/1538-4357/ac9b0a), [arXiv:2209.13609](https://arxiv.org/abs/2209.13609); using simiulation parameters</p>  <p>Team COMPAS et al 2022 ApJS 258 34, [10.3847/1538-4365/ac416c](https://doi.org/10.3847/1538-4365/ac416c), [arXiv:2109.10352](https://arxiv.org/abs/2109.10352)|
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.26.03 (Zenodo record title 'SFRD fit v02.26.03 of COMPAS'); cannot be verified from the file (no Run_Details) |
 | **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/SFRD_fit> |
 | **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No (verified on the tutorial copy: groups `BSE_Double_Compact_Objects`, `BSE_RLOF`, `BSE_System_Parameters`, one Rates group) |
@@ -27,7 +27,7 @@ If you use this dataset, give credit to the people who made it:
 
 - **The data:** Lieke van Son. (2023). SFRD fit. https://doi.org/10.5281/zenodo.7612755
 - **The paper(s):** van Son et al. (2023), ApJ 948, 105
-- **The simulation code:** N/A
+- **The simulation code:** COMPAS Version v02.26.03, Team COMPAS et al 2022 ApJS 258 34
 
 BibTeX:
 
@@ -57,7 +57,24 @@ BibTeX:
     doi       = {10.5281/zenodo.7612755},
     url       = {https://doi.org/10.5281/zenodo.7612755}
 }
+
+@software{compas2021,
+    author = {{Team COMPAS: Riley}, Jeff and {Agrawal}, Poojan and {Barrett}, Jim W. and {Boyett}, Kristan N.~K. and {Broekgaarden}, Floor S. and {Chattopadhyay}, Debatri and {Gaebel}, Sebastian M. and {Gittins}, Fabian and {Hirai}, Ryosuke and {Howitt}, George and {Justham}, Stephen and {Khandelwal}, Lokesh and {Kummer}, Floris and {Lau}, Mike Y.~M. and {Mandel}, Ilya and {de Mink}, Selma E. and {Neijssel}, Coenraad and {Riley}, Tim and {van Son}, Lieke and {Stevenson}, Simon and {Vigna-G{\'o}mez}, Alejandro and {Vinciguerra}, Serena and {Wagg}, Tom and {Willcox}, Reinhold},
+        title = "{Rapid Stellar and Binary Population Synthesis with COMPAS}",
+      journal = {\apjs},
+     keywords = {1622, 154, 1108, 162},
+         year = 2022,
+        month = feb,
+       volume = {258},
+       number = {2},
+          eid = {34},
+        pages = {34},
+          doi = {10.3847/1538-4365/ac416c},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2022ApJS..258...34R},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
 ```
+
 ## Files in this folder
 
 | File | What it is | From task |
