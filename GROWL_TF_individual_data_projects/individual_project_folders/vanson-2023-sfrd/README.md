@@ -8,40 +8,6 @@
 | **Nickname** | TBD |
 | **Student(s) assigned** | Edward Vu (since 2026-11-16); Mike Steele until November 2026 (hand-off below) |
 | **Checklist issue** | [#40](https://github.com/growl-lab/growl-catalog/issues/40) |
-| **Discord channel** for this dataset |  |
-| **Dataset authors** (who made and published the simulation) |  |
-| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7612755](https://zenodo.org/records/7612755) (`COMPAS_Output_wWeights.tar.gz`, 3.0 GB), one HDF5 file. Also the file used in onboarding Tutorials 2 and 3 |
-| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2023), ApJ 948, 105, [doi:10.3847/1538-4357/acbf51](https://doi.org/10.3847/1538-4357/acbf51), [arXiv:2209.03385](https://arxiv.org/abs/2209.03385); simulation from van Son+22 (Fig. 1) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
-| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.26.03 (Zenodo record title 'SFRD fit v02.26.03 of COMPAS'); cannot be verified from the file (no Run_Details) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/SFRD_fit> |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No (verified on the tutorial copy: groups `BSE_Double_Compact_Objects`, `BSE_RLOF`, `BSE_System_Parameters`, one Rates group) |
-| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
-| **Notes** (what is verified, what still needs checking) | 1e7 binaries, STROOPWAFEL weights. Mike's Task 0: a **different** simulation from Zenodo 5544170 ([`vanson-2022-weightymatter`](../vanson-2022-weightymatter/)), see below. |
-
-Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
-
-## How to cite this dataset
-
-If you use this dataset, give credit to the people who made it:
-
-- **The data:**
-- **The paper(s):**
-- **The simulation code:**
-
-BibTeX:
-
-```bibtex
-```# vanson-2023-sfrd: van Son et al. (2023) stripped-down simulation (the onboarding tutorial 2/3 file)
-
-## Dataset at a glance
-
-| | |
-|---|---|
-| **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2023-sfrd` |
-| **Nickname** | TBD |
-| **Student(s) assigned** | Edward Vu (since 2026-11-16); Mike Steele until November 2026 (hand-off below) |
-| **Checklist issue** | [#40](https://github.com/growl-lab/growl-catalog/issues/40) |
 | **Discord channel** for this dataset | (Need to add channel) |
 | **Dataset authors** (who made and published the simulation) | van Son, Lieke |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 7612755](https://zenodo.org/records/7612755) (`COMPAS_Output_wWeights.tar.gz`, 3.0 GB), one HDF5 file. Also the file used in onboarding Tutorials 2 and 3 |
@@ -92,7 +58,6 @@ BibTeX:
     url       = {https://doi.org/10.5281/zenodo.7612755}
 }
 ```
-
 ## Files in this folder
 
 | File | What it is | From task |
