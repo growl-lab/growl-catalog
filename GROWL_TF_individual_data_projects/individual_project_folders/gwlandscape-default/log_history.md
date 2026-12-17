@@ -59,3 +59,8 @@ Columns added:
 - `double_compact_objects/optimistic_ce`
 - `double_compact_objects/immediate_rlof_after_ce`
 - `mass_transfer/mt_episode_number`
+What i have checked myself:
+- The 7 possible matches in the column mapping. I checked them from the [standard-log-files-default-specification](https://github.com/TeamCOMPAS/COMPAS/tree/aa3f463a19cac0fc9c750e805b856b0f93942abe/online-docs/pages/User%20guide/COMPAS%20output) files in the documentation for COMPAS on github at the commit aa3f463 (the commit that set the version string to 02.39.01).
+- I couldn't verify whether BSE_Common_Envelopes/Tau_Sync is common_envelopes/tau_sync1 as there is no mention of tau_sync1 in the documentation.
+- I found the units [here](https://github.com/TeamCOMPAS/COMPAS/blob/aa3f463a19cac0fc9c750e805b856b0f93942abe/src/constants.h).
+- Will check why CE_alpha ranges from 0 to 1.
