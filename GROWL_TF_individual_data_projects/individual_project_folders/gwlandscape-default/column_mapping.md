@@ -33,13 +33,13 @@ Files checked:
 
 These columns are probably a standard column under a new name. Tick the box if the column is the same quantity, with the same definition, and write its unit. If it is not, leave the box empty and describe the column under "Columns not in the standard list".
 
-- [✅] `BSE_System_Parameters/CE_Alpha` (values 0 to 1) is `systems/po_ce_alpha` (Value of program option --common-envelope-alpha; standard unit: none). Unit in the file: none 
-- [✅] `BSE_System_Parameters/LBV_Factor` (values 1.5 to 1.5) is `systems/po_lbv_factor` (Value of program option --luminous-blue-variable-multiplier; standard unit: none). Unit in the file: none 
-- [✅] `BSE_System_Parameters/Sigma_Kick_CCSN_BH` (values 265 to 265) is `systems/po_sigma_kick_ccsn_bh` (Value of program option --kick-magnitude-sigma-CCSN-BH; standard unit: km s^-1). Unit in the file: km s^-1
-- [✅] `BSE_System_Parameters/Sigma_Kick_CCSN_NS` (values 265 to 265) is `systems/po_sigma_kick_ccsn_ns` (Value of program option --kick-magnitude-sigma-CCSN-NS; standard unit: km s^-1). Unit in the file: km s^-1
-- [✅] `BSE_System_Parameters/Sigma_Kick_ECSN` (values 30 to 30) is `systems/po_sigma_kick_ecsn` (Value of program option --kick-magnitude-sigma-ECSN; standard unit: km s^-1). Unit in the file: km s^-1
-- [✅] `BSE_System_Parameters/Sigma_Kick_USSN` (values 30 to 30) is `systems/po_sigma_kick_ussn` (Value of program option --kick-magnitude-sigma-USSN; standard unit: km s^-1). Unit in the file: km s^-1
-- [✅] `BSE_System_Parameters/WR_Factor` (values 0.1 to 0.1) is `systems/po_wr_factor` (Value of program option --wolf-rayet-multiplier; standard unit: none). Unit in the file: none 
+- [x] `BSE_System_Parameters/CE_Alpha` (values 0 to 1) is `systems/po_ce_alpha` (Value of program option --common-envelope-alpha; standard unit: none). Unit in the file: none 
+- [x] `BSE_System_Parameters/LBV_Factor` (values 1.5 to 1.5) is `systems/po_lbv_factor` (Value of program option --luminous-blue-variable-multiplier; standard unit: none). Unit in the file: none 
+- [x] `BSE_System_Parameters/Sigma_Kick_CCSN_BH` (values 265 to 265) is `systems/po_sigma_kick_ccsn_bh` (Value of program option --kick-magnitude-sigma-CCSN-BH; standard unit: km s^-1). Unit in the file: km s^-1
+- [x] `BSE_System_Parameters/Sigma_Kick_CCSN_NS` (values 265 to 265) is `systems/po_sigma_kick_ccsn_ns` (Value of program option --kick-magnitude-sigma-CCSN-NS; standard unit: km s^-1). Unit in the file: km s^-1
+- [x] `BSE_System_Parameters/Sigma_Kick_ECSN` (values 30 to 30) is `systems/po_sigma_kick_ecsn` (Value of program option --kick-magnitude-sigma-ECSN; standard unit: km s^-1). Unit in the file: km s^-1
+- [x] `BSE_System_Parameters/Sigma_Kick_USSN` (values 30 to 30) is `systems/po_sigma_kick_ussn` (Value of program option --kick-magnitude-sigma-USSN; standard unit: km s^-1). Unit in the file: km s^-1
+- [x] `BSE_System_Parameters/WR_Factor` (values 0.1 to 0.1) is `systems/po_wr_factor` (Value of program option --wolf-rayet-multiplier; standard unit: none). Unit in the file: none 
 - [ ] `BSE_Common_Envelopes/Tau_Sync` (values 0 to 0) is `common_envelopes/tau_sync1` (Tidal synchronisation timescale for the primary star; standard unit: Myr). Unit in the file: 
 
 ## Found under the standard name or a known other name
