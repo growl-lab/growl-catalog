@@ -31,6 +31,11 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 - **First task:** find a way to upload a `.csv` file (or something similar) that lists all the
   available parameter header names (groups and columns) in the data file.
 
-### 2026-11-24 (Edward): Task 1 completion
+### 2026-12-16 (Edward): Task 1 completion
 
-- Added to [README](README.md) with updated information 
+- Added to [README](README.md) with updated information
+
+### 2026-12-18 (Edward): Task 2 completion
+
+- Uploaded [download instructions](download_instructions.md) for simulation data on [Zenodo 7612755](https://zenodo.org/records/7612755)
+- Parameter settings file/group is absent, corroborating Mike's find; no `run_details.csv` upload
