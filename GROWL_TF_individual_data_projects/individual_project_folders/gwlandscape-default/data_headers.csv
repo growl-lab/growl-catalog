@@ -1,0 +1,192 @@
+file,group,column,dtype,shape,unit_in_file,min,max,example,values,standard_group,standard_column,match
+Zuniform.h5,BSE_System_Parameters,CE_Alpha,float64,1000000,-,0,1,1,,systems,po_ce_alpha,suggested
+Zuniform.h5,BSE_System_Parameters,CH_on_MS(1),uint8,1000000,-,0,1,0,0: 998401; 1: 1599,systems,che_on_ms1,alias
+Zuniform.h5,BSE_System_Parameters,CH_on_MS(2),uint8,1000000,-,0,1,0,0: 999003; 1: 997,systems,che_on_ms2,alias
+Zuniform.h5,BSE_System_Parameters,Eccentricity@ZAMS,float64,1000000,-,0,0,0,,systems,eccentricity_zams,alias
+Zuniform.h5,BSE_System_Parameters,Equilibrated_At_Birth,uint8,1000000,-,0,1,0,0: 974324; 1: 25676,systems,equilibrated_at_birth,alias
+Zuniform.h5,BSE_System_Parameters,Error,int32,1000000,-,0,0,0,0: 1000000,systems,error,alias
+Zuniform.h5,BSE_System_Parameters,Evolution_Status,int32,1000000,-,3,14,12,3: 268553; 8: 2758; 9: 329709; 11: 48803; 12: 198320; 13: 5932; 14: 145925,systems,evolution_status,alias
+Zuniform.h5,BSE_System_Parameters,LBV_Factor,float64,1000000,-,1.5,1.5,1.5,,systems,po_lbv_factor,suggested
+Zuniform.h5,BSE_System_Parameters,Mass@ZAMS(1),float64,1000000,Msun,2.53762,149.992,5.29978,,systems,mass1_zams,alias
+Zuniform.h5,BSE_System_Parameters,Mass@ZAMS(2),float64,1000000,Msun,0.100012,147.054,2.22249,,systems,mass2_zams,alias
+Zuniform.h5,BSE_System_Parameters,Merger,uint8,1000000,-,0,1,0,0: 670291; 1: 329709,systems,merger,alias
+Zuniform.h5,BSE_System_Parameters,Merger_At_Birth,uint8,1000000,-,0,0,0,0: 1000000,systems,merger_at_birth,alias
+Zuniform.h5,BSE_System_Parameters,Metallicity@ZAMS(1),float64,1000000,-,0.000100001,0.0299997,0.000522359,,systems,metallicity_zams,alias
+Zuniform.h5,BSE_System_Parameters,Metallicity@ZAMS(2),float64,1000000,-,0.000100001,0.0299997,0.000522359,,systems,metallicity2_zams,alias
+Zuniform.h5,BSE_System_Parameters,Omega@ZAMS(1),float64,1000000,Hz,0,0,0,,systems,omega1_zams,alias
+Zuniform.h5,BSE_System_Parameters,Omega@ZAMS(2),float64,1000000,Hz,0,0,0,,systems,omega2_zams,alias
+Zuniform.h5,BSE_System_Parameters,Record_Type,uint32,1000000,-,1,1,1,1: 1000000,systems,record_type,alias
+Zuniform.h5,BSE_System_Parameters,SEED,uint64,1000000,-,1694583254,1695583253,1694583254,,systems,seed,alias
+Zuniform.h5,BSE_System_Parameters,SN_Kick_Magnitude_Random_Number(1),float64,1000000,-,1.53086e-06,0.999996,0.790589,,systems,sn_kick_magnitude_random_number1,alias
+Zuniform.h5,BSE_System_Parameters,SN_Kick_Magnitude_Random_Number(2),float64,1000000,-,4.30737e-08,0.999999,0.570552,,systems,sn_kick_magnitude_random_number2,alias
+Zuniform.h5,BSE_System_Parameters,SemiMajorAxis@ZAMS,float64,1000000,AU,0.0106683,999.957,0.0714528,,systems,semi_major_axis_zams,alias
+Zuniform.h5,BSE_System_Parameters,Sigma_Kick_CCSN_BH,float64,1000000,km s^-1,265,265,265,,systems,po_sigma_kick_ccsn_bh,suggested
+Zuniform.h5,BSE_System_Parameters,Sigma_Kick_CCSN_NS,float64,1000000,km s^-1,265,265,265,,systems,po_sigma_kick_ccsn_ns,suggested
+Zuniform.h5,BSE_System_Parameters,Sigma_Kick_ECSN,float64,1000000,km s^-1,30,30,30,,systems,po_sigma_kick_ecsn,suggested
+Zuniform.h5,BSE_System_Parameters,Sigma_Kick_USSN,float64,1000000,km s^-1,30,30,30,,systems,po_sigma_kick_ussn,suggested
+Zuniform.h5,BSE_System_Parameters,Stellar_Type(1),int32,1000000,-,1,16,11,1: 94607; 2: 43834; 3: 52; 4: 1649; 5: 16; 7: 98910; 8: 25244; 9: 14676; 10: 2; 11: 175450; 12: 107888; 13: 299501; 14: 135134; 15: 3031; 16: 6,systems,stellar_type1_final,alias
+Zuniform.h5,BSE_System_Parameters,Stellar_Type(2),int32,1000000,-,0,15,11,0: 69561; 1: 240871; 2: 26244; 3: 780; 4: 2786; 5: 377; 6: 78; 7: 21727; 8: 7463; 9: 12296; 10: 12554; 11: 329468; 12: 55910; 13: 145455; 14: 71279; 15: 3151,systems,stellar_type2_final,alias
+Zuniform.h5,BSE_System_Parameters,Stellar_Type@ZAMS(1),int32,1000000,-,1,16,1,1: 997635; 16: 2365,systems,stellar_type1_zams,alias
+Zuniform.h5,BSE_System_Parameters,Stellar_Type@ZAMS(2),int32,1000000,-,0,16,1,0: 69561; 1: 929079; 16: 1360,systems,stellar_type2_zams,alias
+Zuniform.h5,BSE_System_Parameters,Unbound,uint8,1000000,-,0,1,0,0: 655297; 1: 344703,systems,unbound,alias
+Zuniform.h5,BSE_System_Parameters,WR_Factor,float64,1000000,-,0.1,0.1,0.1,,systems,po_wr_factor,suggested
+Zuniform.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,48803,Myr,0.000159972,1.67329e+26,1.24132e+17,,double_compact_objects,coalescence_time,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,48803,-,0,0.999822,0.155059,,double_compact_objects,eccentricity_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Mass(1),float64,48803,Msun,1.16552,167.687,25.4675,,double_compact_objects,mass1_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Mass(2),float64,48803,Msun,1.1329,141.529,12.1127,,double_compact_objects,mass2_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,uint8,48803,-,0,1,0,0: 43072; 1: 5731,double_compact_objects,merges_hubble_time,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Record_Type,uint32,48803,-,1,1,1,1: 48803,double_compact_objects,record_type,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Recycled_NS(1),uint8,48803,-,0,1,0,0: 48619; 1: 184,double_compact_objects,recycled_ns1,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Recycled_NS(2),uint8,48803,-,0,0,0,0: 48803,double_compact_objects,recycled_ns2,alias
+Zuniform.h5,BSE_Double_Compact_Objects,SEED,uint64,48803,-,1694583280,1695583233,1694583280,,double_compact_objects,seed,alias
+Zuniform.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,48803,AU,0.000654565,415812,263.99,,double_compact_objects,semi_major_axis_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int32,48803,-,13,14,14,13: 1502; 14: 47301,double_compact_objects,stellar_type1_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int32,48803,-,13,14,14,13: 4328; 14: 44475,double_compact_objects,stellar_type2_dco,alias
+Zuniform.h5,BSE_Double_Compact_Objects,Time,float64,48803,Myr,3.4068,93.1829,7.20804,,double_compact_objects,dco_formation_time,alias
+Zuniform.h5,BSE_RLOF,CEE>MT,uint8,2584731,-,0,1,0,0: 2013679; 1: 571052,mass_transfer,ce_after_mt,alias
+Zuniform.h5,BSE_RLOF,Eccentricity<MT,float64,2584731,-,0,0.999971,0,,mass_transfer,eccentricity_before_mt,alias
+Zuniform.h5,BSE_RLOF,Eccentricity>MT,float64,2584731,-,0,9480.29,0,,mass_transfer,eccentricity_after_mt,alias
+Zuniform.h5,BSE_RLOF,MT_Event_Counter,uint32,2584731,-,1,20110,1,,mass_transfer,mt_event_number,alias
+Zuniform.h5,BSE_RLOF,Mass(1)<MT,float64,2584731,Msun,0.0741173,222.367,5.29872,,mass_transfer,mass1_before_mt,alias
+Zuniform.h5,BSE_RLOF,Mass(1)>MT,float64,2584731,Msun,0,230.633,0.92004,,mass_transfer,mass1_after_mt,alias
+Zuniform.h5,BSE_RLOF,Mass(2)<MT,float64,2584731,Msun,0.0684281,216.991,2.22249,,mass_transfer,mass2_before_mt,alias
+Zuniform.h5,BSE_RLOF,Mass(2)>MT,float64,2584731,Msun,0,233.913,2.52408,,mass_transfer,mass2_after_mt,alias
+Zuniform.h5,BSE_RLOF,Merger,uint8,2584731,-,0,1,0,0: 2255022; 1: 329709,mass_transfer,merger,alias
+Zuniform.h5,BSE_RLOF,RLOF(1)<MT,uint8,2584731,-,0,1,0,0: 1237488; 1: 1347243,mass_transfer,rlof1_before_mt,alias
+Zuniform.h5,BSE_RLOF,RLOF(1)>MT,uint8,2584731,-,0,1,1,0: 555990; 1: 2028741,mass_transfer,rlof1_after_mt,alias
+Zuniform.h5,BSE_RLOF,RLOF(2)<MT,uint8,2584731,-,0,1,0,0: 2138498; 1: 446233,mass_transfer,rlof2_before_mt,alias
+Zuniform.h5,BSE_RLOF,RLOF(2)>MT,uint8,2584731,-,0,1,0,0: 1869823; 1: 714908,mass_transfer,rlof2_after_mt,alias
+Zuniform.h5,BSE_RLOF,Radius(1)<MT,float64,2584731,Rsun,-0.137184,5469.55,7.27376,,mass_transfer,radius1_before_mt,alias
+Zuniform.h5,BSE_RLOF,Radius(1)>MT,float64,2584731,Rsun,-0.137184,1726.78,0.191907,,mass_transfer,radius1_after_mt,alias
+Zuniform.h5,BSE_RLOF,Radius(1)|RL<step,float64,2584731,-,-0.305308,12.3812,1.03883,,mass_transfer,radius1_rl_ratio_step_start,alias
+Zuniform.h5,BSE_RLOF,Radius(1)|RL>step,float64,2584731,-,-2.51844,46642,0.0236527,,mass_transfer,radius1_rl_ratio_step_end,alias
+Zuniform.h5,BSE_RLOF,Radius(2)<MT,float64,2584731,Rsun,-0.137169,5343.79,1.17881,,mass_transfer,radius2_before_mt,alias
+Zuniform.h5,BSE_RLOF,Radius(2)>MT,float64,2584731,Rsun,-0.137169,2512.71,1.2659,,mass_transfer,radius2_after_mt,alias
+Zuniform.h5,BSE_RLOF,Radius(2)|RL<step,float64,2584731,-,-0.0943072,1036.61,0.250055,,mass_transfer,radius2_rl_ratio_step_start,alias
+Zuniform.h5,BSE_RLOF,Radius(2)|RL>step,float64,2584731,-,-0.218626,1.18583e+09,0.0985968,,mass_transfer,radius2_rl_ratio_step_end,alias
+Zuniform.h5,BSE_RLOF,Record_Type,uint32,2584731,-,1,1,1,1: 2584731,mass_transfer,record_type,alias
+Zuniform.h5,BSE_RLOF,SEED,uint64,2584731,-,1694583254,1695583249,1694583254,,mass_transfer,seed,alias
+Zuniform.h5,BSE_RLOF,SemiMajorAxis<MT,float64,2584731,Rsun,0.0332191,3.75722e+07,15.3668,,mass_transfer,semi_major_axis_before_mt,alias
+Zuniform.h5,BSE_RLOF,SemiMajorAxis>MT,float64,2584731,Rsun,-8.75447e+06,305297,27.4261,,mass_transfer,semi_major_axis_after_mt,alias
+Zuniform.h5,BSE_RLOF,Stellar_Type(1)<MT,int32,2584731,-,1,16,2,1: 1351392; 2: 239066; 3: 29160; 4: 83569; 5: 66480; 6: 23023; 7: 78618; 8: 199347; 9: 19981; 10: 2; 11: 141731; 12: 13310; 13: 83202; 14: 134225; 16: 121625,mass_transfer,stellar_type1_before_mt,alias
+Zuniform.h5,BSE_RLOF,Stellar_Type(1)>MT,int32,2584731,-,1,16,7,1: 1351392; 2: 43836; 3: 52; 4: 177; 5: 16; 7: 382055; 8: 136965; 9: 17809; 10: 4; 11: 261553; 12: 29681; 13: 102294; 14: 137175; 15: 97; 16: 121625,mass_transfer,stellar_type1_after_mt,alias
+Zuniform.h5,BSE_RLOF,Stellar_Type(2)<MT,int32,2584731,-,0,16,1,0: 45805; 1: 2192395; 2: 60531; 3: 28925; 4: 43432; 5: 50526; 6: 14189; 7: 4840; 8: 26549; 9: 329; 11: 529; 12: 9; 13: 3783; 14: 144; 16: 112745,mass_transfer,stellar_type2_before_mt,alias
+Zuniform.h5,BSE_RLOF,Stellar_Type(2)>MT,int32,2584731,-,0,16,1,0: 45805; 1: 2192395; 2: 26444; 3: 208; 4: 7506; 5: 413; 6: 100; 7: 89170; 8: 30564; 9: 12419; 10: 12554; 11: 34505; 12: 5250; 13: 10777; 14: 1229; 15: 2647; 16: 112745,mass_transfer,stellar_type2_after_mt,alias
+Zuniform.h5,BSE_RLOF,Time<MT,float64,2584731,Myr,0,13699.6,79.4662,,mass_transfer,time_before_mt,alias
+Zuniform.h5,BSE_RLOF,Time>MT,float64,2584731,Myr,3.18205e-05,14197.7,79.4867,,mass_transfer,time_after_mt,alias
+Zuniform.h5,BSE_RLOF,Zeta_Hurley(1),float64,2584731,-,-0.321517,1.8541,-0.192518,,mass_transfer,zeta_hurley1,alias
+Zuniform.h5,BSE_RLOF,Zeta_Hurley(2),float64,2584731,-,-0.321517,1.8541,-0.192518,,mass_transfer,zeta_hurley2,alias
+Zuniform.h5,BSE_RLOF,Zeta_Hurley_He(1),float64,2584731,-,-0.321513,1.8541,0,,mass_transfer,zeta_hurley_he1,alias
+Zuniform.h5,BSE_RLOF,Zeta_Hurley_He(2),float64,2584731,-,-0.321517,1.8541,-0.192518,,mass_transfer,zeta_hurley_he2,alias
+Zuniform.h5,BSE_RLOF,Zeta_Soberman(1),float64,2584731,-,-0.333333,6.0048e+15,-0.333333,,mass_transfer,zeta_soberman1,alias
+Zuniform.h5,BSE_RLOF,Zeta_Soberman(2),float64,2584731,-,-0.333333,6.0048e+15,-0.333333,,mass_transfer,zeta_soberman2,alias
+Zuniform.h5,BSE_RLOF,Zeta_Soberman_He(1),float64,2584731,-,-0.333333,6.0048e+15,0,,mass_transfer,zeta_soberman_he1,alias
+Zuniform.h5,BSE_RLOF,Zeta_Soberman_He(2),float64,2584731,-,-0.333333,6.0048e+15,-0.333333,,mass_transfer,zeta_soberman_he2,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Fixed(1),float64,458307,erg,0,7.19427e+51,0,,common_envelopes,be_fixed1,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Fixed(2),float64,458307,erg,0,6.32459e+51,1.10769e+49,,common_envelopes,be_fixed2,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Kruckow(1),float64,458307,erg,0,5.29396e+50,0,,common_envelopes,be_kruckow1,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Kruckow(2),float64,458307,erg,0,5.25419e+50,4.19708e+47,,common_envelopes,be_kruckow2,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Loveridge(1),float64,458307,erg,0,2.64832e+294,0,,common_envelopes,be_loveridge1,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Loveridge(2),float64,458307,erg,0,1.01147e+294,2.32508e+48,,common_envelopes,be_loveridge2,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Loveridge_Winds(1),float64,458307,erg,0,3.15991e+294,0,,common_envelopes,be_loveridge_winds1,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Loveridge_Winds(2),float64,458307,erg,0,1.91574e+294,2.72835e+48,,common_envelopes,be_loveridge_winds2,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Nanjing(1),float64,458307,erg,0,1.62576e+51,0,,common_envelopes,be_nanjing1,alias
+Zuniform.h5,BSE_Common_Envelopes,BE_Nanjing(2),float64,458307,erg,0,1.3429e+51,6.07208e+47,,common_envelopes,be_nanjing2,alias
+Zuniform.h5,BSE_Common_Envelopes,Binding_Energy<CE(1),float64,458307,erg,0,1.62576e+51,0,,common_envelopes,binding_energy1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Binding_Energy<CE(2),float64,458307,erg,0,1.3429e+51,6.07208e+47,,common_envelopes,binding_energy2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,CE_Event_Counter,uint32,458307,-,1,2,1,1: 440567; 2: 17740,common_envelopes,ce_event_number,alias
+Zuniform.h5,BSE_Common_Envelopes,Double_Core_CE,uint8,458307,-,0,1,0,0: 449618; 1: 8689,common_envelopes,double_core_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Eccentricity<CE,float64,458307,-,0,0,0,,common_envelopes,eccentricity_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Eccentricity>CE,float64,458307,-,0,0,0,,common_envelopes,eccentricity_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Immediate_RLOF>CE,uint8,458307,-,0,1,0,0: 129858; 1: 328449,common_envelopes,immediate_rlof_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda@CE(1),float64,458307,-,0.00651293,109.594,1,,common_envelopes,lambda1_at_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda@CE(2),float64,458307,-,0.05,811.859,1.82424,,common_envelopes,lambda2_at_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Fixed(1),float64,458307,-,0.1,0.1,0.1,,common_envelopes,lambda_fixed1,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Fixed(2),float64,458307,-,0.1,0.1,0.1,,common_envelopes,lambda_fixed2,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Kruckow(1),float64,458307,-,0.0722821,44639.7,376.6,,common_envelopes,lambda_kruckow1,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Kruckow(2),float64,458307,-,0.08557,80.6804,2.63919,,common_envelopes,lambda_kruckow2,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Loveridge(1),float64,458307,-,0,5.41709e+305,0,,common_envelopes,lambda_loveridge1,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Loveridge(2),float64,458307,-,0,1.27751e+308,0.476409,,common_envelopes,lambda_loveridge2,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Loveridge_Winds(1),float64,458307,-,0,3.62676e+305,0,,common_envelopes,lambda_loveridge_winds1,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Loveridge_Winds(2),float64,458307,-,0,1.27799e+308,0.405993,,common_envelopes,lambda_loveridge_winds2,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Nanjing(1),float64,458307,-,0.00651293,109.594,1,,common_envelopes,lambda_nanjing1,alias
+Zuniform.h5,BSE_Common_Envelopes,Lambda_Nanjing(2),float64,458307,-,0.05,811.859,1.82424,,common_envelopes,lambda_nanjing2,alias
+Zuniform.h5,BSE_Common_Envelopes,Luminosity<CE(1),float64,458307,Lsun,0,5.68421e+06,0.000146279,,common_envelopes,luminosity1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Luminosity<CE(2),float64,458307,Lsun,0.000975401,5.45344e+06,191.262,,common_envelopes,luminosity2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,MT_History,int32,458307,-,3,6,4,3: 49680; 4: 79627; 5: 551; 6: 328449,common_envelopes,mt_history,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass(1)<CE,float64,458307,Msun,0.6525,161.092,0.74561,,common_envelopes,mass1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass(1)>CE,float64,458307,Msun,0,161.092,0.74561,,common_envelopes,mass1_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass(2)<CE,float64,458307,Msun,0.100012,142.867,2.52429,,common_envelopes,mass2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass(2)>CE,float64,458307,Msun,0,142.867,0.366825,,common_envelopes,mass2_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass_Env(1),float64,458307,Msun,0,75.3429,0,,common_envelopes,mass_env1,alias
+Zuniform.h5,BSE_Common_Envelopes,Mass_Env(2),float64,458307,Msun,0,74.8919,2.15747,,common_envelopes,mass_env2,alias
+Zuniform.h5,BSE_Common_Envelopes,Merger,uint8,458307,-,0,1,0,0: 129858; 1: 328449,common_envelopes,merger,alias
+Zuniform.h5,BSE_Common_Envelopes,Optimistic_CE,uint8,458307,-,0,1,0,0: 386986; 1: 71321,common_envelopes,optimistic_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,RLOF(1),uint8,458307,-,0,1,0,0: 148555; 1: 309752,common_envelopes,rlof1,alias
+Zuniform.h5,BSE_Common_Envelopes,RLOF(2),uint8,458307,-,0,1,1,0: 263777; 1: 194530,common_envelopes,rlof2,alias
+Zuniform.h5,BSE_Common_Envelopes,Radius(1)<CE,float64,458307,Rsun,-0.125387,4116.65,0.0109463,,common_envelopes,radius1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Radius(1)>CE,float64,458307,Rsun,-0.137184,1726.78,0.0109463,,common_envelopes,radius1_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Radius(2)<CE,float64,458307,Rsun,0.110392,3196.01,18.6588,,common_envelopes,radius2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Radius(2)>CE,float64,458307,Rsun,-0.137169,1736.7,0.0727503,,common_envelopes,radius2_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Record_Type,uint32,458307,-,1,1,1,1: 458307,common_envelopes,record_type,alias
+Zuniform.h5,BSE_Common_Envelopes,RocheLobe(1)<CE,float64,458307,Rsun,0.00209635,3908.76,10.7122,,common_envelopes,roche_lobe1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,RocheLobe(1)>CE,float64,458307,Rsun,0.00209635,1740.13,0.327052,,common_envelopes,roche_lobe1_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,RocheLobe(2)<CE,float64,458307,Rsun,0.00442149,3174.17,18.6308,,common_envelopes,roche_lobe2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,RocheLobe(2)>CE,float64,458307,Rsun,0.00134877,1289.42,0.236696,,common_envelopes,roche_lobe2_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,SEED,uint64,458307,-,1694583254,1695583249,1694583254,,common_envelopes,seed,alias
+Zuniform.h5,BSE_Common_Envelopes,SemiMajorAxis<CE,float64,458307,Rsun,0.00847589,8329.29,38.2756,,common_envelopes,semi_major_axis_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,SemiMajorAxis>CE,float64,458307,Rsun,-0,3672.63,0.740869,,common_envelopes,semi_major_axis_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Simultaneous_RLOF,uint8,458307,-,0,1,0,0: 412332; 1: 45975,common_envelopes,simultaneous_rlof,alias
+Zuniform.h5,BSE_Common_Envelopes,Stellar_Type(1),int32,458307,-,1,14,11,1: 94421; 2: 43833; 3: 52; 4: 110; 5: 16; 7: 113518; 8: 39349; 9: 14677; 10: 2; 11: 102816; 12: 18079; 13: 19042; 14: 12392,common_envelopes,stellar_type1_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Stellar_Type(1)<CE,int32,458307,-,1,14,11,1: 94421; 2: 43833; 3: 28173; 4: 72333; 5: 53417; 6: 15796; 7: 17411; 8: 5085; 9: 52; 10: 2; 11: 98257; 12: 6792; 13: 11833; 14: 10902,common_envelopes,stellar_type1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Stellar_Type(2),int32,458307,-,0,15,7,0: 35414; 1: 273441; 2: 25836; 3: 185; 4: 1129; 5: 362; 6: 78; 7: 51789; 8: 29945; 9: 12310; 10: 5773; 11: 11410; 12: 5009; 13: 2608; 14: 398; 15: 2620,common_envelopes,stellar_type2_after_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Stellar_Type(2)<CE,int32,458307,-,0,7,3,0: 35414; 1: 273441; 2: 25836; 3: 26499; 4: 34150; 5: 49431; 6: 13482; 7: 54,common_envelopes,stellar_type2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Circ,float64,458307,Myr,0,0,0,,common_envelopes,tau_circ,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Dynamical<CE(1),float64,458307,Myr,8.73296e-19,2.88201e-06,6.63159e-14,,common_envelopes,tau_dynamical1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Dynamical<CE(2),float64,458307,Myr,5.33402e-12,1.95718e-06,2.53644e-09,,common_envelopes,tau_dynamical2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Nuclear<CE(1),float64,458307,Myr,0.185586,4.04959e+15,5.09717e+07,,common_envelopes,,extra
+Zuniform.h5,BSE_Common_Envelopes,Tau_Nuclear<CE(2),float64,458307,Myr,0.250072,1.03357e+06,131.981,,common_envelopes,,extra
+Zuniform.h5,BSE_Common_Envelopes,Tau_Radial<CE(1),float64,458307,Myr,-7.35921e+11,1.45688e+14,-1,,common_envelopes,tau_radial1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Radial<CE(2),float64,458307,Myr,-8.90937e+11,8.23821e+13,3.45509e+06,,common_envelopes,tau_radial2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Sync,float64,458307,Myr,0,0,0,,common_envelopes,tau_sync1,suggested
+Zuniform.h5,BSE_Common_Envelopes,Tau_Thermal<CE(1),float64,458307,Myr,8.73296e-19,2.58941,6.63159e-14,,common_envelopes,tau_thermal1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Tau_Thermal<CE(2),float64,458307,Myr,2.34991e-06,2557.43,0.0479184,,common_envelopes,tau_thermal2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Teff<CE(1),float64,458307,K,1394.4,2.03286e+06,6073.49,,common_envelopes,teff1_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Teff<CE(2),float64,458307,K,2600.94,117716,4974.42,,common_envelopes,teff2_before_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Time,float64,458307,Myr,3.23314e-05,13015.9,451.628,,common_envelopes,time_ce,alias
+Zuniform.h5,BSE_Common_Envelopes,Zeta_Lobe,float64,458307,-,-1.08439,196.287,4.18026,,common_envelopes,zeta_lobe,alias
+Zuniform.h5,BSE_Common_Envelopes,Zeta_Star,float64,458307,-,-0.168197,60.7496,-0.103597,,common_envelopes,zeta_star,alias
+Zuniform.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,652782,km s^-1,0,2828.4,156.149,,supernovae,applied_kick_magnitude_sn,alias
+Zuniform.h5,BSE_Supernovae,ComponentSpeed(CP),float64,652782,km s^-1,0,902528,3.49981,,supernovae,component_speed_cp,alias
+Zuniform.h5,BSE_Supernovae,ComponentSpeed(SN),float64,652782,km s^-1,0,411412,155.703,,supernovae,component_speed_sn,alias
+Zuniform.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,652782,km s^-1,0,2828.4,156.149,,supernovae,drawn_kick_magnitude_sn,alias
+Zuniform.h5,BSE_Supernovae,Eccentricity,float64,652782,-,0,1.80354e+06,2930.07,,supernovae,eccentricity_after_sn,alias
+Zuniform.h5,BSE_Supernovae,Eccentricity<SN,float64,652782,-,0,496516,0,,supernovae,eccentricity_before_sn,alias
+Zuniform.h5,BSE_Supernovae,Experienced_RLOF(SN),uint8,652782,-,0,1,0,0: 507815; 1: 144967,supernovae,experienced_rlof_sn,alias
+Zuniform.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,652782,-,0,1,0,,supernovae,fallback_fraction_sn,alias
+Zuniform.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),uint8,652782,-,0,1,0,0: 445734; 1: 207048,supernovae,is_hydrogen_poor_sn,alias
+Zuniform.h5,BSE_Supernovae,Kick_Magnitude(uK),float64,652782,-,0,12759,33.7231,,supernovae,,extra
+Zuniform.h5,BSE_Supernovae,MT_Donor_Hist(SN),|S17,652782,-,,,NA,,supernovae,mt_donor_history_sn,alias
+Zuniform.h5,BSE_Supernovae,Mass(CP),float64,652782,Msun,0,233.35,2.37296,,supernovae,mass_cp,alias
+Zuniform.h5,BSE_Supernovae,Mass(SN),float64,652782,Msun,0,167.678,1.20253,,supernovae,mass_sn,alias
+Zuniform.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,652782,Msun,0,149.921,1.58464,,supernovae,co_core_mass_at_cc_sn,alias
+Zuniform.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,652782,Msun,0,149.921,2.49319,,supernovae,core_mass_at_cc_sn,alias
+Zuniform.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,652782,Msun,0,167.678,2.49319,,supernovae,he_core_mass_at_cc_sn,alias
+Zuniform.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,652782,Msun,0,167.678,7.3049,,supernovae,total_mass_at_cc_sn,alias
+Zuniform.h5,BSE_Supernovae,Orb_Velocity<SN,float64,652782,km s^-1,0.0250826,2.44299e+07,4.63032,,supernovae,orb_velocity_before_sn,alias
+Zuniform.h5,BSE_Supernovae,Record_Type,uint32,652782,-,1,1,1,1: 652782,supernovae,record_type,alias
+Zuniform.h5,BSE_Supernovae,SEED,uint64,652782,-,1694583256,1695583252,1694583256,,supernovae,seed,alias
+Zuniform.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,652782,-,4.44142e-06,6.28318,3.52656,,supernovae,sn_kick_mean_anomaly_sn,alias
+Zuniform.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,652782,-,-1.56665,1.56778,-0.623583,,supernovae,sn_kick_phi_sn,alias
+Zuniform.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,652782,-,7.62517e-05,6.28318,2.0183,,supernovae,sn_kick_theta_sn,alias
+Zuniform.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,652782,-,0,3.14158,1.92799,,supernovae,sn_orbit_inclination_angle,alias
+Zuniform.h5,BSE_Supernovae,SN_Type(SN),int32,652782,-,1,32,1,1: 550663; 2: 14483; 4: 1413; 8: 10124; 16: 14021; 32: 62078,supernovae,sn_type_sn,alias
+Zuniform.h5,BSE_Supernovae,SemiMajorAxis,float64,652782,Rsun,-1.84493e+10,1.33106e+10,-28.5767,,supernovae,semi_major_axis_after_sn,alias
+Zuniform.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,652782,Rsun,-1.36643e+08,4.59651e+07,86075.4,,supernovae,semi_major_axis_before_sn,alias
+Zuniform.h5,BSE_Supernovae,Stellar_Type(CP),int32,652782,-,0,16,1,0: 19146; 1: 386050; 2: 685; 3: 38; 4: 22491; 5: 589; 6: 52; 7: 9140; 8: 655; 9: 38; 11: 17724; 12: 41; 13: 98900; 14: 96702; 15: 478; 16: 53,supernovae,stellar_type_cp,alias
+Zuniform.h5,BSE_Supernovae,Stellar_Type(SN),int32,652782,-,13,15,13,13: 444956; 14: 206413; 15: 1413,supernovae,stellar_type_sn,alias
+Zuniform.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int32,652782,-,5,12,5,5: 383684; 8: 199195; 9: 7825; 12: 62078,supernovae,stellar_type_prev_sn,alias
+Zuniform.h5,BSE_Supernovae,Supernova_State,int32,652782,-,1,3,1,1: 435636; 2: 216210; 3: 936,supernovae,supernova_state,alias
+Zuniform.h5,BSE_Supernovae,SystemicSpeed,float64,652782,km s^-1,0,411412,53.2568,,supernovae,systemic_speed,alias
+Zuniform.h5,BSE_Supernovae,Time,float64,652782,Myr,3.38803,138.016,46.7362,,supernovae,time_sn,alias
+Zuniform.h5,BSE_Supernovae,Unbound,uint8,652782,-,0,1,1,0: 199217; 1: 453565,supernovae,unbound,alias
