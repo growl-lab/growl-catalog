@@ -39,3 +39,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 - Uploaded [download instructions](download_instructions.md) for simulation data on [Zenodo 7612755](https://zenodo.org/records/7612755)
 - Parameter settings file/group is absent, corroborating Mike's find; no `run_details.csv` upload
+
+### 2026-12-21 (Edward): Task 3 completion
+
+- Uploaded [submodels.md](submodels.md)
