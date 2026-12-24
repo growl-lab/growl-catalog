@@ -28,3 +28,15 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 - Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
   After downloading the data and a first check of what is in it, check in with Floor about asking
   Aldana Grichener for the full data files.
+
+
+### 2026-12-23 (Lucas): Task 3 — submodel documentation
+
+- Documented all ten submodels and their physical variations in
+  [submodels.md](submodels.md), using Section 3.2, Appendix A, and
+  the Zenodo description.
+- Recorded model-specific COMPAS command-line options.
+- Proposed `MM_USSN_kick_0` (M&M,0) as the fiducial model and
+  retention of the original directory names as GROWL submodel names.
+- Fiducial designation, submodel names, and short labels pending
+  mentor confirmation.
