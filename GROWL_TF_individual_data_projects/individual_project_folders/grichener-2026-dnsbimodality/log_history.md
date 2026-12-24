@@ -29,7 +29,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   After downloading the data and a first check of what is in it, check in with Floor about asking
   Aldana Grichener for the full data files.
 
-### 2026-12-22 (Lucas): Task 1 - dataset download and README update
+### 2026-12-22 (Lucas): Task 1 — dataset download and README update
 
 - Downloaded [Zenodo V2](https://zenodo.org/records/24169339)
   (`EccentricityBimodality.zip`).
@@ -48,3 +48,22 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   - Obtaining the full simulation data files and run settings.
 - **Next steps:** Check in with Floor about obtaining the full data files
   from Aldana Grichener and investigate publicly available code.
+
+### 2026-12-23 (Lucas): Task 2 — download instructions
+
+- Added [download_instructions.md](download_instructions.md), documenting
+  the Zenodo V2 download, archive checksum, extraction steps, and expected
+  directory structure.
+- Documented the supplementary observational DNS data available in V1.
+- Noted storage requirements, CSV formatting, and missing simulation outputs.
+
+### 2026-12-23 (Lucas): Task 3 — submodel documentation
+
+- Documented all ten submodels and their physical variations in
+  [submodels.md](submodels.md), using Section 3.2, Appendix A, and
+  the Zenodo description.
+- Recorded model-specific COMPAS command-line options.
+- Proposed `MM_USSN_kick_0` (M&M,0) as the fiducial model and
+  retention of the original directory names as GROWL submodel names.
+- Fiducial designation, submodel names, and short labels pending
+  mentor confirmation.
