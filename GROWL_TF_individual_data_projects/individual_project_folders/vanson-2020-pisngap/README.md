@@ -7,16 +7,16 @@ Please read [Before you start](#before-you-start) first.
 | | |
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `vanson-2020-pisngap` |
-| **Nickname** | TBD |
+| **Nickname** | pisngap |
 | **Student(s) assigned** | Gurchit Singh |
 | **Checklist issue** | [#59](https://github.com/growl-lab/growl-catalog/issues/59) |
 | **Discord channel** for this dataset | `#ind-vanson-2020-pisngap-gurchit` |
 | **Dataset authors** (who made and published the simulation) | Lieke A. C. van Son, Selma E. de Mink, Floor S. Broekgaarden, Mathieu Renzo, Stephen Justham, Eva Laplace, Javier Morán-Fraile, David D. Hendriks, Rob Farmer (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3871801](https://zenodo.org/records/3871801), [doi:10.5281/zenodo.3871801](https://doi.org/10.5281/zenodo.3871801) (2020, CC-BY 4.0): `COMPASdata_VanSonETALL2020.tar` (0.80 GB; about 2.3 GB unpacked) and `README_COMPASdata_vanSonEtall2020.txt` |
-| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) (add the DOI in Task 1) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
-| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS (version not stated in the paper or the files; check) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | please check in task 1 and add github scripts link |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) ; DOI is 10.3847/1538-4357/ab9809 and the DOI link is https://doi.org/10.48550/arXiv.2004.05187  |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | arXiv: van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187], https://arxiv.org/abs/2004.05187 (PDF link: https://arxiv.org/pdf/2004.05187) ; DOI is 10.3847/1538-4357/ab9809 and the DOI link is https://doi.org/10.48550/arXiv.2004.05187  |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS | 
+| **Publicly available code** (authors' GitHub, post-processing scripts) | The only code provided is the COMPAS code that they used (specifically used the link https://github.com/TeamCOMPAS/COMPAS/tree/dev/docs ) They don't provide scripts that show how they process the dataset. | 
 | **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details`; each model has the `pythonSubmit.py` used to run it; we can probably upload this instead ! (see steps) ; check in with floor when you reach this step |
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4: 0 Fiducial, 1 Stable accretion (folder `1SuperEdd`), 2 CE accretion, 3 Combined. Note from Floor: not sure if Combined is basically a combination of 2 &3 or a new submodel, probably the latter |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.001 only). All four files opened on 2026-12-09, see caveat 1 |
@@ -74,7 +74,7 @@ If you use this dataset, give credit to the people who made it:
 - **The paper(s):** van Son, L. A. C., de Mink, S. E., Broekgaarden, F. S., Renzo, M., Justham,
   S., Laplace, E., Morán-Fraile, J., Hendriks, D. D., & Farmer, R. (2020), ApJ 897, 100,
   [arXiv:2004.05187](https://arxiv.org/abs/2004.05187)
-- **The simulation code:**
+- **The simulation code:** NA
   <!-- the methods paper of the code -->
 
 The Zenodo `README` also asks to cite Stevenson et al. (2017), Vigna-Gómez et al. (2018),
