@@ -29,11 +29,3 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   After downloading the data and a first check of what is in it, check in with Floor about asking
   Aldana Grichener for the full data files.
 
-
-### 2026-12-23 (Lucas): Task 2 — download instructions
-
-- Added [download_instructions.md](download_instructions.md), documenting
-  the Zenodo V2 download, archive checksum, extraction steps, and expected
-  directory structure.
-- Documented the supplementary observational DNS data available in V1.
-- Noted storage requirements, CSV formatting, and missing simulation outputs.
