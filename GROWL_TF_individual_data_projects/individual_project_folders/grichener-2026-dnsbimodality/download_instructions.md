@@ -46,10 +46,7 @@
 
 5. Confirm that the extracted archive contains ten model folders,
    each containing `BSE_Double_Compact_Objects.csv` and
-   `BSE_Supernovae.csv`.
-
-6. Keep the archive and extracted data locally. Do not commit
-   data files to GitHub.
+   `BSE_Supernovae.csv`, as listed in the Zenodo model description.
 
 ## Notes
 
@@ -60,3 +57,4 @@
 | Observational data | [`DNS_properties_updated.txt`](https://zenodo.org/records/21651784/files/DNS_properties_updated.txt?download=1) is available in V1 only and contains supplementary observational DNS data. |
 | File format | CSV rather than HDF5, with three header rows specifying data types, units, and column names. |
 | Missing outputs | `BSE_System_Parameters`, `BSE_RLOF`, `BSE_Common_Envelopes`, and `Run_Details` are not included. See the [README](README.md#before-you-start) for dataset caveats. |
+| Dataset verification | Confirmed locally on 2026-12-22 that all ten extracted model directories match those listed in the Zenodo description. Each contains `BSE_Double_Compact_Objects.csv` and `BSE_Supernovae.csv`, as expected. |
