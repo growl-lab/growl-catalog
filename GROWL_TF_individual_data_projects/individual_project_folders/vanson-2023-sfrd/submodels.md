@@ -26,4 +26,3 @@ leave the column "Fiducial value" empty.
 ## Notes
 
 - The 2022b paper cited refers to van Son et al 2022, *No Peaks without Valleys: The Stable Mass Transfer Channel for Gravitational-wave Sources in Light of the Neutron Star–Black Hole Mass Gap, ApJ 940 184*
-
