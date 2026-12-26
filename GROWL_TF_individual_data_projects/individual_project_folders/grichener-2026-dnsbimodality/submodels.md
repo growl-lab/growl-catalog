@@ -17,16 +17,16 @@ All submodels are located in the archive file `EccentricityBimodality.zip`.
 
 | Fiducial? | Name in the archive | GROWL submodel name | Short label (for plot legends) | What is varied, and to what value | Fiducial value
 |---|---|---|---|---|---|
-| Yes | `MM_USSN_kick_0` | `MM_USSN_kick_0` | M&M,0 | (nothing) | (n/a) | 
+| Yes | `MM_USSN_kick_0` | `MM_USSN_kick_0` | M&M,0 | (nothing) | (n/a) |
 | No | `MM_normal` | `MM_normal` | M&M | USSN kicks follow the standard Mandel–Müller prescription | USSN kick = 0 km/s |
 | No | `Fryer` | `Fryer` | Fryer | Fryer (2012) delayed remnant-mass prescription; Maxwellian kicks with sigma = 217 km/s (CCSN), 30 km/s (ECSN), and 30 km/s (USSN) | Mandel–Müller remnant-mass and kick prescriptions; USSN kick = 0 km/s |
 | No | `Fryer_USSN_kick_0` | `Fryer_USSN_kick_0` | Fryer,0 | Fryer (2012) delayed remnant-mass prescription; Maxwellian kicks with sigma = 217 km/s (CCSN), 30 km/s (ECSN), and 0 km/s (USSN) | Mandel–Müller remnant-mass and kick prescriptions; USSN kick = 0 km/s |
 | No | `MM_USSN_kick_5` | `MM_USSN_kick_5` | M&M,5 | USSN kick = 5 km/s | 0 km/s |
-| No | `MM_USSN_kick_10` | `MM_USSN_kick_10` | M&M,10 | USSN kick = 10 km/s | 0 km/s | 
-| No | `MM_USSN_kick_20` | `MM_USSN_kick_20` | M&M,20 | USSN kick = 20 km/s | 0 km/s | 
-| No | `MM_USSN_kick_30` | `MM_USSN_kick_30` | M&M,30 | USSN kick = 30 km/s | 0 km/s | 
-| No | `MM_USSN_kick_40` | `MM_USSN_kick_40` | M&M,40 | USSN kick = 40 km/s | 0 km/s | 
-| No | `MM_USSN_kick_50` | `MM_USSN_kick_50` | M&M,50 | USSN kick = 50 km/s | 0 km/s | 
+| No | `MM_USSN_kick_10` | `MM_USSN_kick_10` | M&M,10 | USSN kick = 10 km/s | 0 km/s |
+| No | `MM_USSN_kick_20` | `MM_USSN_kick_20` | M&M,20 | USSN kick = 20 km/s | 0 km/s |
+| No | `MM_USSN_kick_30` | `MM_USSN_kick_30` | M&M,30 | USSN kick = 30 km/s | 0 km/s |
+| No | `MM_USSN_kick_40` | `MM_USSN_kick_40` | M&M,40 | USSN kick = 40 km/s | 0 km/s |
+| No | `MM_USSN_kick_50` | `MM_USSN_kick_50` | M&M,50 | USSN kick = 50 km/s | 0 km/s |
 
 Sources: [Grichener et al. (2026)](https://doi.org/10.3847/1538-4357/aebf5e),
 Section 3.2 and Appendix A (models i–iii and Figures A1–A2);
