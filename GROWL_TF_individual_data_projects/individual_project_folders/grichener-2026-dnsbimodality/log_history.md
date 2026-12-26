@@ -29,6 +29,33 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   After downloading the data and a first check of what is in it, check in with Floor about asking
   Aldana Grichener for the full data files.
 
+### 2026-12-22 (Lucas): Task 1 — dataset download and README update
+
+- Downloaded [Zenodo V2](https://zenodo.org/records/24169339)
+  (`EccentricityBimodality.zip`).
+  Verified the directory structure: 10 model folders, each containing
+  a DCO CSV file and a supernova CSV file.
+- Compared Zenodo V1 and V2: the published simulation archive MD5
+  checksums match, but V1 additionally contains `DNS_properties_updated.txt`
+  (observed DNSs of Table 1 in the paper).
+- Updated [README.md](README.md) with dataset metadata, published paper
+  references, both COMPAS methods papers, available parameter settings,
+  submodel information, and BibTeX citations.
+- Confirmed `MM_USSN_kick_0` ("M&M,0") as the main illustrative model
+  (Section III.2 of the paper).
+- **Open questions:**
+  - Availability of the authors' post-processing code.
+  - Obtaining the full simulation data files and run settings.
+- **Next steps:** Check in with Floor about obtaining the full data files
+  from Aldana Grichener and investigate publicly available code.
+
+### 2026-12-23 (Lucas): Task 2 — download instructions
+
+- Added [download_instructions.md](download_instructions.md), documenting
+  the Zenodo V2 download, archive checksum, extraction steps, and expected
+  directory structure.
+- Documented the supplementary observational DNS data available in V1.
+- Noted storage requirements, CSV formatting, and missing simulation outputs.
 
 ### 2026-12-23 (Lucas): Task 3 — submodel documentation
 

@@ -12,15 +12,15 @@ objects and the supernovae, as CSV files, at one metallicity.
 | **Student(s) assigned** | Lucas Chen |
 | **Checklist issue** | [#60](https://github.com/growl-lab/growl-catalog/issues/60) |
 | **Discord channel** for this dataset | `#ind-grichener-2026-dnsbimodality` |
-| **Dataset authors** (who made and published the simulation) | Aldana Grichener, Paul Disberg, Ryosuke Hirai, Ilya Mandel (Zenodo record) |
-| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 21651784](https://zenodo.org/records/21651784), [doi:10.5281/zenodo.21651784](https://doi.org/10.5281/zenodo.21651784) (2026, CC-BY 4.0): `EccentricityBimodality.zip` (1.6 GB; about 5.9 GB unzipped) and `DNS_properties_updated.txt` (the observed DNSs of Table 1 in the paper) |
-| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Grichener, Disberg, Hirai & Mandel (2026), [arXiv:2608.00174](https://arxiv.org/abs/2608.00174) (add the published reference in Task 1, if there is one) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
-| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v03.27.01 (Zenodo description and the paper) |
+| **Dataset authors** (who made and published the simulation) | Aldana Grichener, Paul Disberg, Ryosuke Hirai, Ilya Mandel (Zenodo record and published paper) |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo V2: 24169339](https://zenodo.org/records/24169339), [doi:10.5281/zenodo.24169339](https://doi.org/10.5281/zenodo.24169339) (2026, CC-BY 4.0). V2 downloaded: `EccentricityBimodality.zip` (1.6 GB; about 5.9 GB unzipped). V1 additionally includes `DNS_properties_updated.txt` (the observed DNSs of Table 1 in the paper). Published simulation archive MD5 checksums match between V1 and V2 (indicating identical simulation archives). |
+| **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Grichener, Disberg, Hirai & Mandel (2026), _On Bimodality in the Eccentricity Distribution of Galactic Double Neutron Stars_, ApJ, 1013, 24 ([arXiv:2608.00174](https://arxiv.org/pdf/2608.00174), revised November 10, 2026; [doi:10.3847/1538-4357/aebf5e](https://doi.org/10.3847/1538-4357/aebf5e), published December 2, 2026; [published PDF](https://iopscience.iop.org/article/10.3847/1538-4357/aebf5e/pdf)). |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | Team COMPAS: Riley et al. (2022), _Rapid Stellar and Binary Population Synthesis with COMPAS_, ApJS, 258, 34 ([arXiv:2109.10352](https://arxiv.org/pdf/2109.10352); [doi:10.3847/1538-4365/ac416c](https://doi.org/10.3847/1538-4365/ac416c)); Team COMPAS: Mandel et al. (2025), _Rapid Stellar and Binary Population Synthesis with COMPAS: Methods Paper II_, ApJS, 280, 43 ([arXiv:2506.02316](https://arxiv.org/pdf/2506.02316); [doi:10.3847/1538-4365/adf8d0](https://doi.org/10.3847/1538-4365/adf8d0)). |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v03.27.01 (from Zenodo description and the paper) |
 | **Publicly available code** (authors' GitHub, post-processing scripts) | Check: we will have to find this / check how useful this is |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details` file; we might be able to ask the author to send over the Run Details, check in with Floor when you reach this point. The Zenodo description gives the full COMPAS command for every model (see caveat 3) |
-| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 10: `MM_USSN_kick_0` (the main model, "M&M,0"), `MM_normal`, `Fryer`, `Fryer_USSN_kick_0`, and `MM_USSN_kick_5`, `_10`, `_20`, `_30`, `_40`, `_50` |
-| **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.0142 only). Zip contents checked remotely on 2026-12-09, see caveat 1 |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details` file included. The Zenodo description provides the COMPAS command-line options for each model, with other parameters set to the v03.27.01 defaults (see caveat 3). Full run settings to be requested in consultation with Floor.|
+| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 10: `MM_USSN_kick_0` (the main illustrative model, "M&M,0"; Section III.2 of the paper), `MM_normal`, `Fryer`, `Fryer_USSN_kick_0`, and `MM_USSN_kick_5`, `_10`, `_20`, `_30`, `_40`, `_50` |
+| **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.0142 only). Zip contents checked remotely on 2026-12-09 and directory structure verified locally on 2026-12-22 (see caveats 1 and 4). |
 
 Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
 
@@ -81,14 +81,86 @@ If you use this dataset, give credit to the people who made it:
 
 - **The data:** Grichener, A., Disberg, P., Hirai, R., & Mandel, I. (2026). COMPAS Population
   Synthesis Data for "On Bimodality in the Eccentricity Distribution of Galactic Double Neutron
-  Stars". Zenodo. [doi:10.5281/zenodo.21651784](https://doi.org/10.5281/zenodo.21651784)
-- **The paper(s):** Grichener, A., Disberg, P., Hirai, R., & Mandel, I. (2026),
-  [arXiv:2608.00174](https://arxiv.org/abs/2608.00174)
+  Stars". Zenodo. [doi:10.5281/zenodo.24169339](https://doi.org/10.5281/zenodo.24169339)
+- **The paper(s):** Grichener, A., Disberg, P., Hirai, R., & Mandel, I. (2026), ApJ, 1013, 24
+  ([arXiv:2608.00174](https://arxiv.org/abs/2608.00174); [doi:10.3847/1538-4357/aebf5e](https://doi.org/10.3847/1538-4357/aebf5e)).
 - **The simulation code:**
-  <!-- the methods paper of the code -->
+    - Team COMPAS: Riley et al. (2022), ApJS, 258, 34 ([arXiv:2109.10352](https://arxiv.org/abs/2109.10352); [doi:10.3847/1538-4365/ac416c](https://doi.org/10.3847/1538-4365/ac416c)).
+    - Team COMPAS: Mandel et al. (2025), ApJS, 280, 43 ([arXiv:2506.02316](https://arxiv.org/abs/2506.02316); [doi:10.3847/1538-4365/adf8d0](https://doi.org/10.3847/1538-4365/adf8d0)).
 
 BibTeX:
 
 ```bibtex
-<!-- Zenodo record: "Export" → BibTeX. Papers: NASA ADS → "Export citation" → BibTeX. -->
+@dataset{grichener_2026_24169339,
+  author       = {Grichener, Aldana and
+                  Disberg, Paul and
+                  Hirai, Ryosuke and
+                  Mandel, Ilya},
+  title        = {COMPAS Population Synthesis Data for "On
+                   Bimodality in the Eccentricity Distribution of
+                   Galactic Double Neutron Stars"
+                  },
+  month        = nov,
+  year         = 2026,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24169339},
+  url          = {https://doi.org/10.5281/zenodo.24169339},
+}
+
+@ARTICLE{2026ApJ..1013...24G,
+       author = {{Grichener}, Aldana and {Disberg}, Paul and {Hirai}, Ryosuke and {Mandel}, Ilya},
+        title = "{On Bimodality in the Eccentricity Distribution of Galactic Double Neutron Stars}",
+      journal = {\apj},
+     keywords = {Neutron stars, Gravitational waves, Core-collapse supernovae, Pulsars, Solar and Stellar Astrophysics, Astrophysics of Galaxies, High Energy Astrophysical Phenomena},
+         year = 2026,
+        month = dec,
+       volume = {1013},
+       number = {1},
+          eid = {24},
+        pages = {24},
+          doi = {10.3847/1538-4357/aebf5e},
+archivePrefix = {arXiv},
+       eprint = {2608.00174},
+ primaryClass = {astro-ph.SR},
+       adsurl = {https://scixplorer.org/abs/2026ApJ..1013...24G},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+@ARTICLE{2022ApJS..258...34R,
+       author = {{Team Compas} and {Riley}, Jeff and {Agrawal}, Poojan and {Barrett}, Jim W. and {Boyett}, Kristan N.~K. and {Broekgaarden}, Floor S. and {Chattopadhyay}, Debatri and {Gaebel}, Sebastian M. and {Gittins}, Fabian and {Hirai}, Ryosuke and et al.},
+        title = "{Rapid Stellar and Binary Population Synthesis with COMPAS}",
+      journal = {\apjs},
+     keywords = {Stellar populations, Binary stars, Neutron stars, Black holes, Astrophysics - Instrumentation and Methods for Astrophysics, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},
+         year = 2022,
+        month = feb,
+       volume = {258},
+       number = {2},
+          eid = {34},
+        pages = {34},
+          doi = {10.3847/1538-4365/ac416c},
+archivePrefix = {arXiv},
+       eprint = {2109.10352},
+ primaryClass = {astro-ph.IM},
+       adsurl = {https://scixplorer.org/abs/2022ApJS..258...34R},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+@ARTICLE{2025ApJS..280...43T,
+       author = {{Team Compas} and {Mandel}, Ilya and {Riley}, Jeff and {Boesky}, Adam and {Br{\v{c}}ek}, Adam and {Hirai}, Ryosuke and {Kapil}, Veome and {Lau}, Mike Y.~M. and {Merritt}, Jd and {Rodr{\'\i}guez-Segovia}, Nicol{\'a}s and et al.},
+        title = "{Rapid Stellar and Binary Population Synthesis with COMPAS: Methods Paper II}",
+      journal = {\apjs},
+     keywords = {Binary stars, Stellar populations, Stellar evolution, Stellar evolutionary models, Stellar remnants, Solar and Stellar Astrophysics, High Energy Astrophysical Phenomena, Instrumentation and Methods for Astrophysics},
+         year = 2025,
+        month = sep,
+       volume = {280},
+       number = {1},
+          eid = {43},
+        pages = {43},
+          doi = {10.3847/1538-4365/adf8d0},
+archivePrefix = {arXiv},
+       eprint = {2506.02316},
+ primaryClass = {astro-ph.SR},
+       adsurl = {https://scixplorer.org/abs/2025ApJS..280...43T},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
 ```
