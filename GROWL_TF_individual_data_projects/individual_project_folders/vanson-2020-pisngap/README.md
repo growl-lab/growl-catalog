@@ -15,10 +15,10 @@ Please read [Before you start](#before-you-start) first.
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 3871801](https://zenodo.org/records/3871801), [doi:10.5281/zenodo.3871801](https://doi.org/10.5281/zenodo.3871801) (2020, CC-BY 4.0): `COMPASdata_VanSonETALL2020.tar` (0.80 GB; about 2.3 GB unpacked) and `README_COMPASdata_vanSonEtall2020.txt` |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187](https://arxiv.org/abs/2004.05187) ; DOI is 10.3847/1538-4357/ab9809 and the DOI link is https://doi.org/10.48550/arXiv.2004.05187  |
 | **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | arXiv: van Son et al. (2020), ApJ 897, 100, [arXiv:2004.05187], https://arxiv.org/abs/2004.05187 (PDF link: https://arxiv.org/pdf/2004.05187) ; DOI is 10.3847/1538-4357/ab9809 and the DOI link is https://doi.org/10.48550/arXiv.2004.05187  |
-| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | The only code provided is the COMPAS code that they used (specifically used the link https://github.com/TeamCOMPAS/COMPAS/tree/dev/docs ) They don't provide scripts that show how they process the dataset. |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | No `Run_Details`; each model has the `pythonSubmit.py` used to run it; we can probably upload this instead ! (see steps) ; check in with floor when you reach this step |
-| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4: 0 Fiducial, 1 Stable accretion (folder `1SuperEdd`), 2 CE accretion, 3 Combined. Note from Floor: not sure if Combined is basically a combination of 2 &3 or a new submodel, probably the latter |
+| **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | Legacy COMPAS. The paper (§3, p. 4) names COMPAS. Neither the paper nor the released files specify a version number or commit, so an exact match cannot be verified. |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | The authors link to [COMPAS](https://github.com/TeamCOMPAS/COMPAS) and provide a `pythonSubmit.py` script for each model. The archive contains no post-processing scripts. | 
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Each model folder contains a `pythonSubmit.py` script with the simulation settings. None of the four HDF5 files contains `Run_Details` or `Details`, and the archive has no separate run-details file. [Settings check](#parameter-settings-check-task-24) |
+| **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | 4 models. Model 0 is fiducial. Model 1 allows super-Eddington accretion during stable mass transfer, model 2 allows black hole accretion during common envelope (CE) evolution, and model 3 combines both changes (paper §3.3, p. 5). |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset (Z = 0.001 only). All four files opened on 2026-12-09, see caveat 1 |
 
 Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
@@ -63,6 +63,27 @@ are in agreement with the paper (see also the `pythonSubmit.py` file).
 All four models are at Z = 0.001. This is a **fixed-metallicity dataset**: we do Tasks 1 to 8
 (at Z = 0.001), and it is not used for the cosmic merger rates (Task 9). Check with Floor before
 you start Task 8.
+
+## Parameter settings check (Task 2.4)
+
+[View the executed checks for all four models and the archive](running.ipynb).
+
+All four HDF5 files contain only the groups `systems`, `doubleCompactObjects` and
+`commonEnvelopes`. There is no run record to export, so [run_details.csv](run_details.csv)
+contains only the `option,value` header.
+
+The authors' data README identifies `pythonSubmit.py` as the source for initial conditions.
+The four scripts differ only in the two settings below (lines 110 and 87, respectively).
+These changes agree with the model descriptions in §3.3 of the paper.
+
+| Archive folder | `eddington_accretion_factor` | `common_envelope_mass_accretion_prescriptionBH` |
+|---|---|---|
+| `0Fiducial` | `1` | `ZERO` |
+| `1SuperEdd` | `1E100` | `ZERO` |
+| `2CEaccretion` | `1` | `CHEVALIER+1993` |
+| `3CombinedModel` | `1E100` | `CHEVALIER+1993` |
+
+Open question for Floor — should we include the four original scripts with the submission?
 
 ## How to cite this dataset
 
