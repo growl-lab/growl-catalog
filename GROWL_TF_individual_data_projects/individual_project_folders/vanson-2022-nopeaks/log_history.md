@@ -114,9 +114,19 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 ### 2026-12-07 (Maryam): filled task_4 deliverable, pending approval
 
-- Filled in `paper_summary.md`.
+- Filled in [paper_summary.md](./paper_summary.md).
 - Shared reproducible figures table in the Discord channel for verification by the co-leads.
 
 ### 2026-12-07 (Maryam): opened PR for submitting task_1 - task_3 deliverables
+
 - Pushed the latest changes, including the updated `log_history.md`, and opened a pull request.
-- Awaiting co-lead confirmation of the reproducible-figures table in `paper_summary.md` before pushing Task 4.
+- Awaiting co-lead confirmation of the reproducible-figures table in [paper_summary.md](./paper_summary.md) before pushing Task 4.
+
+### 2026-12-09 (Maryam): created task_5 deliverables, pending approval
+
+- created [column_mapping.md](./column_mapping.md) and [data_headers.csv](./data_headers.csv)
+- shared the files in discord channel with observations for verification from co-lead(s)
+
+### 2026-12-28 (Maryam): opened PR for submitting task_4 deliverables
+
+- Pushed [paper_summary.md](./paper_summary.md) changes, including the updated `log_history.md`, and opened a pull request.
