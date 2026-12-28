@@ -25,3 +25,14 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 - Assigned this dataset to Naagaa Prachet Kadaba Pradeep.
 - Next step: read the [caveats in the README](README.md#before-you-start) and start with Task 1.
+
+### 2026-12-22 (Prachet): Task 1 Completed
+
+- Filled the missing Methods Paper and Simulation Code in "Dataset at a Glance" 
+- There is a related paper by the author cited in the primary paper that looks like a methods paper (not confirmed)
+- There is no publicly available GitHub or code by the author
+
+### 2026-12-25 (Prachet): Task 2 Completed
+
+- Finished download_instructions.md with a completed download "recipe"
+- There is no parameter settings file, and I have deleted the run_details.csv from my files
