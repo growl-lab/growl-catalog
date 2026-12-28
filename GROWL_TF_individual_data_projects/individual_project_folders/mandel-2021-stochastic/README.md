@@ -7,17 +7,17 @@ Please read [Before you start](#before-you-start) first.
 | | |
 |---|---|
 | **Dataset name** (= folder name, `<first author>-<yyyy>-<tag>`) | `mandel-2021-stochastic` |
-| **Nickname** | TBD |
+| **Nickname** | Stochastic |
 | **Student(s) assigned** | Naagaa Prachet Kadaba Pradeep |
 | **Checklist issue** | [#63](https://github.com/growl-lab/growl-catalog/issues/63) |
 | **Discord channel** for this dataset | `#ind-mandel-2021-stochastic` |
 | **Dataset authors** (who made and published the simulation) | Ilya Mandel, Bernhard Müller, Jeff Riley, Selma E. de Mink, Alejandro Vigna-Gómez, Debatri Chattopadhyay (Zenodo record) |
 | **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5154162](https://zenodo.org/records/5154162), [doi:10.5281/zenodo.5154162](https://doi.org/10.5281/zenodo.5154162) (2021, CC-BY 4.0): `COMPAS_Output_Zsolar.h5` and `COMPAS_Output_Z0.1solar.h5` (1.5 GB each). The same paper is also on [GWLandscape (publication 9)](https://gwlandscape.org.au/publication/Q29tcGFzUHVibGljYXRpb25Ob2RlOjk=/) |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | Mandel et al. (2021), MNRAS 500, 1380, [arXiv:2007.03890](https://arxiv.org/abs/2007.03890) ([ADS](https://ui.adsabs.harvard.edu/abs/2021MNRAS.500.1380M)) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | Mandel & Muller (2020), [arXiv:2006.08360](https://arxiv.org/pdf/2006.08360) [ (DOI ) ](https://doi.org/10.1093/mnras/staa3043) |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.15.11 (from the paper's acknowledgements) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Not in the file (checked 2026-12-09; v02.15.11 is older than v02.19.00); the settings are in the paper |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | None found |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Not in the file (re-checked 2026-12-25; v02.15.11 is older than v02.19.00); the settings are in the paper |
 | **Submodels** (how many; which is the fiducial model, if any; details in [`submodels.md`](submodels.md)) | One model at 2 metallicities: Z☉ = 0.014 and 0.1 Z☉ |
 | **Notes** (what is verified, what still needs checking) | Fixed-metallicity dataset. Groups checked remotely in the Z☉ file (2026-12-09), see caveat 2 |
 
@@ -73,7 +73,7 @@ If you use this dataset, give credit to the people who made it:
   [doi:10.5281/zenodo.5154162](https://doi.org/10.5281/zenodo.5154162)
 - **The paper(s):** Mandel, I., Müller, B., Riley, J., de Mink, S. E., Vigna-Gómez, A., &
   Chattopadhyay, D. (2021), MNRAS 500, 1380, [arXiv:2007.03890](https://arxiv.org/abs/2007.03890)
-- **The simulation code:**
+- **The simulation code:** None publicly found
   <!-- the methods paper of the code -->
 
 BibTeX:
