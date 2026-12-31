@@ -1,0 +1,541 @@
+file,group,column,dtype,shape,unit_in_file,min,max,example,values,standard_group,standard_column,match
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,2995,Myr,0.594119,2.43342e+22,6.17693e+07,,double_compact_objects,coalescence_time,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,2995,-,4.62998e-05,0.999776,0.664768,,double_compact_objects,eccentricity_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,2995,Msun,1.26,29.9361,5.30881,,double_compact_objects,mass1_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,2995,Msun,1.26,46.7758,1.27758,,double_compact_objects,mass2_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,2995,-,False,True,False,False: 1790; True: 1205,double_compact_objects,merges_hubble_time,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,2995,-,1,1,1,1: 2995,double_compact_objects,record_type,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,2995,-,False,True,False,False: 2484; True: 511,double_compact_objects,recycled_ns1,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,2995,-,False,True,False,False: 2994; True: 1,double_compact_objects,recycled_ns2,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,2995,-,1744598843,1745598420,1744598843,,double_compact_objects,seed,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,2995,AU,0.00306993,32742.5,0.50645,,double_compact_objects,semi_major_axis_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,2995,-,13,14,14,13: 569; 14: 2426,double_compact_objects,stellar_type1_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,2995,-,13,14,13,13: 1653; 14: 1342,double_compact_objects,stellar_type2_dco,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,2995,Myr,4.44507,68.3806,20.438,,double_compact_objects,dco_formation_time,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,659492,km s^-1,0,1275.12,4.3111,,supernovae,applied_kick_magnitude_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,659492,km s^-1,0.000956191,1275.31,2.8996,,supernovae,component_speed_cp,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,659492,km s^-1,0.000956191,1275.31,2.8996,,supernovae,component_speed_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,659492,km s^-1,0,1275.12,4.3111,,supernovae,drawn_kick_magnitude_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,659492,-,4.62998e-05,9.31637e+06,0.147692,,supernovae,eccentricity_after_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,659492,-,0,160276,0,,supernovae,eccentricity_before_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,659492,-,False,True,True,False: 493559; True: 165933,supernovae,experienced_rlof_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,659492,-,0,1,0,,supernovae,fallback_fraction_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,659492,-,False,True,True,False: 432385; True: 227107,supernovae,is_hydrogen_poor_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,659492,-,,,2,,supernovae,mt_donor_history_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,659492,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,659492,Msun,0,46.7758,1.26,,supernovae,mass_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,659492,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,659492,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,659492,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,659492,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,659492,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,659492,-,-0.999994,0.999999,0.0796725,,supernovae,orbital_am_vector_x_after_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,659492,-,-1,0.999998,-0.0447892,,supernovae,orbital_am_vector_y_after_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,659492,-,-1,1,0.995814,,supernovae,orbital_am_vector_z_after_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,659492,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,659492,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,659492,-,1,1,1,1: 659492,supernovae,record_type,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,659492,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,659492,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,659492,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,659492,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,659492,-,0,3.14157,0.0915268,,supernovae,sn_orbit_inclination_angle,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,659492,-,1,64,2,1: 622056; 2: 18794; 16: 16662; 32: 951; 64: 1029,supernovae,sn_type_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,659492,Rsun,-7.54201e+07,2.17446e+08,1090.32,,supernovae,semi_major_axis_after_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,659492,Rsun,-7.54201e+07,2.23759e+08,930.322,,supernovae,semi_major_axis_before_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,659492,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 108306; 14: 103832,supernovae,stellar_type_cp,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,659492,-,13,15,13,13: 449879; 14: 208584; 15: 1029,supernovae,stellar_type_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,659492,-,5,12,9,5: 410154; 6: 22231; 8: 212615; 9: 12512; 11: 1029; 12: 951,supernovae,stellar_type_prev_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,659492,-,1,3,1,1: 430611; 2: 228844; 3: 37,supernovae,supernova_state,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,659492,km s^-1,0.000956191,574.849,2.8996,,supernovae,systemic_speed,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,659492,km s^-1,-496.814,549.294,2.52537,,supernovae,systemic_velocity_x,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,659492,km s^-1,-548.247,468.563,-1.2923,,supernovae,systemic_velocity_y,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,659492,km s^-1,-499.493,501.903,0.600095,,supernovae,systemic_velocity_z,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,659492,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+Fryer_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,659492,-,False,True,False,False: 56415; True: 603077,supernovae,unbound,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,2990,Myr,0.594119,2.43342e+22,6.17693e+07,,double_compact_objects,coalescence_time,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,2990,-,4.62998e-05,0.999776,0.664768,,double_compact_objects,eccentricity_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,2990,Msun,1.26,29.9361,5.30881,,double_compact_objects,mass1_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,2990,Msun,1.26,46.7758,1.27758,,double_compact_objects,mass2_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,2990,-,False,True,False,False: 1790; True: 1200,double_compact_objects,merges_hubble_time,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,2990,-,1,1,1,1: 2990,double_compact_objects,record_type,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,2990,-,False,True,False,False: 2483; True: 507,double_compact_objects,recycled_ns1,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,2990,-,False,True,False,False: 2989; True: 1,double_compact_objects,recycled_ns2,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,2990,-,1744598843,1745598420,1744598843,,double_compact_objects,seed,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,2990,AU,0.00280483,32742.5,0.50645,,double_compact_objects,semi_major_axis_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,2990,-,13,14,14,13: 565; 14: 2425,double_compact_objects,stellar_type1_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,2990,-,13,14,13,13: 1648; 14: 1342,double_compact_objects,stellar_type2_dco,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,2990,Myr,4.44507,68.3806,20.438,,double_compact_objects,dco_formation_time,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,659496,km s^-1,0,1275.12,4.3111,,supernovae,applied_kick_magnitude_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,659496,km s^-1,0.000956191,1275.31,2.8996,,supernovae,component_speed_cp,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,659496,km s^-1,0.000956191,1275.31,2.8996,,supernovae,component_speed_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,659496,km s^-1,0,1275.12,4.3111,,supernovae,drawn_kick_magnitude_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,659496,-,4.62998e-05,9.31637e+06,0.147692,,supernovae,eccentricity_after_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,659496,-,0,160276,0,,supernovae,eccentricity_before_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,659496,-,False,True,True,False: 493563; True: 165933,supernovae,experienced_rlof_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,659496,-,0,1,0,,supernovae,fallback_fraction_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,659496,-,False,True,True,False: 432389; True: 227107,supernovae,is_hydrogen_poor_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,659496,-,,,2,,supernovae,mt_donor_history_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,659496,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,659496,Msun,0,46.7758,1.26,,supernovae,mass_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,659496,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,659496,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,659496,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,659496,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,659496,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,659496,-,-0.999994,0.999999,0.0796725,,supernovae,orbital_am_vector_x_after_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,659496,-,-1,0.999998,-0.0447892,,supernovae,orbital_am_vector_y_after_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,659496,-,-1,1,0.995814,,supernovae,orbital_am_vector_z_after_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,659496,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,659496,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,659496,-,1,1,1,1: 659496,supernovae,record_type,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,659496,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,659496,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,659496,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,659496,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,659496,-,0,3.14157,0.0915268,,supernovae,sn_orbit_inclination_angle,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,659496,-,1,64,2,1: 622060; 2: 18795; 16: 16661; 32: 951; 64: 1029,supernovae,sn_type_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,659496,Rsun,-7.54201e+07,2.17446e+08,1090.32,,supernovae,semi_major_axis_after_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,659496,Rsun,-7.54201e+07,2.23759e+08,930.322,,supernovae,semi_major_axis_before_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,659496,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 108310; 14: 103832,supernovae,stellar_type_cp,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,659496,-,13,15,13,13: 449883; 14: 208584; 15: 1029,supernovae,stellar_type_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,659496,-,5,12,9,5: 410158; 6: 22231; 8: 212614; 9: 12513; 11: 1029; 12: 951,supernovae,stellar_type_prev_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,659496,-,1,3,1,1: 430612; 2: 228847; 3: 37,supernovae,supernova_state,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,659496,km s^-1,0.000956191,574.849,2.8996,,supernovae,systemic_speed,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,659496,km s^-1,-496.814,549.294,2.52537,,supernovae,systemic_velocity_x,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,659496,km s^-1,-548.247,512.718,-1.2923,,supernovae,systemic_velocity_y,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,659496,km s^-1,-499.493,501.903,0.600095,,supernovae,systemic_velocity_z,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,659496,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+Fryer/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,659496,-,False,True,False,False: 56233; True: 603263,supernovae,unbound,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,49147,Myr,2.19403e-05,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,49147,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,49147,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,49147,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,49147,-,False,True,False,False: 44964; True: 4183,double_compact_objects,merges_hubble_time,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,49147,-,1,1,1,1: 49147,double_compact_objects,record_type,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,49147,-,False,True,False,False: 48872; True: 275,double_compact_objects,recycled_ns1,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,49147,-,False,True,False,False: 49146; True: 1,double_compact_objects,recycled_ns2,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,49147,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,49147,AU,0.000282696,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,49147,-,13,14,14,13: 428; 14: 48719,double_compact_objects,stellar_type1_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,49147,-,13,14,14,13: 3363; 14: 45784,double_compact_objects,stellar_type2_dco,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,49147,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,657229,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,657229,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,657229,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,657229,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,657229,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,657229,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,657229,-,False,True,True,False: 474434; True: 182795,supernovae,experienced_rlof_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,657229,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,657229,-,False,True,True,False: 417804; True: 239425,supernovae,is_hydrogen_poor_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,657229,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,657229,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,657229,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,657229,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,657229,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,657229,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,657229,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,657229,km s^-1,0,7391.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,657229,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,657229,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,657229,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,657229,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,657229,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,657229,-,1,1,1,1: 657229,supernovae,record_type,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,657229,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,657229,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,657229,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,657229,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,657229,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,657229,-,1,64,2,1: 614943; 2: 19831; 16: 20476; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,657229,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,657229,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,657229,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 103336; 14: 106539,supernovae,stellar_type_cp,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,657229,-,13,15,13,13: 432087; 14: 224113; 15: 1029,supernovae,stellar_type_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,657229,-,5,12,9,5: 395649; 6: 22155; 8: 224250; 9: 13196; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,657229,-,1,3,1,1: 430635; 2: 226557; 3: 37,supernovae,supernova_state,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,657229,km s^-1,0,1620.64,2.96169,,supernovae,systemic_speed,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,657229,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,657229,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,657229,km s^-1,-1227.54,1011.92,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,657229,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_normal/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,657229,-,False,True,False,False: 189648; True: 467581,supernovae,unbound,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51096,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51096,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51096,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51096,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51096,-,False,True,False,False: 45604; True: 5492,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51096,-,1,1,1,1: 51096,double_compact_objects,record_type,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51096,-,False,True,False,False: 50648; True: 448,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51096,-,False,True,False,False: 51095; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51096,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51096,AU,0.00101148,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51096,-,13,14,14,13: 621; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51096,-,13,14,14,13: 5288; 14: 45808,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51096,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656809,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656809,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656809,-,False,True,True,False: 474030; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656809,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656809,-,False,True,True,False: 417404; True: 239405,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656809,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656809,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656809,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656809,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656809,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656809,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656809,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656809,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656809,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656809,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656809,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656809,-,1,1,1,1: 656809,supernovae,record_type,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656809,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656809,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656809,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656809,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656809,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656809,-,1,64,2,1: 614531; 2: 19807; 16: 20492; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656809,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656809,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656809,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102916; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656809,-,13,15,13,13: 431684; 14: 224096; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656809,-,5,12,9,5: 395291; 6: 22113; 8: 224261; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656809,-,1,3,1,1: 430604; 2: 226168; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656809,km s^-1,0,1584.06,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656809,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656809,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656809,km s^-1,-1227.54,1011.92,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656809,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_0/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656809,-,False,True,False,False: 198821; True: 457988,supernovae,unbound,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51091,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51091,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51091,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51091,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51091,-,False,True,False,False: 45606; True: 5485,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51091,-,1,1,1,1: 51091,double_compact_objects,record_type,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51091,-,False,True,False,False: 50644; True: 447,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51091,-,False,True,False,False: 51090; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51091,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51091,AU,0.00101593,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51091,-,13,14,14,13: 616; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51091,-,13,14,14,13: 5292; 14: 45799,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51091,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656809,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656809,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656809,-,False,True,True,False: 474030; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656809,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656809,-,False,True,True,False: 417404; True: 239405,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656809,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656809,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656809,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656809,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656809,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656809,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656809,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656809,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656809,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656809,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656809,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656809,-,1,1,1,1: 656809,supernovae,record_type,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656809,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656809,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656809,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656809,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656809,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656809,-,1,64,2,1: 614531; 2: 19807; 16: 20492; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656809,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656809,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656809,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102916; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656809,-,13,15,13,13: 431692; 14: 224088; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656809,-,5,12,9,5: 395291; 6: 22113; 8: 224261; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656809,-,1,3,1,1: 430604; 2: 226168; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656809,km s^-1,0,1645.47,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656809,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656809,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656809,km s^-1,-1227.54,1334.94,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656809,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_10/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656809,-,False,True,False,False: 198816; True: 457993,supernovae,unbound,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51091,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51091,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51091,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51091,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51091,-,False,True,False,False: 45612; True: 5479,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51091,-,1,1,1,1: 51091,double_compact_objects,record_type,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51091,-,False,True,False,False: 50644; True: 447,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51091,-,False,True,False,False: 51090; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51091,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51091,AU,0.00102048,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51091,-,13,14,14,13: 616; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51091,-,13,14,14,13: 5292; 14: 45799,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51091,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656809,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656809,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656809,-,False,True,True,False: 474030; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656809,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656809,-,False,True,True,False: 417404; True: 239405,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656809,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656809,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656809,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656809,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656809,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656809,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656809,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656809,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656809,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656809,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656809,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656809,-,1,1,1,1: 656809,supernovae,record_type,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656809,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656809,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656809,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656809,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656809,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656809,-,1,64,2,1: 614531; 2: 19807; 16: 20492; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656809,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656809,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656809,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102916; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656809,-,13,15,13,13: 431692; 14: 224088; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656809,-,5,12,9,5: 395291; 6: 22113; 8: 224261; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656809,-,1,3,1,1: 430604; 2: 226168; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656809,km s^-1,0,1646.3,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656809,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656809,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656809,km s^-1,-1227.54,1337.51,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656809,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_20/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656809,-,False,True,False,False: 198816; True: 457993,supernovae,unbound,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51089,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51089,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51089,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51089,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51089,-,False,True,False,False: 45616; True: 5473,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51089,-,1,1,1,1: 51089,double_compact_objects,record_type,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51089,-,False,True,False,False: 50643; True: 446,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51089,-,False,True,False,False: 51088; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51089,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51089,AU,0.00102512,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51089,-,13,14,14,13: 614; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51089,-,13,14,14,13: 5289; 14: 45800,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51089,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656808,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656808,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656808,-,False,True,True,False: 474029; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656808,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656808,-,False,True,True,False: 417404; True: 239404,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656808,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656808,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656808,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656808,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656808,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656808,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656808,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656808,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656808,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656808,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656808,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656808,-,1,1,1,1: 656808,supernovae,record_type,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656808,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656808,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656808,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656808,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656808,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656808,-,1,64,2,1: 614531; 2: 19807; 16: 20491; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656808,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656808,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656808,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102915; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656808,-,13,15,13,13: 431690; 14: 224089; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656808,-,5,12,9,5: 395291; 6: 22113; 8: 224260; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656808,-,1,3,1,1: 430604; 2: 226167; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656808,km s^-1,0,1647.1,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656808,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656808,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656808,km s^-1,-1227.54,1340.12,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656808,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_30/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656808,-,False,True,False,False: 198814; True: 457994,supernovae,unbound,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51087,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51087,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51087,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51087,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51087,-,False,True,False,False: 45631; True: 5456,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51087,-,1,1,1,1: 51087,double_compact_objects,record_type,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51087,-,False,True,False,False: 50643; True: 444,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51087,-,False,True,False,False: 51086; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51087,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51087,AU,0.00102987,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51087,-,13,14,14,13: 612; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51087,-,13,14,14,13: 5287; 14: 45800,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51087,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656808,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656808,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656808,-,False,True,True,False: 474029; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656808,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656808,-,False,True,True,False: 417404; True: 239404,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656808,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656808,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656808,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656808,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656808,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656808,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656808,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656808,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656808,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656808,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656808,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656808,-,1,1,1,1: 656808,supernovae,record_type,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656808,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656808,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656808,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656808,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656808,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656808,-,1,64,2,1: 614531; 2: 19807; 16: 20491; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656808,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656808,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656808,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102915; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656808,-,13,15,13,13: 431690; 14: 224089; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656808,-,5,12,9,5: 395291; 6: 22113; 8: 224260; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656808,-,1,3,1,1: 430604; 2: 226167; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656808,km s^-1,0,1647.88,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656808,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656808,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656808,km s^-1,-1227.54,1342.77,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656808,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_40/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656808,-,False,True,False,False: 198812; True: 457996,supernovae,unbound,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51091,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51091,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51091,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51091,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51091,-,False,True,False,False: 45601; True: 5490,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51091,-,1,1,1,1: 51091,double_compact_objects,record_type,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51091,-,False,True,False,False: 50644; True: 447,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51091,-,False,True,False,False: 51090; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51091,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51091,AU,0.00101369,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51091,-,13,14,14,13: 616; 14: 50475,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51091,-,13,14,14,13: 5292; 14: 45799,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51091,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656809,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656809,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656809,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656809,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656809,-,False,True,True,False: 474030; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656809,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656809,-,False,True,True,False: 417404; True: 239405,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656809,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656809,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656809,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656809,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656809,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656809,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656809,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656809,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656809,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656809,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656809,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656809,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656809,-,1,1,1,1: 656809,supernovae,record_type,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656809,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656809,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656809,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656809,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656809,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656809,-,1,64,2,1: 614531; 2: 19807; 16: 20492; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656809,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656809,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656809,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102916; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656809,-,13,15,13,13: 431692; 14: 224088; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656809,-,5,12,9,5: 395291; 6: 22113; 8: 224261; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656809,-,1,3,1,1: 430604; 2: 226168; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656809,km s^-1,0,1645.05,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656809,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656809,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656809,km s^-1,-1227.54,1333.68,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656809,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_5/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656809,-,False,True,False,False: 198816; True: 457993,supernovae,unbound,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Coalescence_Time,float64,51084,Myr,0.00256727,3.53691e+25,1.9618e+18,,double_compact_objects,coalescence_time,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Eccentricity@DCO,float64,51084,-,0,0.999811,0.595476,,double_compact_objects,eccentricity_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(1),float64,51084,Msun,1.15682,16.4935,15.0856,,double_compact_objects,mass1_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Mass(2),float64,51084,Msun,1.13393,16.0782,9.54483,,double_compact_objects,mass2_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Merges_Hubble_Time,bool,51084,-,False,True,False,False: 45658; True: 5426,double_compact_objects,merges_hubble_time,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Record_Type,int64,51084,-,1,1,1,1: 51084,double_compact_objects,record_type,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(1),bool,51084,-,False,True,False,False: 50641; True: 443,double_compact_objects,recycled_ns1,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Recycled_NS(2),bool,51084,-,False,True,False,False: 51083; True: 1,double_compact_objects,recycled_ns2,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SEED,int64,51084,-,1744598636,1745598619,1744598636,,double_compact_objects,seed,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,SemiMajorAxis@DCO,float64,51084,AU,0.00103471,1.74334e+06,562.398,,double_compact_objects,semi_major_axis_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(1),int64,51084,-,13,14,14,13: 611; 14: 50473,double_compact_objects,stellar_type1_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Stellar_Type(2),int64,51084,-,13,14,14,13: 5284; 14: 45800,double_compact_objects,stellar_type2_dco,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Double_Compact_Objects,Time,float64,51084,Myr,4.05139,62.1262,7.77541,,double_compact_objects,dco_formation_time,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Applied_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,applied_kick_magnitude_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(CP),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_cp,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,ComponentSpeed(SN),float64,656808,km s^-1,0,4285.78,2.96169,,supernovae,component_speed_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Drawn_Kick_Magnitude(SN),float64,656808,km s^-1,0,4301.53,0.618192,,supernovae,drawn_kick_magnitude_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity,float64,656808,-,0,5.5015e+06,0.0937621,,supernovae,eccentricity_after_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Eccentricity<SN,float64,656808,-,0,1.0198e+06,0,,supernovae,eccentricity_before_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Experienced_RLOF(SN),bool,656808,-,False,True,True,False: 474029; True: 182779,supernovae,experienced_rlof_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Fallback_Fraction(SN),float64,656808,-,0,0,0,,supernovae,fallback_fraction_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Is_Hydrogen_Poor(SN),bool,656808,-,False,True,True,False: 417404; True: 239404,supernovae,is_hydrogen_poor_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,MT_Donor_Hist(SN),object,656808,-,,,2,,supernovae,mt_donor_history_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(CP),float64,656808,Msun,0.126518,93.583,7.39395,,supernovae,mass_cp,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass(SN),float64,656808,Msun,0,24.4314,1.26,,supernovae,mass_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_CO_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,co_core_mass_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Core@CO(SN),float64,656808,Msun,0.697367,19.0338,1.38289,,supernovae,core_mass_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_He_Core@CO(SN),float64,656808,Msun,0.697367,24.4314,2.00734,,supernovae,he_core_mass_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Mass_Total@CO(SN),float64,656808,Msun,1.38001,50.6994,2.00734,,supernovae,total_mass_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orb_Velocity<SN,float64,656808,km s^-1,0,2338.86,43.8973,,supernovae,orb_velocity_before_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_X,float64,656808,-,-0.999996,0.999989,0.0116966,,supernovae,orbital_am_vector_x_after_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Y,float64,656808,-,-1,1,-0.00657545,,supernovae,orbital_am_vector_y_after_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Orbital_AM_Vector>SN_Z,float64,656808,-,-1,1,0.99991,,supernovae,orbital_am_vector_z_after_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Core@CO(SN),float64,656808,Rsun,0,337.351,0.0130689,,supernovae,core_radius_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Radius_Total@CO(SN),float64,656808,Rsun,0,2236.49,211.779,,supernovae,total_radius_at_cc_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Record_Type,int64,656808,-,1,1,1,1: 656808,supernovae,record_type,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SEED,int64,656808,-,1744598622,1745598619,1744598622,,supernovae,seed,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Mean_Anomaly(SN),float64,656808,-,1.69113e-06,6.28318,1.05866,,supernovae,sn_kick_mean_anomaly_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Phi(SN),float64,656808,-,-1.56929,1.56964,-1.15966,,supernovae,sn_kick_phi_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Kick_Theta(SN),float64,656808,-,6.87279e-06,6.28318,1.86842,,supernovae,sn_kick_theta_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Orbit_Inclination_Angle,float64,656808,-,0,3.14156,0.0134186,,supernovae,sn_orbit_inclination_angle,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SN_Type(SN),int64,656808,-,1,64,2,1: 614531; 2: 19807; 16: 20491; 32: 950; 64: 1029,supernovae,sn_type_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis,float64,656808,Rsun,-1.50958e+09,1.18425e+09,1026.54,,supernovae,semi_major_axis_after_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SemiMajorAxis<SN,float64,656808,Rsun,-3.66327e+07,8.19009e+07,930.322,,supernovae,semi_major_axis_before_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(CP),int64,656808,-,1,14,1,1: 398521; 2: 538; 3: 112; 4: 22731; 5: 603; 6: 60; 7: 9288; 8: 1170; 9: 29; 10: 664; 11: 13613; 12: 25; 13: 102915; 14: 106539,supernovae,stellar_type_cp,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type(SN),int64,656808,-,13,15,13,13: 431690; 14: 224089; 15: 1029,supernovae,stellar_type_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Stellar_Type_Prev(SN),int64,656808,-,5,12,9,5: 395291; 6: 22113; 8: 224260; 9: 13165; 11: 1029; 12: 950,supernovae,stellar_type_prev_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Supernova_State,int64,656808,-,1,3,1,1: 430604; 2: 226167; 3: 37,supernovae,supernova_state,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicSpeed,float64,656808,km s^-1,0,1648.63,2.96169,,supernovae,systemic_speed,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityX,float64,656808,km s^-1,-1276.12,1326.48,2.58838,,supernovae,systemic_velocity_x,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityY,float64,656808,km s^-1,-1041.7,1141.91,-1.43684,,supernovae,systemic_velocity_y,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,SystemicVelocityZ,float64,656808,km s^-1,-1227.54,1345.47,0.0860508,,supernovae,systemic_velocity_z,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Time,float64,656808,Myr,4.00826,12404.8,32.3558,,supernovae,time_sn,alias
+MM_USSN_kick_50/COMPAS_Output_from_CSV.h5,BSE_Supernovae,Unbound,bool,656808,-,False,True,False,False: 198777; True: 458031,supernovae,unbound,alias
