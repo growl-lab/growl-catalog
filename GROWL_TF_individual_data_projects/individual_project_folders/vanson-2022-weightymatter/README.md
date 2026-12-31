@@ -8,16 +8,16 @@
 | **Nickname** | TBD |
 | **Student(s) assigned** | Tanmoy Bhowmik |
 | **Checklist issue** | [#38](https://github.com/growl-lab/growl-catalog/issues/38) |
-| **Discord channel** for this dataset |  |
-| **Dataset authors** (who made and published the simulation) |  |
-| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5544170](https://zenodo.org/records/5544170): `COMPAS_Output_wRates.tar.gz` (8.1 GB); the archive contains a file named `COMPAS_Output_wWeights.h5` |
+| **Discord channel** for this dataset |`individual-tanmoy-bhowmik-weighty-matter` channel   |
+| **Dataset authors** (who made and published the simulation) |van Son, L. A. C., de Mink, S. E., Callister, T., Justham, S., Renzo, M., Wagg, T., Broekgaarden, F. S., Kummer, F., Pakmor, R., & Mandel, I.  |
+| **Data** (Zenodo record or other website; DOI; version downloaded) | [Zenodo 5544170](https://zenodo.org/records/5544170), DOI [10.5281/zenodo.5544170](https://doi.org/10.5281/zenodo.5544170), v1 (published 2021-10-01), CC BY 4.0. `COMPAS_Output_wRates.tar.gz` (8.1 GB, md5 `d121f3842b24905c8f32420d5794df86`); the archive contains a file named `COMPAS_Output_wWeights.h5` |
 | **Paper(s) describing the data** (list all if there is more than one): arXiv PDF link and published version (DOI link) | van Son et al. (2022), ApJ 931, 17, [doi:10.3847/1538-4357/ac64a3](https://doi.org/10.3847/1538-4357/ac64a3), [arXiv:2110.01634](https://arxiv.org/abs/2110.01634) |
-| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) |  |
+| **Methods paper of the simulation code**: arXiv PDF link and published version (DOI link) | Team COMPAS: Riley et al. (2022), ApJS 258, 34, [doi:10.3847/1538-4365/ac416c](https://doi.org/10.3847/1538-4365/ac416c), [arXiv PDF](https://arxiv.org/pdf/2109.10352). Sampling: STROOPWAFEL, Broekgaarden et al. (2019), [doi:10.1093/mnras/stz2558](https://doi.org/10.1093/mnras/stz2558), [arXiv PDF](https://arxiv.org/pdf/1905.00910) |
 | **Simulation code and version** (e.g. COMPAS v02.26.03, or legacy COMPAS) | COMPAS v02.19.04 (from the file's `Details` group and the paper) |
-| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/RedshiftEvolution_BBHMergers_WeightyMatter> |
-| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Zenodo lists groups `DoubleCompactObjects`, `Details`, `SystemParameters`. `Details` may be the run settings; check. Probably yes (Mike's Task 0: 346 run-setting columns) |
-| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) |  |
-| **Notes** (what is verified, what still needs checking) | NOT the tutorial file (that is Zenodo 7612755, [`vanson-2023-sfrd`](../vanson-2023-sfrd/)): a different simulation, see below. One fiducial model (~8 GB), STROOPWAFEL, three `Rates_…` groups (Mike's Task 0). |
+| **Publicly available code** (authors' GitHub, post-processing scripts) | <https://github.com/LiekeVanSon/RedshiftEvolution_BBHMergers_WeightyMatter>. Simulation code: <https://github.com/TeamCOMPAS/COMPAS>. Sampler: <https://github.com/lokiysh/stroopwafel> |
+| **Parameter settings file** (e.g. `Run_Details`; COMPAS writes it into the HDF5 file from v02.19.00 on) | Yes: the `Details` group. The file also has `DoubleCompactObjects`, `SystemParameters` and three `Rates_…` groups |
+| **Submodels** (how many; which is the fiducial model; details in [`submodels.md`](submodels.md)) | One binary-physics model (the fiducial). The file has rates for two metallicity-dependent star formation histories, S(Z,z), in three groups. The physics variations in the paper's Appendix F are from Broekgaarden et al. ([Zenodo 5651073](https://zenodo.org/record/5651073)) and are not part of this dataset: 20 models (one fiducial and 19 variations) |
+| **Notes** (what is verified, what still needs checking) | NOT the tutorial file (that is Zenodo 7612755, [`vanson-2023-sfrd`](../vanson-2023-sfrd/)): a different simulation, see below. One fiducial model, 10⁷ binaries, STROOPWAFEL. **To check:** paper settings against `Details`; our rates against the paper |
 
 Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
 
@@ -25,13 +25,75 @@ Start with the [task force README](../../README.md): tasks, rules, how to submit
 
 If you use this dataset, give credit to the people who made it:
 
-- **The data:**
-- **The paper(s):**
-- **The simulation code:**
+- **The data:** L. A. C. van Son, S. E. de Mink, T. Callister, S. Justham, M. Renzo, T. Wagg, F. S. Broekgaarden, F. Kummer, R. Pakmor, & I. Mandel. (2021). Dataset from: The redshift evolution of the binary black hole merger rate: a weighty matter. https://doi.org/10.5281/zenodo.5544170
+- **The paper(s):** [van Son et al. 2022, ApJ 931, 17](https://scixplorer.org/abs/2022ApJ...931...17V/abstract)
+- **The methods paper(s):** [Broekgaarden et al. 2019, MNRAS 490, 5228](https://scixplorer.org/abs/2019MNRAS.490.5228B/abstract) (STROOPWAFEL)
+- **The simulation code:** [COMPAS: Team COMPAS 2022, ApJS 258, 34](https://scixplorer.org/abs/2022ApJS..258...34R/abstract)
 
 BibTeX:
 
-```bibtex
+```
+@dataset{vanson_2021_weightymatter_data,
+  author    = {van Son, L. A. C. and de Mink, S. E. and Callister, T. and Justham, S. and Renzo, M. and Wagg, T. and Broekgaarden, F. S. and Kummer, F. and Pakmor, R. and Mandel, I.},
+  title     = {Dataset from: The redshift evolution of the binary black hole merger rate: a weighty matter},
+  year      = {2021},
+  publisher = {Zenodo},
+  version   = {v1},
+  doi       = {10.5281/zenodo.5544170},
+  url       = {https://doi.org/10.5281/zenodo.5544170}
+}
+
+@ARTICLE{vanson_2022_weightymatter,
+       author = {{van Son}, L.~A.~C. and {de Mink}, S.~E. and {Callister}, T. and {Justham}, S. and {Renzo}, M. and {Wagg}, T. and {Broekgaarden}, F.~S. and {Kummer}, F. and {Pakmor}, R. and {Mandel}, I.},
+        title = "{The Redshift Evolution of the Binary Black Hole Merger Rate: A Weighty Matter}",
+      journal = {\apj},
+     keywords = {Stellar mass black holes, Gravitational wave sources, Close binary stars, Stellar evolution, Astrophysical black holes, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Astrophysics of Galaxies, General Relativity and Quantum Cosmology},
+         year = 2022,
+        month = may,
+       volume = {931},
+       number = {1},
+          eid = {17},
+        pages = {17},
+          doi = {10.3847/1538-4357/ac64a3},
+archivePrefix = {arXiv},
+       eprint = {2110.01634},
+ primaryClass = {astro-ph.HE},
+       adsurl = {https://scixplorer.org/abs/2022ApJ...931...17V},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+@ARTICLE{broekgaarden_2019_stroopwafel,
+       author = {{Broekgaarden}, Floor S. and others},
+        title = "{STROOPWAFEL: simulating rare outcomes from astrophysical populations, with application to gravitational-wave sources}",
+      journal = {\mnras},
+         year = 2019,
+       volume = {490},
+       number = {4},
+        pages = {5228-5248},
+          doi = {10.1093/mnras/stz2558},
+archivePrefix = {arXiv},
+       eprint = {1905.00910},
+       adsurl = {https://scixplorer.org/abs/2019MNRAS.490.5228B}
+}
+
+@ARTICLE{compas_methods,
+       author = {{Team Compas} and {Riley}, Jeff and {Agrawal}, Poojan and {Barrett}, Jim W. and {Boyett}, Kristan N.~K. and {Broekgaarden}, Floor S. and {Chattopadhyay}, Debatri and {Gaebel}, Sebastian M. and {Gittins}, Fabian and {Hirai}, Ryosuke and et al.},
+        title = "{Rapid Stellar and Binary Population Synthesis with COMPAS}",
+      journal = {\apjs},
+     keywords = {Stellar populations, Binary stars, Neutron stars, Black holes, Astrophysics - Instrumentation and Methods for Astrophysics, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},
+         year = 2022,
+        month = feb,
+       volume = {258},
+       number = {2},
+          eid = {34},
+        pages = {34},
+          doi = {10.3847/1538-4365/ac416c},
+archivePrefix = {arXiv},
+       eprint = {2109.10352},
+ primaryClass = {astro-ph.IM},
+       adsurl = {https://scixplorer.org/abs/2022ApJS..258...34R},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
 ```
 
 ## Files in this folder
