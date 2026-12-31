@@ -41,7 +41,7 @@ check of what is in there).
 | File | Size per model (unzipped) | Contents |
 |---|---|---|
 | `BSE_Double_Compact_Objects.csv` | 0.6–11 MB | 13 columns: `SEED`, masses and stellar types, separation and eccentricity at DCO formation, `Coalescence_Time`, `Time`, `Merges_Hubble_Time`, `Recycled_NS(1)`, `Recycled_NS(2)`, `Record_Type` |
-| `BSE_Supernovae.csv` | about 580 MB | One row per supernova (42 columns) |
+| `BSE_Supernovae.csv` | about 580 MB | One row per supernova (41 columns) |
 
 In `MM_USSN_kick_0` we counted 51,096 DCOs: 45,619 BBH, 5,045 BHNS and 432 BNS. There is **no
 `BSE_System_Parameters`**, so the initial masses, separations and metallicities of the binaries
