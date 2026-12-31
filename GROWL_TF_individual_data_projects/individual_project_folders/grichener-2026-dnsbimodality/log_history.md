@@ -40,3 +40,21 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   retention of the original directory names as GROWL submodel names.
 - Fiducial designation, submodel names, and short labels pending
   mentor confirmation.
+
+### 2026-12-31 (Lucas): Task 5 column mapping and verification
+
+- Converted the two COMPAS CSV files for each of the ten
+  submodels into HDF5 using a local Python script, preserving
+  the original column names, units and parsed values.
+- Generated `data_headers.csv` and `column_mapping.md` using
+  growl-tools v0.1.0 (standard columns 0.2-draft).
+- Confirmed that all ten submodels contain the same 54 columns
+  (13 DCO columns and 41 supernova columns), all recognized
+  by the GROWL standard column list.
+- Investigated the Boolean sanity-check warning and verified
+  the consistency of unbound orbital parameters across all
+  ten submodels.
+- Initial binary parameters, metallicity columns and complete
+  evolutionary histories remain unavailable.
+- Pending mentor confirmation of the CSV-to-HDF5 conversion
+  approach and treatment of missing metallicity in Task 6.
