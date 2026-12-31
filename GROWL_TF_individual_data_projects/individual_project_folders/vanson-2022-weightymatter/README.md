@@ -20,18 +20,18 @@
 | **Notes** (what is verified, what still needs checking) | NOT the tutorial file (that is Zenodo 7612755, [`vanson-2023-sfrd`](../vanson-2023-sfrd/)): a different simulation, see below. One fiducial model, 10⁷ binaries, STROOPWAFEL. **To check:** paper settings against `Details`; our rates against the paper |
 
 Start with the [task force README](../../README.md): tasks, rules, how to submit, and [using LLMs](../../README.md#using-llms).
- 
+
 ## How to cite this dataset
- 
+
 If you use this dataset, give credit to the people who made it:
- 
+
 - **The data:** L. A. C. van Son, S. E. de Mink, T. Callister, S. Justham, M. Renzo, T. Wagg, F. S. Broekgaarden, F. Kummer, R. Pakmor, & I. Mandel. (2021). Dataset from: The redshift evolution of the binary black hole merger rate: a weighty matter. https://doi.org/10.5281/zenodo.5544170
 - **The paper(s):** [van Son et al. 2022, ApJ 931, 17](https://scixplorer.org/abs/2022ApJ...931...17V/abstract)
 - **The methods paper(s):** [Broekgaarden et al. 2019, MNRAS 490, 5228](https://scixplorer.org/abs/2019MNRAS.490.5228B/abstract) (STROOPWAFEL)
 - **The simulation code:** [COMPAS: Team COMPAS 2022, ApJS 258, 34](https://scixplorer.org/abs/2022ApJS..258...34R/abstract)
- 
+
 BibTeX:
- 
+
 ```
 @dataset{vanson_2021_weightymatter_data,
   author    = {van Son, L. A. C. and de Mink, S. E. and Callister, T. and Justham, S. and Renzo, M. and Wagg, T. and Broekgaarden, F. S. and Kummer, F. and Pakmor, R. and Mandel, I.},
@@ -42,7 +42,7 @@ BibTeX:
   doi       = {10.5281/zenodo.5544170},
   url       = {https://doi.org/10.5281/zenodo.5544170}
 }
- 
+
 @ARTICLE{vanson_2022_weightymatter,
        author = {{van Son}, L.~A.~C. and {de Mink}, S.~E. and {Callister}, T. and {Justham}, S. and {Renzo}, M. and {Wagg}, T. and {Broekgaarden}, F.~S. and {Kummer}, F. and {Pakmor}, R. and {Mandel}, I.},
         title = "{The Redshift Evolution of the Binary Black Hole Merger Rate: A Weighty Matter}",
@@ -61,7 +61,7 @@ archivePrefix = {arXiv},
        adsurl = {https://scixplorer.org/abs/2022ApJ...931...17V},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
- 
+
 @ARTICLE{broekgaarden_2019_stroopwafel,
        author = {{Broekgaarden}, Floor S. and others},
         title = "{STROOPWAFEL: simulating rare outcomes from astrophysical populations, with application to gravitational-wave sources}",
@@ -75,7 +75,7 @@ archivePrefix = {arXiv},
        eprint = {1905.00910},
        adsurl = {https://scixplorer.org/abs/2019MNRAS.490.5228B}
 }
- 
+
 @ARTICLE{compas_methods,
        author = {{Team Compas} and {Riley}, Jeff and {Agrawal}, Poojan and {Barrett}, Jim W. and {Boyett}, Kristan N.~K. and {Broekgaarden}, Floor S. and {Chattopadhyay}, Debatri and {Gaebel}, Sebastian M. and {Gittins}, Fabian and {Hirai}, Ryosuke and et al.},
         title = "{Rapid Stellar and Binary Population Synthesis with COMPAS}",
@@ -95,9 +95,9 @@ archivePrefix = {arXiv},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
- 
+
 ## Files in this folder
- 
+
 | File | What it is | From task |
 |---|---|---|
 | [`README.md`](README.md) | This page: the critical details of the dataset | 1 |
@@ -112,18 +112,18 @@ archivePrefix = {arXiv},
 | `metadata_verification.md` | Check of the metadata table: initial conditions, and the entries marked for verification | 7 |
 | `formation_efficiency.md` | The formation efficiencies, with the sampling setup and a comparison with the paper | 8 |
 | `merger_rates.md` | The merger rate densities, with the star formation history and a comparison with the paper | 9 |
- 
+
 ---
- 
+
 ## What we already know: Mike Steele's Task 0 (November 2026)
- 
+
 Mike Steele compared this dataset (A) with the tutorial file (B, Zenodo 7612755), which Zenodo
 describes as a "stripped-down version of van Son et al. 2022". **They are two separate
 simulations**, so B now has its own folder, [`vanson-2023-sfrd`](../vanson-2023-sfrd/).
 Full details are in [Mike's Task 0 notebook](https://github.com/steele-stats/growl-task0/blob/main/step1_vanSon22weightyMatter_Mike_Steele.ipynb).
- 
+
 What Task 0 found about **this** dataset:
- 
+
 - **COMPAS v02.19.04**, read from the `Details` group (346 run-setting columns). That group is the
   best source for Task E: it records how the simulation was actually run.
 - **10,000,000 binaries**; primary ZAMS mass starts at **10 M☉** (B starts at 5 M☉).
@@ -136,7 +136,7 @@ What Task 0 found about **this** dataset:
 - ⚠️ **`SEED` is just a row counter** (0 … 9,999,999), so SEEDs cannot be used to match binaries
   between files.
 - Not checked yet: whether the pre-computed rates agree with the paper.
- 
+
 Many of the tier-2 physics settings Mike collected for B come from **this** paper (Sec. 2.1–2.2),
 so his list in [`vanson-2023-sfrd/README.md`](../vanson-2023-sfrd/README.md#task-e-metadata-found-so-far)
 is a useful starting point. ⚠️ Check every value against the paper **and** the `Details` group:

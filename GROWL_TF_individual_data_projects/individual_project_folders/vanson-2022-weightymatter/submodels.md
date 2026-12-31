@@ -52,5 +52,3 @@ These models come from [Broekgaarden et al. (2022)](https://doi.org/10.1093/mnra
 | no | Model R : `noBHkick` | n/a (external) | R: no BH kick | No black hole natal kicks | Fallback-scaled BH kicks | `noBHkick.zip` |
 | no | Model S : `wolf_rayet_multiplier_0_1` | n/a (external) | S: f_WR = 0.1 | Wolf-Rayet wind factor 0.1 | f_WR = 1 | `wolf_rayet_multiplier_0_1.zip` |
 | no | Model T : `wolf_rayet_multiplier_5` | n/a (external) | T: f_WR = 5 | Wolf-Rayet wind factor 5 | f_WR = 1 | `wolf_rayet_multiplier_5.zip` |
-
-
