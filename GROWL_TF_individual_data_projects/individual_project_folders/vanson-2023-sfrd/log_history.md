@@ -43,7 +43,9 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 ### 2026-12-21 (Edward): Task 3 completion
 
 - Uploaded [submodels.md](submodels.md)
+- Only 1 (fiducial) model documented in the dataset
 
 ### 2026-12-31 (Edward): Task 4 completion
 
 - Uploaded [paper_summary.md](paper_summary.md)
+- Noted that figures in [van Son et al. 2023](10.3847/1538-4357/acbf51) only contain results based in analytical expressions, not intrinsically from the data file itself 
