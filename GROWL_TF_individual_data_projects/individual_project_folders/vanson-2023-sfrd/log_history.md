@@ -43,3 +43,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 ### 2026-12-21 (Edward): Task 3 completion
 
 - Uploaded [submodels.md](submodels.md)
+
+### 2026-12-31 (Edward): Task 4 completion
+
+- Uploaded [paper_summary.md](paper_summary.md)
