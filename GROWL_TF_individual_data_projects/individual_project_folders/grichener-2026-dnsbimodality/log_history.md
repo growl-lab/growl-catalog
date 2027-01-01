@@ -40,3 +40,24 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   retention of the original directory names as GROWL submodel names.
 - Fiducial designation, submodel names, and short labels pending
   mentor confirmation.
+
+### 2026-12-31 (Lucas): Task 6 data standardization
+
+- Standardized all ten submodels using `growl-standardize`
+  (growl-tools v0.1.0, standard columns 0.2-draft).
+- All submodels passed validation, preserving all 54 original
+  columns and their row counts.
+- Unit conversions: pre- and post-supernova semi-major axes
+  converted from Rsun to AU.
+- Column added: `double_compact_objects/delay_time`, calculated
+  as `dco_formation_time + coalescence_time`.
+- Independently verified masses, semi-major axis conversions,
+  delay times, merger flags and mass-transfer history strings
+  in `MM_USSN_kick_0`.
+- Standardized files are stored locally at
+  `task5_pilot/<submodel>/growl_standard.h5`, relative to the
+  local research data directory. No groups were intentionally
+  skipped.
+- Initial metallicity column remains absent, although the
+  paper specifies a fixed metallicity of Z = 0.0142 for all
+  published submodels.
