@@ -40,3 +40,22 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   retention of the original directory names as GROWL submodel names.
 - Fiducial designation, submodel names, and short labels pending
   mentor confirmation.
+
+### 2026-12-31 (Lucas): Task 7 metadata verification
+
+- Checked the initial-condition entries in the Pop Synth
+  Ledger (commit `39d456e`, 2026-11-25) against the paper
+  and Zenodo configuration.
+- Confirmed agreement for the documented initial sampling
+  parameters. Direct verification of initial parameter
+  ranges is not possible because the ZAMS columns and
+  `Run_Details` are absent from the available data.
+- Identified additional discrepancies concerning the paper
+  version, number of submodels, USSN kick variations, DCO
+  populations and statistical significance of the apparent
+  eccentricity bimodality.
+- Documented findings and proposed corrections in
+  `metadata_verification.md`.
+- The minimum-secondary-mass setting for COMPAS v03.27.01,
+  binary fraction and entries marked for student verification
+  remain to be confirmed.
