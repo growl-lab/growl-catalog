@@ -40,3 +40,14 @@ mentors) writes in the same list. Informal discussion stays on Discord.
   retention of the original directory names as GROWL submodel names.
 - Fiducial designation, submodel names, and short labels pending
   mentor confirmation.
+
+### 2026-12-30 (Lucas): Task 4 — paper summary
+
+- Read Grichener et al. (2026) and summarized the research question,
+  main findings, and scientific implications in `paper_summary.md`.
+- Identified the DCO types studied in the paper and compared them
+  with those present in the published simulation data.
+- Prepared a preliminary list of figures reproducible from the
+  simulation data.
+- Open question: whether scatter plots and cumulative distribution
+  functions qualify under Task 4.3. Awaiting confirmation from a co-lead.
