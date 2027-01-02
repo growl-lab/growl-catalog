@@ -43,3 +43,9 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 ### 2026-12-21 (Edward): Task 3 completion
 
 - Uploaded [submodels.md](submodels.md)
+
+### 2027-1-2 (Edward): Task 5 Completion
+
+- Uploaded [data_headers.csv](data_headers.csv) and [column_mapping.md](column_mapping.md)
+- The dataset released with van Son et al. (2023) acts as one of the references for standardizing the catalog, so no new columns or units were noted
+ 
