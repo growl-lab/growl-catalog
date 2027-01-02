@@ -34,6 +34,7 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 ### 2026-12-16 (Edward): Task 1 completion
 
 - Added to [README](README.md) with updated information
+- Noted that the data set in Zenodo 7612755, released with van Son et al. (2023), may be related to the data set in van Son et al. 2022, "no peaks"
 
 ### 2026-12-18 (Edward): Task 2 completion
 
@@ -48,4 +49,4 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 ### 2026-12-31 (Edward): Task 4 completion
 
 - Uploaded [paper_summary.md](paper_summary.md)
-- Noted that figures in [van Son et al. 2023](10.3847/1538-4357/acbf51) only contain results based in analytical expressions, not intrinsically from the data file itself 
+- Noted that figures in [van Son et al. 2023](10.3847/1538-4357/acbf51) only contain results based in analytical expressions, not intrinsically from the data file itself, so no figures were documented in accordance with subtask 4.3 
