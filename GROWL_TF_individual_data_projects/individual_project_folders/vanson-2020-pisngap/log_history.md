@@ -6,13 +6,6 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 
 ## Log
 
-### 2026-12-22 (Floor): Task 1 completed
-- In "Dataset at a glance": In "Simulation code and version," I put "Legacy COMPAS"
-- In "Dataset at a glance": I added the "Methods paper of the simulation"
-- In "Dataset at a glance": In "Paper(s) describing the data," I added the DOI link
-- In, "How to cite this dataset," I put "NA" next to "The simulation code: "
-- In, "How to cite this dataset," I added a nickname.
-- I don't know what `pythonSubmit.py` is. It is written in the entry below this in the last line.
 
 ### 2026-12-09 (Floor): dataset added, with caveats
 
@@ -34,3 +27,23 @@ mentors) writes in the same list. Informal discussion stays on Discord.
 - Assigned this dataset to Gurchit Singh.
 - Next step: start with Task 1, and read the [caveats in the README](README.md#before-you-start)
   first.
+
+### 2026-12-22 (Floor): Task 1 completed
+- In "Dataset at a glance": In "Simulation code and version," I put "Legacy COMPAS"
+- In "Dataset at a glance": I added the "Methods paper of the simulation"
+- In "Dataset at a glance": In "Paper(s) describing the data," I added the DOI link
+- In, "How to cite this dataset," I put "NA" next to "The simulation code: " 
+- In, "How to cite this dataset," I added a nickname. 
+- I don't know what `pythonSubmit.py` is. It is written in the entry below this in the last line. 
+
+
+### 2026-12-26 — Task 2 Completed
+- Completed download_instructions.md 
+- Checked all four HDF5 files and the archive in [running.ipynb](running.ipynb). No file contains a `Run_Details` or `Details` group.
+- Recorded the per-model `pythonSubmit.py` settings in the [README](README.md#parameter-settings-check-task-24) since they include the parameter settings for the 4 hdf5 files I have. 
+- There is no update to `run_details.csv`.
+
+### 2027-01-02 — Task 2 review follow-up
+
+- Updated steps 3 and 4 of [download_instructions.md](download_instructions.md) after [Floor’s review of PR #90](https://github.com/growl-lab/growl-catalog/pull/90#pullrequestreview-6562348614). Removed the template text, used the archive filename in the commands and added the MD5 checksum calculated from the downloaded archive.
+- Removed the question about submitting the four `pythonSubmit.py` files from the [README](README.md#parameter-settings-check-task-24). 
